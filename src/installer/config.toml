@@ -1,0 +1,104 @@
+[product]
+# The product's user-facing name (CONST-BRAND-001): the Add/Remove Programs
+# DisplayName, the installer window's "{appName} Setup" header and the URI
+# handler's description. It is also the previous-generation launcher's name, so
+# nothing in the engine may treat a match on it as proof that an artifact is
+# ours (ADR-0053) -- see crates/installer-engine/src/identity.rs.
+name = "Epic Games Launcher"
+manufacturer = "Epic Games, Inc."
+upgrade_code = "{D0769F44-D459-450F-B084-CAE38062C75B}"
+version = "0.134.0"
+url_protocol = "com.epicgames.launcher"
+# ON: the launcher now handles com.epicgames.launcher:// deep links end to end
+# (dispatcher + per-platform receipt). Windows registration is gated in
+# installer/mod.rs (HKCU\Classes handler); the macOS half is the CFBundleURLTypes
+# block in subworkflow-build_launcher_macos-cd.yml plus the plugins.deep-link config in
+# backend/tauri.conf.json.
+#
+# v1 COLLISION: enabling this makes this launcher claim com.epicgames.launcher://, the
+# scheme the shipped production v1 launcher also claims. On Windows, v1 rewrites
+# the HKCU key on every one of its startups, so the launcher re-asserts it at
+# every startup too, through the same writer (crates/win-url-protocol), and
+# uninstall removes it only when it is ours or dangling (ADR-0063,
+# REQ-DEEPLINK-003 / -112..117). This flag gates the installer's writes only;
+# the launcher's reclaim does not read it. macOS is still open. See
+# CONST-DEEPLINK-008.
+register_url_protocol = true
+# Must match the Tauri bundle identifier in backend/tauri.conf.json. The
+# launcher resolves all of its on-disk paths from this string, so the installer
+# uses the same value to know what to clean up.
+tauri_identifier = "com.epicgames.eglv2"
+
+[paths]
+# Per-user install: %LOCALAPPDATA%\Epic Games\Launcher on Windows, ~/Applications on macOS
+# Resolved at runtime via env vars.
+windows_default = "Epic Games\\Launcher"
+macos_default = "Applications"
+max_install_path_length = 260
+
+[paths.windows]
+# A single EpicGamesLauncher.exe at the root of the install folder (optionally
+# with WebView2Loader.dll alongside).
+#
+# The filename is deliberately the previous-generation launcher's: that name is
+# the identity third-party clients (the Rockstar Games Launcher) match on when
+# they walk the process tree, so the launcher has to carry it to be recognised
+# (#3707; specs-features/spec-features-game-launch.md CONST-LAUNCH-014).
+#
+# Because the name is shared, nothing in this installer may identify the
+# launcher's process by name alone ? see [process] below and REQ-WRAP-025.
+#
+# The build emits this name from the cargo bin name in backend/Cargo.toml.
+# Before #3707 the packaged name (EGLv2.exe) differed in case from the cargo
+# bin's (eglv2.exe) and a packaging step case-styled it; that step is gone.
+launcher_binary_subpath = "EpicGamesLauncher.exe"
+launcher_binary_subpath_32 = "EpicGamesLauncher.exe"
+
+[paths.macos]
+# The macOS launcher artifact is a .app bundle at the install root.
+# The bundle a fresh install writes. An install made before the rename keeps
+# its EGLv2.app (REQ-WRAP-083); identity::macos_install_target finds that one
+# by its bundle identifier, never by this name.
+launcher_app_bundle_name = "Epic Games Launcher.app"
+
+[telemetry]
+api_server = "https://datarouter.ol.epicgames.com/"
+api_path = "datarouter/api/v1/public/data"
+app_id_windows = "EpicLauncherV2InstallerWindows"
+app_id_macos = "EpicLauncherV2InstallerMac"
+timeout_seconds = 5
+user_agent_template = "{app_id} AppVersion={app_version}"
+
+[shortcuts]
+# The product's name, which the previous launcher's all-users shortcuts also
+# carry. A shortcut under it is ours only when its target resolves into the
+# install dir (REQ-WRAP-159); the pre-rename EGLv2 shortcuts are removed by
+# name on every run that writes shortcuts (REQ-WRAP-158).
+start_menu_name = "Epic Games Launcher"
+desktop_name = "Epic Games Launcher"
+
+[process]
+# The launcher's own executable name, without the extension: on Windows
+# EpicGamesLauncher.exe at the install root, on macOS the Mach-O at
+# Epic Games Launcher.app/Contents/MacOS/EpicGamesLauncher (EGLv2.app/... for an
+# install made before the rename).
+#
+# This name is NOT sufficient to identify the launcher's process. It is
+# deliberately the previous-generation launcher's (#3707, CONST-LAUNCH-014), so
+# every process lookup in crates/installer-engine/src/process/ additionally
+# requires the candidate's executable image to live inside the install directory
+# being operated on (REQ-WRAP-025). A name-only match returns the previous
+# launcher's process, and the callers of that answer send WM_CLOSE, escalate to
+# TerminateProcess, and report "already installed and running".
+launcher_process_name = "EpicGamesLauncher"
+close_timeout_ms = 15000
+
+[ui]
+# Window dimensions match the launcher's default inner size (1280x720 from
+# backend/src/lib.rs::WebviewWindowBuilder::inner_size). The point is visual
+# continuity at the install->launcher handoff: the installer window opens at
+# the same size and screen position the launcher will occupy moments later.
+# See spec REQ-WRAP-097.
+window_width = 1280
+window_height = 720
+decorations = false

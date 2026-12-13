@@ -1,0 +1,3216 @@
+(function() {
+  try {
+    var e = m === void 0 ? typeof global < `u` ? global : typeof globalThis < `u` ? globalThis : typeof self < `u` ? self : {} : m;
+    e.SENTRY_RELEASE = {
+      id: `epic-games-launcher@0.134.0+gbf12404`
+    };
+    var t = new e.Error().stack;
+    t && (e._sentryDebugIds = e._sentryDebugIds || {}, e._sentryDebugIds[t] = `9ce5ffb1-36f4-410d-870a-821a0846d4d9`, e._sentryDebugIdIdentifier = `sentry-dbid-9ce5ffb1-36f4-410d-870a-821a0846d4d9`)
+  } catch {}
+})();
+import {
+  n as e
+} from "./rolldown-runtime-BYF811LO.js";
+var t = e({
+    default: () => h
+  }),
+  n = {
+    epicGames: `EPIC GAMES`,
+    launcher: `Программа запуска Epic Games`
+  },
+  r = JSON.parse(`{"accountBanned":"Clips isn't available for this account","accountBannedBody":"This Epic account can't save or watch clips right now. If you think this is a mistake, contact Player Support.","accountBannedSupport":"Обратиться в службу поддержки игроков","addSticker":"Добавить наклейку","banner":{"connectedAccount":"Подключённую учётную запись","crossPlatform":"Your clips go wherever you play: clips you record on your phone or console show up here too.","hint":"Create a clip to dismiss this message","nintendo":"Nintendo","noLinks":"Clipping is now available in Fortnite. Clip on PC with this Epic account, or link your PlayStation, Xbox or Nintendo account to it to clip on console too.","pc":"ПК","playStation":"PlayStation","title":"Clipping available","xbox":"Xbox"},"bringToFront":"Вывести на передний план","clearFilters":"Убрать фильтры","composeCancel":"Cancel highlight reel","delete":"Удалить клип","deleteAccept":"Удалить","deleteBody":"Вы действительно хотите удалить этот клип? Удаление нельзя будет отменить.","deleteCancel":"Отмена","deleteFailed":"Не удалось удалить клип. Попробуйте ещё раз.","deleteManyBody":"Are you sure you want to delete these clips? Deleting them can't be undone.","deleteManyFailed":"Couldn't delete the clips. Try again.","deleteManyTitle":"{count, plural, one {Delete # clip?} other {Delete # clips?}}","deleteManyWithReelsBody":"Are you sure you want to delete these clips? Highlight reels that use them are deleted with them. Deleting can't be undone.","deleteManyWithReelsTitle":"{count, plural, one {Delete # clip and highlight reels?} other {Delete # clips and highlight reels?}}","deleteSelected":"Удалить","deleteTitle":"Удалить клип?","deleteWithReelsBody":"Вы уверены, что хотите удалить этот клип? Связанные с ним ролики с моментами будут удалены вместе с ним. Удаление нельзя будет отменить.","deleteWithReelsCount":"{count, plural, one {This also deletes # highlight reel.} other {This also deletes # highlight reels.}}","deleteWithReelsTitle":"Удалить клип и ролики с моментами?","displayMode":"Изменить режим отображения клипов","edit":"Редактировать","edited":"Отредактировано","editorCancel":"Отмена","editorDiscard":"Сбросить","editorDiscardBody":"Изменения в этом клипе будут потеряны.","editorDiscardTitle":"Отменить изменения?","editorKeep":"Продолжить редактирование","editorSave":"Сохранить","editorSaveFailed":"Не удалось сохранить изменения. Повторите попытку.","empty":"Нет клипов","emptyCombined":"Ничего не найдено","emptyCombinedDescription":"В этом фильтре нет клипов.","emptyDescription":"Создавайте клипы в игре, и они будут появляться здесь.","emptyFavorites":"Нет избранного","emptyFavoritesDescription":"Нажмите сердечко на клипе, чтобы добавить его в избранное.","emptyFortnite":"Нет клипов Fortnite","emptyFortniteDescription":"Создавайте клипы в Fortnite, чтобы добавлять их в этот фильтр.","emptyReels":"Нет роликов с моментами","emptyReelsDescription":"Выберите «Создать ролик с моментами», чтобы смонтировать его из ваших клипов.","emptyRocketLeague":"Нет клипов Rocket League","emptyRocketLeagueDescription":"Создавайте клипы в Rocket League, чтобы добавить их в этот фильтр.","emptyUnseen":"Всё просмотрено","emptyUnseenDescription":"Вы посмотрели все клипы в своей библиотеке. Создавайте больше клипов в игре!","eventElimination":"Устранение","eventGoal":"Гол","eventVictoryRoyale":"Королевская победа","expiresIn":"{count, plural, one {Expires in # day} other {Expires in # days}}","expiry":{"body":"{count, plural, one {Attention! Your unwatched clips will expire after # day. Watch your clips to ensure they're saved!} other {Attention! Your unwatched clips will expire after # days. Watch your clips to ensure they're saved!}}","ok":"ОК","title":"Истекающие клипы"},"export":"Экспортировать","exportCancel":"Cancel export","exportFailed":"Не удалось экспортировать этот клип.","exported":"Экспортировано","favoriteAria":"Добавить клип {{game}} в избранное","favoriteFailed":"Не удалось обновить список избранного. Повторите попытку.","filterClear":"Очистить","filterClose":"Закрыть фильтры","filterFavorites":"Избранное","filterGame":"Игра","filterPanel":"Фильтры клипов","filterReels":"Ролики с моментами","filterShow":"Показать","filterUnseen":"Не просмотрено","filters":"Фильтры","forbidden":"Эта учётная запись не может просматривать клипы","gameFortnite":"Fortnite","gameRocketLeague":"Rocket League","island":{"label":"Сыграйте на острове из этого клипа:"},"listFailed":"Не удалось загрузить ваши клипы","loadMoreFailed":"Не удалось загрузить больше клипов","loadingMore":"Загрузка других клипов","more":"Другие действия с клипом","mute":"Выключить звук","newCount":"{count, plural, one {# new clip} other {# new clips}}","newCountMany":"Более 9\xA0новых клипов","newTag":"Новое","next":"Следующий клип","pause":"Пауза","play":"Воспроизвести","playFailed":"Этот клип невозможно воспроизвести.","previous":"Предыдущий клип","processingBanner":{"description":"Получение клипов может занять несколько минут","title":"{count, plural, one {# clip processing…} other {# clips processing…}}"},"progressCompose":"Creating highlight reel","progressExport":"Exporting clip","progressMore":"+{{more}}","recordHint":"On PC, hold Esc in game to save a clip. You can change the key in the game's settings, under Controls.","reel":"Ролик с моментами","reelBuild":"Create highlight reel","reelCreate":"Create highlight reel","reelCreateAction":"Создать","reelCreateFailed":"Couldn't create the highlight reel.","reelFailed":"Couldn't create this highlight reel.","reelHint":"Pick {{min}} to {{max}} clips","reelMoveDown":"Переместить вниз","reelMoveUp":"Переместить вверх","reelOrder":"Highlight reel order","reelPickedClip":"{{clip}}, number {{position}} in the reel","reelPreviewClip":"Play clip {{index}} of {{count}}","reelPreviewEmpty":"Pick clips to preview your highlight reel","reelRemove":"Удалить","reelSummary":"{{picked}} of {{max}} clips · {{duration}}","refresh":"Обновить","refreshFailed":"Не удалось обновить ваши клипы","removeSticker":"Удалить наклейку","replay":"Воспроизвести снова","retry":"Попробовать снова","seek":"Перемотка","select":"Выбрать","selectCancel":"Отмена","selectedCount":"{count, plural, one {# selected} other {# selected}}","showInFolder":"Показать в папке","staff":{"heading":"Клипы","linkLabel":"Postparty link","linkState":{"linked":"Привязано","notLinked":"Not linked","unknown":"Неизвестно"},"linkStatus":"{{state}} · {{accountId}}","mockActionsDescription":"Favorite, mark as viewed, delete, save edit and create highlight reel fail for every clip, mock clips included.","mockActionsLabel":"Имитировать сбои действий с клипами","mockBanDescription":"Shows the ban notice in place of the library, as if the account link answered banned. Nothing is signed out.","mockBanLabel":"Mock account ban","mockClipsDescription":"Adds mock tiles made from your newest loaded clip that can play: a basic one, one per upload status, one whose media won't load, unseen, seen and favorite, edited, each event, three near expiry and three highlight reels (not composed, composed, compose fails). You can favorite and delete the mock tiles; that changes only the mocks. They can't be put in a highlight reel. With no such clip loaded, it adds nothing.","mockClipsLabel":"Имитировать клипы","mockConsolesDescription":"The clipping available banner lists an Xbox, a PlayStation and a Nintendo account. The banner shows only with no clips.","mockConsolesLabel":"Mock linked consoles","mockExpiryReminderDescription":"Начиная со следующего посещения раздела клипов, одноразовое напоминание об истекающих клипах показывается через 3 секунды после открытия раздела каждый раз, как будто его ещё не показывали. Отметка о показе не сохраняется.","mockExpiryReminderLabel":"Имитировать напоминание об истекающих клипах","mockLatencyDescription":"Время ожидания перед каждым запросом к галерее. Вступает в силу при следующем запросе. Обновите страницу, чтобы увидеть изменения в списке.","mockLatencyLabel":"Имитировать медленную сеть","mockListFailureDescription":"Первая страница списка клипов не загружается. Обновите страницу, чтобы увидеть это.","mockListFailureLabel":"Имитировать сбой списка","mockListLoadingDescription":"Пока параметр включён, список клипов остаётся в состоянии загрузки.","mockListLoadingLabel":"Имитировать загрузку списка","mockNextPageDescription":"Каждая страница после первой загружается со сбоем, поэтому при прокрутке вниз отображается кнопка повторной попытки. Требуется более одной страницы клипов.","mockNextPageLabel":"Имитировать сбой загрузки следующей страницы","mockOfflineDescription":"Каждый запрос к галерее завершается ошибкой, как будто отсутствует подключение к сети. Загруженные клипы остаются; обновите страницу, чтобы увидеть ошибку.","mockOfflineLabel":"Имитировать офлайн-режим","mockOption":{"custom":"Пользовательский","download":"Загрузка","empty":"Пусто","failed":"Ошибка","forbidden":"Доступ запрещён (403)","off":"Выкл.","render":"Render","unavailable":"Недоступно","unsupported":"Не поддерживается","write":"Запись"},"mockPlayFailureDescription":"В средстве просмотра не воспроизводится ни один клип.","mockPlayFailureLabel":"Имитировать сбой воспроизведения","mockSeconds":"{{count}} с","mockStickersDescription":"Список наклеек редактора пуст или не загружается. В варианте «Пользовательский» первые три наклейки также отображаются как собственные наклейки клипа в разделе «Для этого клипа».","mockStickersLabel":"Тестовые наклейки","mockTile":{"basic":"Простой клип","broken":"Не удаётся загрузить медиафайл","caption":"Имитация: {{what}}","edited":"Отредактировано","elimination":"Устранение","expiryToday":"Истекает сегодня","expiryUrgent":"Истекает завтра","expiryWarning":"Истекает через 4 дня","favorite":"Просмотрено и в избранном","goal":"Гол","reelFails":"Highlight reel, compose fails","reelNew":"Highlight reel, not composed","reelReady":"Highlight reel, composed","statusBlocked":"Заблокирован","statusPendingModeration":"Ожидает модерации","statusProcessing":"Обработка","statusQueued":"В очереди","statusUnknown":"Неизвестный статус","unseen":"Не просмотрено","victory":"Королевская победа"},"mockVideoDescription":"Saving a clip to this computer and composing a highlight reel fail for this reason.","mockVideoLabel":"Имитация ошибки экспорта","unlinkBody":"Your clips are kept. The launcher won't link this account again until you sign in again or restart it.","unlinkButton":"Удалить привязку","unlinkCancel":"Отмена","unlinkConfirm":"Удалить привязку","unlinkDescription":"Unlinks this account from Postparty. Clips are kept.","unlinkFailed":"The account couldn't be unlinked. Try again.","unlinkLabel":"Postparty connection","unlinkRateLimited":"Postparty allows one unlink a minute. Try again in a minute.","unlinkTitle":"Unlink Postparty?"},"stickersAll":"Наклейки","stickersCustom":"Для этого клипа","stickersEmpty":"Нет доступных наклеек","stickersFailed":"Произошла ошибка. Не удалось загрузить наклейки.","title":"Клипы","trimEndLabel":"Обрезать конец","trimRange":"{{start}} – {{end}} · {{length}} сек.","trimStartLabel":"Обрезать начало","unavailable":"Не удалось загрузить клипы.","unavailableRefused":"Раздел «Клипы» недоступен для этой учётной записи.","unfavoriteAria":"Удалить клип {{game}} из избранного","unmute":"Включить звук","uploadStatus":{"blocked":"Заблокирован","pendingModeration":"Ожидает модерации","processing":"Обработка","queued":"В очереди","unknown":"Неизвестный статус"}}`),
+  i = {
+    copyDetails: `Скопировать данные ошибки`,
+    reload: `Перезагрузить`,
+    reloadPrompt: `Произошла неизвестная ошибка. Попробуйте выполнить перезагрузку.`,
+    title: `Что-то пошло не так`,
+    unexpected: `Произошла неизвестная ошибка`
+  },
+  a = {
+    createFailed: `Не удалось открыть Fab. Повторите попытку позже.`
+  },
+  o = {
+    restoredNotice: `Игры и приложения, которые вы сохранили при удалении программы запуска, вернулись в вашу библиотеку.`
+  },
+  s = `Загрузка...`,
+  c = {
+    autoAddedNotice: `{{label}}: добавлено на верхнюю панель`,
+    autoAddedNoticeAction: `Настроить`,
+    clips: `Клипы`,
+    communities: `Сообщества`,
+    develop: `Разработка`,
+    developerNews: `Новости разработчиков`,
+    engines: `Инструменты`,
+    fab: `Fab`,
+    goBack: `Назад`,
+    goForward: `Вперёд`,
+    learn: `Обучение`,
+    library: `Библиотека`,
+    moreAria: `Больше навигации`,
+    moreMenuAria: `Больше пунктов навигации`,
+    projects: `Проекты`,
+    settings: `Настройки`,
+    store: `Магазин`,
+    trimmedNotice: `Некоторые элементы верхней панели превышают лимит и не будут отображены. При редактировании верхней панели они удалятся.`,
+    trimmedNoticeAction: `Редактировать верхнюю панель`,
+    trimmedRemovedNotice: `Некоторые элементы верхней панели превышали лимит и были удалены при сохранении.`,
+    unrealEngine: `Unreal Engine`
+  },
+  l = {
+    itemAria: `{{title}}`,
+    launchAria: `Запустить: {{title}}`,
+    notInstalled: `Не установлено`,
+    play: `Играть`,
+    resume: `Продолжить`,
+    resumeAria: `Продолжить установку {{title}}`,
+    running: `Запуск`,
+    title: `Быстрый запуск`
+  },
+  u = {
+    emptyBody: `Здесь будут отображаться игры и приложения, которые вы запускаете.`,
+    emptyTitle: `Нет недавних запусков`,
+    itemAria: `{{title}}`,
+    launchAria: `Запустить: {{title}}`,
+    resumeAria: `Продолжить установку {{title}}`,
+    status: {
+      installed: `Установлено`,
+      notInstalled: `Не установлено`,
+      resume: `Продолжить`,
+      running: `Запуск`
+    },
+    title: `Недавние`,
+    triggerAria: `Недавние игры`
+  },
+  d = {
+    account: `Моя учётная запись`,
+    accountBalance: `Баланс счёта`,
+    changeAccount: `Сменить учётную запись`,
+    coupons: `Купоны`,
+    epicRewards: `Вознаграждения Epic`,
+    exit: `Закрыть`,
+    fabRefundPolicy: `Политика возврата Fab`,
+    gifts: `Подарки`,
+    menuAria: `Меню оболочки`,
+    privacyPolicy: `Политика конфиденциальности`,
+    publisherIndex: `Указатель издателей`,
+    quit: `Выйти`,
+    redeemCode: `Активировать код`,
+    rewardsBalance: `Вознаграждения и баланс`,
+    settings: `Настройки`,
+    signIn: `Войти`,
+    signOut: `Выйти из учётной записи`,
+    storeRefundPolicy: `Политика возврата в магазине`,
+    submitFeedback: `Оставить отзыв`,
+    termsOfService: `Условия обслуживания`,
+    termsPolicies: `Условия и политики`,
+    triggerAria: `Открыть меню оболочки`
+  },
+  f = {
+    createFailed: `Не удалось открыть магазин. Повторите попытку позже.`
+  },
+  p = {
+    applyingHint: `Установка займёт некоторое время.`,
+    applyingTitle: `Установка обновления`,
+    applyingVersionLine: `Версия {{version}}`,
+    available: `Доступно обновление`,
+    availableTooltip: `Скачать сейчас`,
+    diskSpaceFailure: `Недостаточно свободного места на диске для обновления программы запуска. Освободите место и попробуйте снова.`,
+    downloadLatestLauncher: `Скачать последнюю версию программы запуска`,
+    downloadProgress: `{{received}} из {{total}} ({{percent}})`,
+    downloadProgressUnknownTotal: `{{received}} - загрузка завершена`,
+    downloadedMessage: `Мы нашли и загрузили обновление. Выполнить перезапуск для установки?`,
+    downloadedTitle: `Обновление загружено`,
+    downloading: `Загрузка обновления`,
+    downloadingPercent: `Загрузка обновления: <percent>{{percent}}</percent>`,
+    downloadingTitle: `Загрузка обновления`,
+    failedTitle: `Сбой обновления`,
+    forcedCountdownMessage: `Программа запуска перезапустится через {{seconds}} сек. для применения требуемого обновления.`,
+    forcedCountdownTitle: `Требуется обновление`,
+    forcedMessage: `Чтобы продолжить использовать программу запуска Epic Games, установите обновление. Новая версия загружена. Перезапустите программу для установки.`,
+    forcedTitle: `Требуется обновление`,
+    genericFailureManual: `Обнаружено обновление, но его не удалось скачать автоматически. Нажмите «{{action}}», чтобы обновить вручную.`,
+    networkFailure: `Не удалось связаться с сервером обновлений. Проверьте соединение с интернетом и попробуйте снова. Тем временем вы можете продолжать пользоваться программой запуска.`,
+    notPublishedFailure: `Это обновление пока недоступно для вашей версии программы запуска. Вы можете продолжить пользоваться программой запуска. Она повторит попытку обновления при следующем запуске.`,
+    notWritableFailure: `Программе запуска Epic Games требуются права администратора для обновления в папке, в которую она установлена. Выберите «Повторить» и попросите администратора предоставить разрешение или переместите программу запуска в папку «Программы» внутри вашей домашней папки (~/Applications) и запустите её оттуда.`,
+    preparingTitle: `Подготовка к обновлению`,
+    relaunchFailed: `Перезапуск не удался. Закройте и перезапустите программу запуска, чтобы установить обновление.`,
+    restartAndUpdate: `Перезапустить и обновить`,
+    restartLater: `Перезапустить позже`,
+    restartNowCombined: `Перезапустить сейчас`,
+    restartToUpdate: `Перезапустите для обновления`,
+    restarting: `Перезапуск…`,
+    retryDownload: `Повторить попытку`,
+    retryDownloadBlockedTooltip: `Данное обновление не удалось установить после нескольких попыток. Возможно, что-то на вашем ПК блокирует загрузчик — попробуйте переустановить вручную, либо перезагрузите компьютер.`,
+    retryDownloadTooltip: `Загрузка обновления не удалась. Повторите попытку.`,
+    versionLine: `Ваша версия: {{current}} — Последняя: {{latest}}`
+  },
+  m = {
+    close: `Закрыть окно`,
+    maximize: `Развернуть окно`,
+    minimize: `Свернуть окно`,
+    restore: `Восстановить окно`
+  },
+  h = {
+    brand: n,
+    clips: r,
+    errorBoundary: i,
+    fabWebview: a,
+    keptContent: o,
+    loading: s,
+    navigation: c,
+    quickLaunch: l,
+    recent: u,
+    shellMenu: d,
+    storeWebview: f,
+    update: p,
+    window: m,
+    windowMenu: {
+      close: `Закрыть`,
+      maximize: `Развернуть`,
+      minimize: `Свернуть`,
+      restore: `Восстановить`
+    }
+  },
+  g = e({
+    default: () => _
+  }),
+  _ = {
+    account: {
+      fallback: `Учётная запись`,
+      settings: `Настройки`,
+      signOut: `Выйти из учётной записи`,
+      status: {
+        away: `Нет на месте`,
+        online: `В сети`
+      },
+      unknown: `Неизвестно`
+    },
+    cabinedContentGate: {
+      goToEnginesCta: `Перейти к инструментам`,
+      goToLibraryCta: `Перейти в библиотеку`,
+      message: `Чтобы вы получили доступ к закрытым функциям и родительскому контролю, родитель или опекун должен закончить настройку вашей учётной записи. Попросите его проверить электронную почту.`,
+      requestPermissionCta: `Запросить разрешение`,
+      title: `Содержимое недоступно`
+    },
+    login: {
+      back: `Назад`,
+      browserHint: `Будет запущен ваш веб-браузер.`,
+      copyLink: `Скопировать ссылку для входа`,
+      copyLinkHint: `Браузер не открылся? Скопируйте ссылку для входа и вставьте её в браузер.`,
+      createAccount: `Создать учётную запись`,
+      environmentNotice: `Вы находитесь в среде «{{environment}}».`,
+      errorBody: `Вход в систему не завершён. Вернитесь в программу запуска Epic Games и повторите попытку.`,
+      errorTitle: `Что-то пошло не так`,
+      failed: `Ошибка авторизации`,
+      linkCopied: `Ссылка скопирована`,
+      linkCopyFailed: `Не удалось скопировать ссылку. Повторите попытку.`,
+      loading: `Загрузка`,
+      signIn: `Войти`,
+      signInPrompt: `Играли на другом устройстве? {{label}}, чтобы получить доступ к прогрессу и покупкам.`,
+      skip: `Пропустить`,
+      subtitleError: `Вход в систему не завершён. Попробуете ещё?`,
+      successBody: `Вы вошли. Закройте эту вкладку и вернитесь в программу запуска Epic Games.`,
+      successTitle: `Всё готово`,
+      switchToProduction: `Вернуться в среду Production`,
+      switchToProductionFailed: `Не удалось сохранить Production. Ваша среда не изменилась. Повторите попытку.`,
+      switchToProductionRestartNeeded: `Среда Production сохранена. Перезапустите программу запуска для завершения.`,
+      timedOut: `Истекло время ожидания вашей попытки входа. Попробуйте снова, когда будете готовы.`,
+      title: `Вход в Epic Games`,
+      tryAgain: `Повторить попытку`,
+      waitingBody: `Завершите вход, затем вернитесь сюда.`,
+      waitingTitle: `Продолжить в браузере`
+    }
+  },
+  v = e({
+    default: () => y
+  }),
+  y = {
+    actions: {
+      back: `Назад`,
+      cancel: `Отмена`,
+      change: `Изменить`,
+      clearSearch: `Очистить поиск`,
+      close: `Закрыть`,
+      closeDialog: `Закрыть окно диалога`,
+      confirm: `Подтвердить`,
+      dismissNotification: `Закрыть уведомление`,
+      dismissQueuedNotifications_one: `Скрыть ещё {{count}} уведомление`,
+      dismissQueuedNotifications_other: `Скрыть оставшиеся уведомления ({{count}})`,
+      ok: `ОК`,
+      open: `Открыть`,
+      retry: `Повторить`,
+      save: `Сохранить`,
+      view: `Смотреть`
+    },
+    badges: {
+      giveFeedback: `Оставить отзыв`,
+      giveFeedbackHint: `Сообщить о программной ошибке или оставить отзыв`,
+      openBuildDetails: `Открыть сведения о сборке`,
+      openSettings: `Открыть меню параметров…`,
+      previewFeedbackNotice: `You're using a preview version of the Epic Games Launcher. You can report any issues or submit suggestions using the ‘{{label}}’ button.`,
+      previewReleaseNotesHint: `Нажмите, чтобы узнать, что изменилось в каждой версии.`,
+      previewShort: `P`,
+      previewShortVersion: `P {{version}}`,
+      previewShortVersionOs: `P {{version}} ({{os}})`,
+      switchEnvironment: `Сменить окружение`,
+      switchReleaseChannel: `Переключить канал выпуска`
+    },
+    buildBranches: {
+      local: `Локальная сборка`
+    },
+    punctuation: {
+      colon: `:`
+    },
+    releaseChannels: {
+      canary: `Канал раннего тестирования`,
+      manual: `Канал ручной настройки`,
+      stable: `Стабильный канал`,
+      stage: `Канал тестирования`
+    },
+    states: {
+      error: `Что-то пошло не так`,
+      loading: `Загрузка...`,
+      offlineCached: `Не в сети — отображаются кэшированные данные`
+    },
+    toastSummary: {
+      moreNotifications_one: `Ещё {{count}} уведомление`,
+      moreNotifications_other: `Ещё уведомлений: {{count}}`
+    },
+    toastWindow: {
+      title: `Уведомления`
+    },
+    viewMode: {
+      ariaLabel: `Выберите режим просмотра`,
+      grid: `Сетка`,
+      list: `Список`
+    },
+    webviewFocus: {
+      fabEnd: `Конец контента Fab`,
+      fabStart: `Контент Fab`,
+      storeEnd: `Конец контента магазина`,
+      storeStart: `Контент магазина`
+    }
+  },
+  b = e({
+    default: () => x
+  }),
+  x = {
+    actions: {
+      cancel: `Отмена`,
+      clearHistoryForever: `Удалить историю`,
+      clearRecent: `Очистить список`,
+      install: `Установить`,
+      launch: `Запустить`,
+      pause: `Пауза`,
+      resume: `Продолжить`,
+      start: `Начать`,
+      viewDownloads: `Просмотр загрузок`
+    },
+    aria: {
+      actionProgress: `{{title}}: {{percent}}%`,
+      actionsList: `Элементы в загрузке «{{title}}»`,
+      activeDownload: `Активная загрузка: {{title}}`,
+      cancelDownloadFor: `Отменить загрузку для: {{title}}`,
+      cancelVerifyFor: `Отменить верификацию для: {{title}}`,
+      changeInstallLocation: `Изменить путь установки по умолчанию`,
+      clearCompleted: `Очистить завершённые загрузки`,
+      clearHistory: `Очистить историю загрузок`,
+      collapseHistory: `Свернуть историю загрузок`,
+      downloadNowFor: `Загрузить сейчас\xA0— {{title}}`,
+      expandHistory: `Развернуть историю загрузок`,
+      hideActions: `Скрыть содержимое загрузки «{{title}}»`,
+      install: `Установить: {{title}}`,
+      installProgress: `Ход установки: {{percent}}%`,
+      launch: `Запустить: {{title}}`,
+      pauseDownload: `Приостановить загрузку для: {{title}}`,
+      pauseWaitingFor: `Приостановить загрузку «{{title}}», ожидающую закрытия игры`,
+      preparingFor: `Подготовка: {{title}}`,
+      resumeDownload: `Продолжить загрузку для: {{title}}`,
+      showActions: `Показать, что входит в загрузку «{{title}}»`,
+      speedSeriesDownload: `График скорости загрузки`,
+      speedSeriesRead: `График скорости чтения`,
+      speedSeriesWrite: `График скорости записи`,
+      startVerify: `Начать проверку: {{title}}`,
+      statusProgress: `Прогресс ({{status}}): {{percent}}%`,
+      statusProgressIndeterminate: `{{status}}: {{title}}`,
+      statusProgressUnknown: `{{status}}: {{title}} — общий размер загрузки неизвестен`,
+      uninstallProgress: `Освобождение дискового пространства от: {{title}}`,
+      verifyProgress: `Проверка файлов: {{percent}}%`
+    },
+    artifact: {
+      buildVersion: `Сборка {{version}}`,
+      productBuild: `Сборка {{product}}`,
+      productBuildVersion: `{{product}}\xA0— сборка {{version}}`
+    },
+    empty: {
+      hint: `Загрузки и обновления будут появляться здесь.`,
+      title: `Нет активных загрузок`
+    },
+    eta: {
+      calculating: `Подсчёт…`,
+      complete: `Завершено`
+    },
+    header: {
+      collapseAria: `Вернуть загрузки в главное окно`,
+      detachAria: `Открыть загрузки в новом окне`,
+      settingsAria: `Открыть настройки`
+    },
+    indicator: {
+      ariaInProgress: `{{status}}: {{name}} {{percent}}%`,
+      ariaInProgressUnknown: `{{status}}: {{name}} — прогресс неизвестен`,
+      ariaProgressBar: `Прогресс загрузки`,
+      downloading: `Загрузка…`
+    },
+    manage: {
+      label: `Загрузки`
+    },
+    meta: {
+      downloaded: `Загружено`,
+      sizeUnknown: `Общий размер неизвестен`,
+      verified: `Подтверждено`,
+      verifyLabel: `Проверка файлов`,
+      verifyProgress: `Проверено: {{verified}} из {{total}}`,
+      written: `Записано`
+    },
+    operation: {
+      itemCount_one: `{{count}} элемент`,
+      itemCount_other: `Элементов: {{count}}`,
+      sizeAndPercent: `{{size}} | {{percent}}%`
+    },
+    pageTitle: `Загрузки`,
+    panels: {
+      downloadSpeed: `Скорость загрузки`,
+      series: {
+        download: `Загрузка`,
+        read: `Чтение`,
+        write: `Запись`
+      },
+      verifyingNote: `Проверка установленных файлов — нет сетевой активности.`
+    },
+    relativeTime: {
+      justNow: `только что`
+    },
+    rowActions: {
+      downloadNow: `Скачать сейчас`,
+      moreActions: `Больше действий для: {{title}}`,
+      moveDown: `Переместить вниз`,
+      moveToTop: `Переместить наверх`,
+      moveUp: `Переместить вверх`,
+      viewInDevelop: `Открыть в разделе «Разработка»`,
+      viewInLibrary: `Посмотреть в библиотеке`
+    },
+    sections: {
+      downloadHistory: `История загрузок`,
+      downloading: `Загрузка`,
+      failed: `Ошибка`,
+      queued: `В очереди`,
+      recentlyUpdated: `Недавно завершённые`,
+      scheduled: `Запланировано`
+    },
+    status: {
+      completed: `Завершено`,
+      dataDriveFullDetail: `{{drive}} is full. The launcher needs space there.`,
+      diskFullDetail: `На {{drive}} нет свободного места`,
+      downloading: `Загрузка`,
+      driveNotResponding: `Диск не отвечает`,
+      driveNotRespondingDetail: `Диск установки не отвечает. Убедитесь, что он подключён и исправен.`,
+      finalizing: `Завершение`,
+      installingFiles: `Установка файлов`,
+      needsSpaceDetail: `Требуется: {{need}}, доступно: {{free}}`,
+      paused: `Приостановлено`,
+      pausing: `Приостановка…`,
+      percent: `{{percent}}%`,
+      preparing: `Подготовка`,
+      queued: `В очереди`,
+      queuedDetailBehind: `Ожидание текущей загрузки`,
+      queuedDetailPaused: `Текущая загрузка приостановлена`,
+      queuedVerify: `В очереди — необходима проверка файлов`,
+      reclaimed: `Возвращено: {{reclaimed}} из {{total}}`,
+      repairing: `Исправление`,
+      starting: `Запуск…`,
+      uninstalling: `Возвращение места на диске`,
+      verifying: `Проверка`,
+      waitingForDiskSpace: `Ожидание свободного места на диске`,
+      waitingForExit: `Ожидание закрытия игры`,
+      waitingForGameExit: `Ожидание закрытия игры «{{game}}»`,
+      waitingForNetwork: `Ожидание подключения к сети`
+    },
+    storage: {
+      barLabel: `{{name}} — {{usage}}`,
+      dataDriveFull: `{count, plural, one {{drive} is full. # download is paused. Free up space, then resume it.} other {{drive} is full. # downloads are paused. Free up space, then resume them.}}`,
+      defaultInstallLocation: `Место установки игр`,
+      driveFull_one: `На {{drive}} нет свободного места. Загрузок в ожидании: {{count}}. Освободите место, а затем возобновите загрузки.`,
+      driveFull_other: `На {{drive}} нет свободного места. Загрузок в ожидании: {{count}}. Освободите место, а затем возобновите загрузки.`,
+      free: `Свободно {{free}} из {{total}}`,
+      gamesAndToolsInstallLocation: `Место установки игр и инструментов для разработчиков`,
+      localDisk: `Локальный диск`,
+      queuedNeed: `Для загрузок в очереди требуется около {{needed}}. Свободно на {{drive}}: {{free}}.`,
+      title: `Место на диске`,
+      toolsInstallLocation: `Место установки инструментов для разработчиков`,
+      usage: `Занято: {{used}} из {{total}}`
+    },
+    toasts: {
+      dataDriveFull: `{{drive}} is full. The launcher needs space there for its own files, so your downloads are paused. Free up space, then resume them.`,
+      driveFull: `На {{drive}} нет свободного места. Освободите место, а затем возобновите загрузки.`
+    },
+    tooltip: {
+      cancel: `Отмена`,
+      cancelNeedsPause: `Поставьте на паузу для отмены`,
+      cancelVerify: `Отмена верификации`,
+      pause: `Пауза`,
+      resume: `Продолжить`
+    }
+  },
+  S = e({
+    default: () => C
+  }),
+  C = {
+    byCode: JSON.parse(`{"ADDON_NOT_READY":"Часть этой игры ещё не установлена или не обновлена. Возобновите установку или обновление игры, либо отключите дополнение в разделе {{label}}, а затем попробуйте снова.","ALREADY_INSTALLING":"Уже устанавливается или установлено.","ARTIFACT_NOT_RELEASED":"Этот продукт пока недоступен. Загляните ближе к дате выхода.","AUTH_ERROR":"Не удалось войти в систему. Выполните вход заново.","CACHE_CORRUPTED":"Локальные данные были повреждены и сброшены.","COMPONENT_LIST_UNAVAILABLE":"Не удалось прочитать параметры установки этой игры. Проверьте подключение и повторите попытку.","DATA_DRIVE_FULL":"Диск с данными программы запуска переполнен. Освободите место и попробуйте снова.","DOWNLOAD_ERROR":"Не удалось завершить загрузку.","DOWNLOAD_NOT_PERMITTED":"Сейчас этот продукт нельзя загрузить с этой учётной записью.","ENGINE_EDITOR_RUNNING":"Эти файлы используются редактором Unreal Engine. Закройте его и повторите попытку.","EOS_ERROR":"Функция Epic Online Services не отвечает. Некоторые социальные и внутриигровые функции могут быть недоступны.","EULA_DECLINED":"Чтобы продолжить, необходимо принять условия Лицензионного соглашения.","EULA_UNVERIFIED":"Не удалось проверить лицензионное соглашение этой игры. Подключитесь к интернету и повторите попытку.","FAB_ANOTHER_BUILD_OFFLINE":"Вы сейчас не в сети. Загруженная копия этого продукта несовместима с этой версией движка. Подключитесь к интернету, чтобы продолжить.","FAB_ERROR":"Fab не удалось выполнить операцию. Повторите попытку позже.","FEEDBACK_CONTENT_REJECTED":"К сожалению, мы не можем отправить этот отзыв, поскольку он содержит неприемлемые выражения, изображения или личную информацию. Перефразируйте свой отзыв или удалите снимок экрана.","FEEDBACK_REJECTED":"Служба обратной связи отклонила этот отчёт. Это не проблема со входом в систему, поэтому повторный вход не поможет. Попробуйте другую сеть, если проблема повторится.","FEEDBACK_TOO_LARGE":"Этот отчёт слишком большой для отправки. Попробуйте сделать снимок экрана меньшего размера или отправьте отчёт без него.","FILES_IN_USE":"Некоторые файлы используются, поэтому не удалось завершить операцию. Закройте использующие их программы и повторите попытку.","FILES_STAY_DAMAGED":"Некоторые файлы этой игры остались повреждёнными даже после повторной многократной загрузки. Это означает, что их меняет компонент системы или программа компьютера, например, антивирус, оперативная память или накопитель. Проверьте их или установите игру на другой диск.","GAME_IN_ACTIVE_OPERATION":"Эта игра устанавливается, обновляется или проверяется. Повторите попытку, когда этот процесс завершится.","IMPORTED_SELECTION_UNAVAILABLE":"Данные установки этой игры из предыдущей программы запуска отсутствуют, поэтому возобновить её загрузку невозможно. Удалите игру и установите её заново.","INSTALLATION_NEEDS_REPAIR":"Этой игре требуется установленный обязательный компонент, но его установочные данные неполны. Восстановите установку и попробуйте ещё раз.","INSTALL_DRIVE_CORRUPT":"На диске, на который установлена эта игра, обнаружены ошибки. Проверьте диск на наличие ошибок или установите игру на другой диск.","INSTALL_FOLDER_NOT_WRITABLE":"Программа запуска не имеет разрешения на изменение файлов в папке этой игры, так как она доступна только для чтения или защищена.","INSTALL_FOLDER_REMOVED":"Папка установки этой игры отсутствует. Установите её заново, чтобы начать игру.","INSTALL_LOCATION_NOT_RESPONDING":"Диск установки перестал отвечать на запросы. Убедитесь, что он подключён и исправен, а затем повторите попытку.","INSTALL_LOCATION_OCCUPIED":"Приложение уже установлено в этой папке. Выберите другое расположение.","INSTALL_LOCATION_UNAVAILABLE":"Место установки недоступно. Переподключите диск или выберите другое расположение и попробуйте снова.","INSTALL_SELECTION_MATCHED_NOTHING":"В этой сборке нет ни одного из выбранных компонентов, поэтому загружать нечего. Откройте параметры установки и заново выберите компоненты.","INSTALL_TREE_INCOMPLETE":"Установка или обновление этой игры либо одного из её дополнений ещё не завершены. Возобновите процесс, а затем повторите попытку.","INSUFFICIENT_DISK_SPACE":"Недостаточно места на диске. Освободите место и попробуйте снова.","INVALID_INPUT":"Предоставленная вами информация недействительна.","INVALID_STATE":"Программа запуска находится в непредвиденном состоянии. Перезапустите программу запуска.","IO_ERROR":"Произошла ошибка файловой системы.","LAUNCHER_DATA_ACCESS_DENIED":"The launcher can't write to its own data folder. Check that folder's permissions, then try again.","LAUNCHER_DATA_REMOVAL_IN_PROGRESS":"Данные программы запуска уже удаляются.","LAUNCHER_DATA_REMOVAL_ISOLATED_DEFAULT_ROOT":"Нельзя удалить данные программы запуска, пока изолированная учётная запись использует вашу обычную папку данных.","LAUNCHER_DATA_REMOVAL_REFUSED":"Что-то ещё запущено. Закройте это и повторите попытку.","LAUNCHER_DATA_REMOVED":"Данные программы запуска удалены. Перезапустите программу запуска, чтобы продолжить.","LAUNCHER_DATA_WRITE_FAILED":"The launcher couldn't save to its own data folder. Try again.","LOOPBACK_BIND_FAILED":"Для входа в систему требуется локальный порт, который не удалось открыть на этом компьютере. Повторите попытку и перезагрузите компьютер, если проблема повторится.","LOOPBACK_BIND_NOT_PERMITTED":"Для входа в систему требуется локальный порт, но программа безопасности на этом компьютере блокирует его. Проверьте настройки брандмауэра и попробуйте снова.","LOOPBACK_PORT_UNAVAILABLE":"На этом компьютере не оказалось свободного локального порта для завершения входа. Повторите попытку через некоторое время. Если проблема не исчезнет, перезагрузите компьютер.","NETWORK_ERROR":"Ошибка сети. Проверьте подключение и повторите попытку.","NOT_ENTITLED":"This isn't in your account yet. Try again to accept its license and add it.","NOT_FOUND":"Запрашиваемый элемент не найден.","PARENT_DIRECTORY_MISMATCH":"Это дополнение можно установить только в папку игры. Установите его из самой игры.","PARENT_INSTALL_STARTING":"Игра, в которой работает этот контент, ещё начинает устанавливаться. Повторите попытку позже.","PARENT_NOT_INSTALLED":"Это предназначено для игры, которая сейчас не установлена. Установите эту игру, затем попробуйте ещё раз.","PLATFORM_UNAVAILABLE":"Этот продукт недоступен на вашей платформе.","PREREQ_INSTALL_FAILED":"Не удалось установить компонент, необходимый для этой игры, поэтому запуск игры невозможен. Повторите попытку или восстановите установку.","PRODUCT_NOT_AVAILABLE":"Этот продукт недоступен для вашей учётной записи.","PROJECT_NAME_TAKEN":"Папка с таким именем проекта уже существует в этом месте. Измените имя или расположение.","PROJECT_UNAVAILABLE":"Этот проект был перемещён или удалён, либо его файл не удаётся прочитать.","RATE_LIMITED":"Вы делаете это слишком часто. Подождите немного и повторите попытку.","SELF_UPDATE_NOT_WRITABLE":"У вас нет разрешения на обновление программы запуска в её текущей папке. Обратитесь к администратору для установки обновления или переместите программу запуска в папку, к которой у вас есть доступ.","SELF_UPDATE_UNAVAILABLE":"Обновление программы запуска сейчас недоступно для установки. Повторите попытку позже.","SERIALIZATION_ERROR":"Программа запуска получила непредвиденные данные от сервиса.","SERVER_ERROR":"Одна из служб недоступна. Попробуйте снова позже.","SIGN_IN_ALREADY_IN_PROGRESS":"Авторизация всё ещё завершается. Подождите немного и повторите попытку.","UPDATE_REQUIRED":"Эта игра обновляется. Вы сможете сыграть, когда обновление завершится."}`),
+    byCodeOnMac: {
+      INSTALL_DRIVE_CORRUPT: `На диске, на который установлена эта игра, обнаружены ошибки. Исправьте их с помощью функции «Первая помощь» в приложении «Дисковая утилита» на macOS или установите игру на другой диск.`
+    },
+    byCodeOnWindows: {
+      FILES_STAY_DAMAGED: `Некоторые файлы этой игры остались повреждёнными даже после повторной многократной загрузки. Это означает, что их меняет компонент системы или программа на этом компьютере. Запустите средство диагностики памяти Windows, проверьте настройки антивируса или установите игру на другой диск.`,
+      INSTALL_DRIVE_CORRUPT: `На диске, на который установлена эта игра, обнаружены ошибки. Исправьте их с помощью средства проверки диска Windows или установите игру на другой диск.`
+    },
+    byStage: {
+      credential_rejected: `Вход отклонён. Выполните вход повторно.`,
+      forbidden: `У вашей учётной записи нет доступа.`,
+      not_authenticated: `Для этого нужно войти в учётную запись.`,
+      refresh_transient: `Не удалось связаться с вашей учётной записью Epic. Проверьте подключение и повторите попытку.`,
+      session_cap_reached: `В вашей учётной записи сейчас слишком много активных сеансов. Повторите попытку через несколько минут.`,
+      session_expired: `Ваш сеанс истёк. Выполните вход повторно.`,
+      user_cancelled: `Вход отменён.`
+    },
+    navFailure: {
+      body: `Проверьте подключение к интернету и перезагрузите страницу.`,
+      reload: `Перезагрузить`,
+      reloading: `Перезагрузка`,
+      title: `Не удалось загрузить эту страницу`
+    },
+    unknown: `Произошла ошибка. Попробуйте снова.`
+  },
+  w = e({
+    default: () => T
+  }),
+  T = {
+    accept: `Принять`,
+    accepting: `Принимается…`,
+    dismiss: `Закрыть`,
+    intro: `Ознакомьтесь и примите соглашение ниже, чтобы продолжить.`,
+    placeholder: `Полное соглашение доступно на сайте Epic Games. Продолжая, вы принимаете его условия.`,
+    readAndAgree: `Я прочитал(-а) лицензионное соглашение с конечным пользователем и согласен(-на) с ним`,
+    title: `Лицензионное соглашение с конечным пользователем`
+  },
+  E = e({
+    default: () => D
+  }),
+  D = {
+    badge: {
+      aria: `Управляется {{store}}. Обновления не управляются Epic Games.`
+    },
+    filters: {
+      source: `Источник`
+    },
+    launch: {
+      failed: `Мы не смогли передать эту игру в {{store}}. Откройте {{store}} и запустите её оттуда.`
+    },
+    metadata: {
+      attribution: `Метаданные предоставлены IGDB.com`
+    },
+    settings: {
+      description: `Показать установленные игры {{store}} в вашей библиотеке`,
+      error: {
+        generic: `Не удалось завершить поиск игр {{store}}. Попробуйте ещё раз.`,
+        internal: `Произошла ошибка при поиске игр {{store}}, поэтому ничего не было добавлено.`,
+        permissionDenied: `У нас нет разрешения читать записи {{store}}, поэтому ничего не было добавлено.`,
+        recordsUnreadable: `Не удалось прочитать записи {{store}}, поэтому ничего не было добавлено. Повторите попытку позже.`
+      },
+      result: {
+        found_one: `Найдена {{count}} игра.`,
+        found_other: `Найдено игр: {{count}}.`,
+        found_zero: `Игры не найдены.`
+      },
+      storesDisclaimer: `Epic only scans supported {{stores}} game folders. Changes update automatically, and launching a game also opens its {{storesOr}} launcher.`,
+      storesDisclaimerTitle: `{{stores}} game folders`,
+      title: `Показать игры {{store}}`
+    },
+    unavailable: {
+      note: `Управление в {{store}}`,
+      tooltip: `Приложение {{store}} установило эту игру и управляет ею. Откройте приложение {{store}}, чтобы установить, обновить или восстановить её.`
+    }
+  },
+  ee = e({
+    default: () => O
+  }),
+  O = {
+    addToProject: {
+      cancel: `Отмена`,
+      createProject: {
+        create: `Создать проект`,
+        creating: `Создание…`,
+        title: `Создать проект`
+      },
+      deploy: `Добавить к проекту`,
+      deploying: `Добавление…`,
+      engineInstall: `Установка`,
+      engineRow: `Unreal Engine {{version}}`,
+      engineUnknown: `Неизвестный движок`,
+      engineVersion: `UE {{version}}`,
+      filterAriaLabel: `Фильтровать проекты`,
+      filterPlaceholder: `Фильтровать проекты`,
+      incompatibleNote: `Версия движка этого проекта может быть несовместима. Ресурс может не загрузиться.`,
+      loading: `Поиск совместимых целей…`,
+      location: {
+        change: `Изменить…`,
+        createIn: `Создать новый проект в`,
+        defaultUnknown: `Папка проектов Unreal по умолчанию`,
+        pickFailed: `Не удалось открыть инструмент выбора папки. Повторите попытку.`
+      },
+      noEngines: `Совместимые установки Unreal Engine не найдены`,
+      noEnginesHint: `Установите совместимую версию Unreal Engine, затем повторите попытку.`,
+      noMatches: `Нет совпадений с: {{query}}.`,
+      noProjects: `Проекты Unreal Engine не найдены`,
+      noProjectsHint: `Откройте проект в Unreal Engine и попробуйте снова.`,
+      noneCompatible: `Ни одна из ваших целей не соответствует версиям движка этого ресурса. Тем не менее вы можете добавить это ниже.`,
+      notListed: `Проекта нет в списке?`,
+      plugin: {
+        buildsUnknown: `Не удаётся определить, какие версии Unreal Engine поддерживает этот плагин. Снова откройте плагин на вкладке Fab и повторите попытку.`,
+        engineSecondary: `Установка · {{compat}}`,
+        install: `Установить`,
+        noTargets: `Некуда установить этот плагин`,
+        noTargetsHint: `Для установки этого плагина нужна версия Unreal Engine, установленная через программу запуска. Установите одну из версий движка на вкладке Unreal Engine и повторите попытку.`,
+        projectEngineUnknown: `Не удаётся определить версию движка этого проекта. В проекте не указана используемая версия Unreal Engine, поэтому нельзя определить, какую сборку плагина загрузить. Вместо этого установите плагин в движок, а затем вручную скопируйте его в проект.`,
+        projectEngineUnsupported: `У этого плагина нет сборки для Unreal Engine {{version}}. Выберите проект на поддерживаемой версии движка или установите плагин непосредственно в движок.`,
+        resume: `Продолжить`,
+        starting: `Запуск…`,
+        status: {
+          absent: `Установить`,
+          elsewhere: `Установлено в {{engine}}`,
+          elsewhereUnknown: `Установлено в другой версии движка`,
+          incomplete: `Продолжить`,
+          installed: `Установлено`
+        },
+        title: `Установить плагин`
+      },
+      sort: {
+        alphabetical: `По алфавиту`,
+        ariaLabel: `Сортировать проекты`,
+        label: `Сортировка`,
+        modified: `Последнее изменение`,
+        version: `Версия`
+      },
+      status: {
+        compatible: `Совместимо`,
+        engineNotFound: `Движок не найден`,
+        incompatible: `Несовместимо`,
+        lenient: `Может работать`
+      },
+      title: `Добавить к проекту`,
+      toasts: {
+        added: `Добавлено в: {{name}}`,
+        failed: `Не удалось добавить в проект`
+      }
+    },
+    downloadError: {
+      expired: `Срок действия этой ссылки на загрузку Fab истёк. Откройте ресурс с вкладки «Fab», чтобы загрузить его повторно.`,
+      failed: `Загрузка Fab не удалась. Повторите попытку на вкладке «Fab».`
+    },
+    export: {
+      bulkNone: `Не удалось экспортировать в {{app}}`,
+      bulkSummary: `Экспортировано в {{app}}: {{ok}} из {{total}}`,
+      error: `Не удалось экспортировать в {{app}}`,
+      genericTarget: `ваше приложение`,
+      success: `Выполнен экспорт в {{app}}`,
+      warning: `Экспортировано в {{app}} с предупреждениями.`
+    },
+    reveal: {
+      onDisk: `Показать на диске`
+    }
+  },
+  k = e({
+    default: () => A
+  }),
+  A = {
+    cancel: `Отмена`,
+    consent: `The information you include is sent to Epic`,
+    description: {
+      charCount: `{{current}} из {{max}}`,
+      charCountAria: `Использовано символов: {{current}} из {{max}}`,
+      label: `Поделитесь своими мыслями`,
+      placeholder: `Сообщите о программной ошибке, запросите функцию или поделитесь мыслями. Чем больше подробностей вы предоставите, тем лучше.`
+    },
+    error: {
+      title: `Не удалось отправить обратную связь`
+    },
+    history: {
+      copyFailed: `Не удалось скопировать. Ваш код: {{code}}.`,
+      emptyDescription: `Ваш отзыв появится здесь после отправки`,
+      emptyTitle: `Пока нет обратной связи`,
+      help: `Ваши недавние коды сохранены на этом устройстве.`,
+      loadFailed: `Не удалось загрузить историю отзывов.`,
+      settingLabel: `История обратной связи`,
+      title: `История обратной связи`
+    },
+    modalTitle: `Оставить отзыв`,
+    personalDataNotice: `Не указывайте персональную информацию, такую как имя, адрес или платёжные данные, в своём отзыве или снимке экрана.`,
+    screenshot: {
+      attach: `Прикрепить снимок экрана`,
+      change: `Изменить снимок экрана`,
+      dragHint: `or drag one here`,
+      dropOverlay: `Drop screenshot to attach`,
+      pasteFailed: `Не удалось прочитать изображение. Попробуйте прикрепить его.`,
+      pastedName: `Прикреплённый снимок экрана`,
+      remove: `Удалить снимок экрана`,
+      removeShort: `Удалить`,
+      tooLarge: `Изображение слишком большое. Используйте изображение меньшего размера.`
+    },
+    submit: `Отправить`,
+    submitting: `Отправляется…`,
+    submittingHelp: `Это может занять некоторое время.`,
+    success: {
+      body: `Общаетесь со службой поддержки Epic Games? Дайте им этот код. Если нет, всё готово.`,
+      copied: `Скопировано`,
+      copy: `Скопировать код`,
+      done: `Готово`,
+      title: `Спасибо за ваш отзыв`
+    },
+    uploadLogs: {
+      label: `Выгрузить журналы`
+    }
+  },
+  j = e({
+    default: () => M
+  }),
+  M = {
+    removeV1: {
+      blocked: {
+        downloadInProgress: `В старой программе запуска Epic Games по-прежнему останавливается загрузка или восстановление. Подождите немного, а затем выберите {{label}} ещё раз.`,
+        notMovedWarning: `Игры и движки из старой программы запуска ещё не перенесены в новую программу запуска. Если вы удалите её другим способом сейчас, они также будут удалены.`,
+        processRunning: `Запущено: {{title}} ({{process}}). Игра была установлена в старой программе запуска Epic Games. Закройте её, а затем снова выберите {{label}}.`,
+        v1NotClosed: `Не удалось закрыть старую программу запуска Epic Games. Закройте её вручную, а затем снова выберите {{label}}.`
+      },
+      intro: `Чтобы использовать новую программу запуска Epic Games, вам нужно удалить старую.`,
+      notice: {
+        couldNotStart: {
+          body: `Старая программа запуска Epic Games всё ещё установлена. Вы можете удалить её в «Настройках» Windows.`,
+          title: `Не удалось начать удаление`
+        },
+        dismiss: `Понятно`,
+        elevationDeclined: {
+          body: `Вы не предоставили разрешение в запросе Windows, поэтому старая программа запуска Epic Games всё ещё установлена.`,
+          title: `Старая программа запуска не удалена`
+        },
+        keptToProtectGames: {
+          message: `Некоторые установленные игры не удалось перенести в новую программу запуска, поэтому старая программа запуска Epic Games не была удалена.`,
+          title: `Старая программа запуска сохранена для защиты ваших игр`,
+          warning: `При её удалении вручную также будут удалены все игры, которыми она ещё управляет.`
+        },
+        notInstalled: {
+          body: `Старая программа запуска Epic Games больше не установлена на вашем компьютере.`,
+          title: `Старая программа запуска уже удалена`
+        },
+        notNow: `Позже`,
+        notRemoved: {
+          body: `Старая программа запуска Epic Games всё ещё установлена.`,
+          title: `Старая программа запуска не удалена`
+        },
+        outOfTries: {
+          body: `Не удалось удалить старую программу запуска Epic Games, и этот запрос больше не появится.`,
+          title: `Старая программа запуска всё ещё установлена`
+        },
+        removed: {
+          body: `Старая программа запуска Epic Games была удалена. Ваши установленные игры всё ещё находятся на вашем устройстве и теперь доступны в новой программе запуска.`,
+          dismiss: `Продолжить`,
+          title: `Перенос завершён`
+        },
+        removedPendingRestart: {
+          body: `Старая программа запуска Epic Games была удалена, но для завершения удаления её файлов необходимо перезагрузить Windows.`,
+          title: `Перезапустите, чтобы завершить удаление старой программы запуска`
+        },
+        showInFinder: `Показать в Finder`,
+        trashNotRemoved: {
+          body: `Старая программа запуска Epic Games всё ещё установлена.`,
+          detail: `Вы также можете удалить её вручную с помощью Finder.`,
+          quitFirst: `Если она открыта, закройте её, а затем выберите {{button}}.`,
+          title: `Не удалось удалить старую программу запуска`
+        },
+        trashOutOfTries: {
+          body: `Не удалось удалить старую программу запуска Epic Games, и этот запрос больше не появится.`,
+          detail: `Вы можете удалить её самостоятельно, переместив из папки «Программы» в «Корзину».`,
+          title: `Старая программа запуска всё ещё установлена`
+        },
+        trashPermissionDenied: {
+          body: `Выберите «Показать в Finder», а затем переместите старую программу запуска Epic Games в Корзину. macOS может запросить ваш пароль.`,
+          title: `Завершите удаление старой программы запуска`
+        },
+        tryAgain: `Попробовать снова`,
+        v1NotClosed: {
+          body: `Не удалось закрыть старую программу запуска Epic Games. Закройте её вручную, а затем повторите попытку удаления.`,
+          title: `Закройте старую программу запуска`
+        },
+        windowsSettings: `Вы можете удалить её в «Настройках» Windows.`
+      },
+      points: {
+        closeV1: `Если старая программа запуска Epic Games запущена, она будет закрыта.`,
+        games: `Установленные игры останутся на вашем диске.`,
+        importGames: `Ваши установленные игры в первую очередь попадают в новую программу запуска.`,
+        permission: `Windows может запросить разрешение.`,
+        relaunch: `В процессе удаления новая программа запуска закроется и откроется снова. В небольшом окне будет показываться прогресс.`,
+        trash: `Старая программа запуска Epic Games будет удалена.`
+      },
+      pointsLead: `При удалении:`,
+      progressTitle: `Удаление старой программы запуска Epic Games`,
+      remove: `Удалить`,
+      step: {
+        closingV1: `Закрытие старой программы запуска Epic Games`,
+        handedOff: `Закрытие программы запуска`,
+        importing: `Добавление установленных игр`,
+        removing: `Начало удаления`,
+        removingTrash: `Перемещение старой программы запуска в Корзину`
+      },
+      stepHint: {
+        closingV1: `Это может занять некоторое время`,
+        handedOff: `Она снова откроется после завершения удаления`,
+        importing: `Это может занять несколько минут`,
+        removing: `Это займёт совсем немного времени`
+      },
+      title: `Удаление старой программы запуска Epic Games`
+    },
+    welcome: {
+      body: `Вас ожидают повышенная производительность, более плавная навигация и новые способы играть и творить.`,
+      getStarted: `Начать`,
+      step: {
+        checking: `Проверяем предыдущую программу запуска`,
+        importing: `Добавление установленных игр`,
+        migrating: `Перенос настроек и данных для входа`
+      },
+      stepHint: {
+        importing: `Это может занять несколько минут`,
+        migrating: `Это может занять некоторое время`
+      },
+      title: `Программа запуска Epic Games стала лучше`
+    }
+  },
+  N = e({
+    default: () => P
+  }),
+  P = {
+    actions: {
+      addToCollection: `Добавить в коллекцию`,
+      addToFavorites: `Добавить в избранное`,
+      apply: `Применить`,
+      applyChanges: `Применить изменения`,
+      browse: `Обзор`,
+      browseStore: `Просмотреть магазин`,
+      cancelDownload: `Отменить загрузку`,
+      cancelMove: `Отменить перемещение`,
+      cancelRepair: `Отменить исправление`,
+      cancelVerify: `Отменить проверку`,
+      create: `Создать`,
+      createNewCollection: `Создать коллекцию`,
+      exploreAddons: `Просмотр дополнений`,
+      gameAchievements: `Игровые достижения`,
+      goToStorePage: `Перейти на страницу в магазине`,
+      hideFromLibrary: `Скрыть из библиотеки`,
+      install: `Установить`,
+      launch: `Запустить`,
+      manage: `Управление`,
+      manageAddons: `Управление дополнениями`,
+      move: `Переместить`,
+      moveToTopOfQueue: `Переместить в начало очереди`,
+      openInstallLocation: `Откройте путь для установки`,
+      options: `Настройки`,
+      pause: `Пауза`,
+      pauseWhileDriveNotRespondingAria: `Ожидание диска установки. Приостановить загрузку`,
+      pauseWhileWaitingForDiskSpaceAria: `Ожидание свободного места на диске, приостановить загрузку`,
+      pauseWhileWaitingForNetworkAria: `Ожидание сети, приостановить загрузку`,
+      play: `Играть`,
+      refreshBuildCatalogInfo: `Обновить сведения`,
+      removeFromFavorites: `Удалить из избранного`,
+      repair: `Исправить`,
+      resume: `Продолжить`,
+      seeAvailableAddons: `Просмотреть доступные дополнения`,
+      showFortniteLogs: `Показать журналы Fortnite`,
+      unhide: `Показать`,
+      uninstall: `Удалить`,
+      update: `Обновить`,
+      verify: `Подтвердить`,
+      view: `Смотреть`
+    },
+    addons: {
+      availabilityAndPresence: `{{availability}} · {{presence}}`,
+      calculating: `Подсчёт…`,
+      empty: `Для этой игры нет доступных дополнений.`,
+      notOnThisPlatform: `Недоступно на этой платформе`,
+      onDisk: `Установлено`,
+      sizeUnavailable: `Нет данных о размере`,
+      title: `Управление дополнениями: {{title}}`,
+      toInstall: `{count, plural, one {# add-on to install} other {# add-ons to install}}`,
+      toUninstall: `{count, plural, one {# add-on to uninstall} other {# add-ons to uninstall}}`,
+      toggle: `Переключить: {{title}}`,
+      viewHint: `Установите эту игру, чтобы добавить или удалить дополнения к ней.`,
+      viewTitle: `Доступные дополнения: {{title}}`,
+      wantedNotOnDisk: `Выбрано, но не установлено`
+    },
+    cabinedLaunchGate: {
+      launchCta: `Запустить`,
+      messageOne: `Из-за вашего возраста некоторые функции будут недоступны до тех пор, пока ваш родитель или опекун не предоставит вам разрешение на их использование.`,
+      messageTwo: `Вы можете столкнуться с ошибкой при попытке запустить этот контент.`,
+      requestPermissionCta: `Запросить разрешение`,
+      title: `Попросите разрешения у родителя или опекуна`
+    },
+    card: {
+      addToFavoritesAria: `Добавить в избранное: {{title}}`,
+      downloadDriveNotRespondingAria: `{{title}}: загрузка приостановлена. Ожидается диск установки`,
+      downloadProgressAria: `Прогресс загрузки: {{title}}`,
+      downloadWaitingForDiskSpaceAria: `{{title}}: загрузка ожидает свободного места на диске`,
+      downloadWaitingForNetworkAria: `Загрузка игры «{{title}}» ожидает подключения к сети`,
+      hiddenBadge: `Скрыто`,
+      hiddenLabel: `{{title}} — скрыто`,
+      optionsAria: `Параметры: {{title}}`,
+      removeFromFavoritesAria: `Удалить из избранного: {{title}}`,
+      sandboxLabel: `{{title}} ({{sandbox}})`
+    },
+    cloudSaves: {
+      conflict: {
+        cancel: `Отменить запуск`,
+        cloud: `В облаке`,
+        cloudConsequence: `Сохранения на этом устройстве будут заменены. Перед этим будет создана резервная копия локальных сохранений.`,
+        local: `На этом устройстве`,
+        localConsequence: `После игры сохранения с этого устройства заменят сохранения в облаке.`,
+        message: `Сохранения на этом устройстве и в облаке не совпадают. Выберите, какие сохранения использовать в игре.`,
+        newer: `Новее`,
+        noSaves: `Нет сохранений`,
+        older: `Старее`,
+        same: `Одинаковое время изменения`,
+        title: `Конфликт при синхронизации с облаком`,
+        unknownDate: `Время последнего изменения неизвестно`,
+        useCloud: `Использовать облачные сохранения`,
+        useLocal: `Использовать локальные сохранения`
+      },
+      exitConflict: {
+        later: `Решить позже`,
+        localConsequence: `Сохранения в облаке будут заменены.`,
+        message: `Другое устройство сохранило данные в облаке во время этого сеанса, поэтому ваши сохранения не были отправлены в облако. Выберите, какую копию оставить.`,
+        title: `Ваши облачные сохранения изменились, пока вы играли`,
+        useCloud: `Использовать облачные сохранения`,
+        useLocal: `Оставить сохранения этого устройства`
+      },
+      pullFailed: {
+        cancel: `Отменить запуск`,
+        message: `Не удалось загрузить сохранения из облака. Повторите попытку или используйте для игры сохранения на этом устройстве.`,
+        playAnyway: `Всё равно играть`,
+        remember: `Remember my choice for this game`,
+        retry: `Попробовать снова`,
+        title: `Не удалось синхронизировать сохранения`
+      },
+      status: {
+        error: `Не удалось синхронизировать сохранения`,
+        errorDetail: `Не удалось синхронизировать сохранения. Мы продолжим попытки синхронизации.`,
+        syncing: `Синхронизация сохранений`
+      },
+      syncConflict: {
+        cancel: `Отмена`,
+        localConsequence: `Локальные сохранения останутся без изменений. Данные из облака загружаться не будут.`,
+        message: `Сохранения на этом устройстве и в облаке не совпадают. Выберите, какую копию оставить.`,
+        title: `Ваши сохранения не совпадают`,
+        useLocal: `Оставить сохранения этого устройства`
+      }
+    },
+    contextMenu: {
+      copyVersion: `Скопировать версию`,
+      gameActions: `Игровые действия`,
+      version: `Версия`,
+      versionCopied: `Версия скопирована`,
+      viewDebugInfo: `Просмотреть информацию для отладки`
+    },
+    failure: {
+      componentListUnavailableAddon: `Не удалось прочитать параметры установки {{addon}}. Проверьте подключение и повторите попытку.`,
+      dataDriveFull: `The drive with the launcher's data is full. Free up space there, then resume.`,
+      diskFull: `Недостаточно места на диске. Освободите место и попробуйте снова.`,
+      driveNotResponding: `Диск установки перестал отвечать на запросы. Убедитесь, что он подключён и исправен, а затем повторите попытку.`,
+      filesInUse: `Некоторые файлы используются. Закройте программы, использующие {{title}}, и повторите попытку.`,
+      filesInUseEngine: `Закройте редактор Unreal и все остальные программы, использующие этот движок, а затем повторите попытку.`,
+      generic: `Произошла ошибка. Повторите попытку. Если ошибка не исчезнет, удалите игру и установите её заново`,
+      importedSelectionUnavailableAddon: `Данные установки для {{addon}} из предыдущей программы запуска отсутствуют, поэтому продолжить эту загрузку невозможно. Удалите {{addon}} и установите заново.`,
+      launcherDataAccessDenied: `The launcher can't write to its own data folder, so it couldn't record this install. Check that folder's permissions, then try again.`,
+      launcherDataWriteFailed: `The launcher couldn't save its install records to its own data folder.`,
+      location: `Программа запуска не может выполнить запись в папку установки. Переподключите диск или проверьте права доступа к папке, а затем повторите попытку.`,
+      title: `Не завершено`
+    },
+    folderPermission: {
+      adminDeleteOrChange: `Для удаления или изменения этой папки требуются права администратора.`,
+      adminNeeded: `Если не удаётся изменить права доступа для этой папки, администратору необходимо удалить папку.`,
+      bodyChange: `У программы запуска нет разрешения на изменение файлов в папке этой игры, так как она доступна только для чтения или защищена.`,
+      bodyDelete: `Программа запуска не может удалить папку этой игры, так как она доступна только для чтения или защищена.`,
+      details: `Подробности`,
+      failed: `Не удалось изменить разрешения для этой папки.`,
+      fix: `Исправить права доступа`,
+      fixedTryAgain: `Разрешения для папки были исправлены. Повторите попытку.`,
+      refused: {
+        driveRoot: `The launcher doesn't change permissions on a whole drive.`,
+        linkInPath: `This folder contains something the launcher can't safely change permissions on, such as a link, a file it can't inspect or a folder your account owns, so its permissions weren't changed.`,
+        networkFolder: `The launcher doesn't change permissions on a folder on another computer or a network drive.`,
+        noInstallRecord: `Это не та папка, в которую программа запуска установила игру, поэтому её разрешения не были изменены.`,
+        systemFolder: `The launcher doesn't change permissions on a Windows system folder.`
+      },
+      title: `Папка доступна только для чтения или защищена`,
+      windowsWillAsk: `Windows will ask you to allow "icacls", a Windows tool from Microsoft, to change this folder's permissions.`,
+      working: `Изменение разрешений папки…`
+    },
+    fortniteEacWarning: {
+      continueAnyway: `Всё равно продолжить`,
+      intro: `Fortnite uses Easy Anti-Cheat, which requires that your computer be configured in a particular way. Please review the <guide>Easy Anti-Cheat setup guide for Linux</guide> and apply any changes described within.`,
+      outro: `If you continue anyway, Fortnite might not launch successfully.`,
+      pressAgain: `Okay. Press the button for {{title}} again to continue.`,
+      title: `Additional setup required`
+    },
+    fortniteLinuxUnavailable: {
+      body: `Пока нельзя установить или играть в Fortnite, его дополнения или Unreal Editor для Fortnite на Linux.`,
+      learnMore: `Узнать больше`,
+      onDisk: `Вы можете удалить это, чтобы освободить место на диске.`,
+      title: `Fortnite пока недоступен на Linux`
+    },
+    installDialog: {
+      addonRequiresBase: `Дополнение {{addon}} относится к игре {{game}}, поэтому игра {{game}} также будет установлена. Расположение и размер установки ниже являются общими.`,
+      addonsChooseHint: `Выберите, какие дополнения установить с этой игрой`,
+      addonsLoading: `Загрузка дополнений…`,
+      addonsSelectAll: `Выбрать всё`,
+      addonsTitle: `Дополнения`,
+      alreadyInstalledOrInstalling: `Эта версия уже установлена или устанавливается.`,
+      calculating: `Подсчёт…`,
+      createShortcut: `Создать ярлык на рабочем столе`,
+      downloadInfoError: `Не удалось получить информацию о загрузке. Повторите попытку позже.`,
+      downloadSize: `Размер загрузки`,
+      installLocation: `Путь для установки`,
+      locationNotWritable: `Невозможно установить в эту папку, так как она доступна только для чтения или защищена. Выберите другую папку.`,
+      locationTooLong: `При установке в эту папку пути к некоторым файлам будут слишком длинными. Пути длиной {{limit}} символов и более могут вызывать сбои в работе необходимых компонентов и инструментов после установки. Выберите папку с более коротким путём.`,
+      locationUnavailable: `Это местоположение недоступно. Переподключите диск или выберите другую папку.`,
+      notEnoughSpace: `Недостаточно места на диске. Требуется {{required}}, доступно {{available}}.`,
+      optionsTitle: `Варианты установки`,
+      requiredSpace: `Требуемый объём`,
+      requiredTag: `Обязательно`,
+      tightSpace: `Осталось всего {{available}} свободного места — установка займёт большую часть доступного пространства.`,
+      title: `Установить: {{title}}`,
+      titleWithAddon: `Установить {{addon}} и {{title}}`,
+      unavailable: `Недоступно`
+    },
+    installDrivePrompt: {
+      continue: `Продолжить`,
+      driveFree: `Свободно {{size}}`,
+      driveLabel: `{{name}} ({{drive}})`,
+      message: `Для установки {{title}} на вашем диске {{drive}} требуется {{required}} свободного места, но доступно только {{free}}. Мы нашли на вашем устройстве другие диски, на которых достаточно места. Выберите один из них, чтобы продолжить.`,
+      noSpaceMessage: `Ни на одном из ваших дисков нет {{required}} свободного места для установки. Освободите место и повторите попытку.`,
+      notNow: `Не сейчас`,
+      requiredSpace: `Необходимое место на диске: {{size}}`,
+      title: `Выберите место для установки {{title}}`
+    },
+    launchAuthUnavailable: {
+      body: `The launcher couldn't connect to Epic to sign you in to {{title}}. Check your internet connection and try again, or play offline. Some games don't work offline.`,
+      cancel: `Отменить запуск`,
+      playOffline: `Play offline`,
+      remember: `Remember my choice for this game`,
+      signIn: `Войти`,
+      signedOutBody: `Ваш сеанс истёк. Войдите в свою учётную запись Epic Games ещё раз, чтобы запустить {{title}}.`,
+      signedOutTitle: `Выполните вход повторно, чтобы начать игру`,
+      title: `Не удаётся подключиться к серверам Epic`,
+      tryAgain: `Попробовать снова`
+    },
+    manageDialog: {
+      additionalCommandLineArguments: `Дополнительные параметры командной строки`,
+      additionalCommandLineArgumentsDescription: `Передавать пользовательские аргументы при запуске этой игры`,
+      autoUpdate: `Автообновление`,
+      autoUpdateDescription: `Автоматически загружать обновления при наличии`,
+      changeComponentsDisabledRunning: `Закройте игру перед изменением её компонентов`,
+      cloudSaves: `Облачные сохранения`,
+      cloudSavesDescription: `Синхронизировать сохранения этой игры с вашей учётной записью Epic`,
+      commandLineArguments: `Аргументы командной строки`,
+      createDesktopShortcut: `Создать ярлык на рабочем столе`,
+      createDesktopShortcutDescription: `Добавить ярлык на рабочий стол для быстрого доступа`,
+      createDesktopShortcutResult: {
+        created: `Ярлык добавлен на ваш рабочий стол.`,
+        failed: `Не удалось создать ярлык. Повторите попытку позже.`,
+        owed: `Ярлык будет добавлен на ваш рабочий стол после завершения установки.`
+      },
+      enableLaunchOptions: `Включить параметры запуска`,
+      installSize: `Размер установки`,
+      installSizeUpdating: `(обновление…)`,
+      installationDetails: `Подробности установки`,
+      installedComponents: `Установленные компоненты`,
+      installedComponentsChecking: `Проверка наличия дополнительных компонентов…`,
+      installedComponentsDescription: `Выберите, какие дополнительные компоненты установлены`,
+      installedComponentsNone: `В этой игре нет дополнительных компонентов`,
+      installedComponentsRemovalWarning: `Отключённые вами компоненты будут удалены с этого компьютера при применении`,
+      installedComponentsUnavailable: `Не удалось проверить наличие дополнительных компонентов`,
+      launchArgsPlaceholder: `к примеру, -windowed -ResX=1920 -ResY=1080`,
+      launchArgsReservedError: `Аргументы, начинающиеся с -eglv2, зарезервированы программой запуска и не могут быть заданы здесь. Удалите, чтобы сохранить ваши аргументы запуска. Другие настройки на этом экране всё равно сохранятся.`,
+      launchOptions: `Параметры запуска`,
+      moveDisabledRunning: `Закройте игру перед перемещением`,
+      openInstallLocationResult: {
+        failed: `Не удалось открыть папку установки. Повторите попытку позже.`,
+        notFound: `Папки установки ещё нет на этом ПК.`
+      },
+      openSaveFolderAction: `Открыть папку`,
+      openSaveFolderResult: {
+        failed: `Не удалось открыть папку с сохранениями. Повторите попытку позже.`,
+        noSaves: `На этом ПК пока нет сохранений этой игры.`
+      },
+      priorityDownloads: `Приоритетная загрузка`,
+      priorityDownloadsDescription: `Отдавать приоритет загрузкам этой игры перед другими`,
+      rememberedLaunchChoice: `Remembered offline choices`,
+      rememberedLaunchChoiceDescription: `Starts without asking when saves can't sync or Epic's servers can't be reached`,
+      rememberedLaunchChoiceReset: `Сбросить`,
+      syncSavesBusy: `Закройте игру и дождитесь завершения её загрузки`,
+      syncSavesNowAction: `Синхронизировать сейчас`,
+      syncSavesResult: {
+        failed: `Не удалось загрузить сохранения из облака. Повторите попытку позже.`,
+        offline: `Вы не в сети. Повторите попытку после подключения к сети.`,
+        pulled: `Сохранения загружены из облака.`,
+        unavailable: `Облачные сохранения отключены для этой игры.`,
+        upToDate: `Ваши сохранения актуальны.`
+      },
+      uninstallDisabledRunning: `Закройте игру перед удалением`,
+      verifyDisabledRunning: `Закройте игру перед проверкой файлов`,
+      verifyFiles: `Проверить файлы`,
+      verifyFilesDescription: `Проверьте файлы игры на наличие повреждений и скачайте повторно при необходимости`
+    },
+    moveDialog: {
+      checking: `Проверка…`,
+      confirmCta: `Переместить`,
+      currentLocation: `Текущее расположение`,
+      includesAddons: `{count, plural, one {Includes # add-on, which moves with it} other {Includes # add-ons, which move with them}}`,
+      newLocation: `Новое расположение`,
+      newLocationPlaceholder: `Выберите папку`,
+      problem: {
+        addOn: `Дополнения перемещаются вместе с игрой. Переместите основную игру.`,
+        anotherMove: `Перемещается другая игра. Повторите попытку, когда этот процесс завершится.`,
+        busy: `Сначала завершите или отмените скачивание, обновите программу или проверьте файлы ({{title}}).`,
+        driveCannotRunPrograms: `Этот диск настроен так, что на нём нельзя запускать программы, поэтому не удастся запустить: {{title}}. Выберите другой диск.`,
+        driveUnavailable: `Этот диск не подключён.`,
+        folderNotEmpty: `В этой папке уже есть папка «{{folder}}» с файлами.`,
+        insideAnotherGame: `Эта папка является частью расположения другой игры. Выберите другую.`,
+        insideCurrentFolder: `Эта папка находится внутри папки, хранящей: {{title}}.`,
+        invalidFolder: `Выберите полный путь к папке.`,
+        notEnoughSpace: `Недостаточно места в выбранной папке`,
+        notInstalled: `{{title}}: не установлено полностью. Нельзя переместить.`,
+        notMovable: `Этот элемент невозможно переместить.`,
+        notWritable: `Эта папка защищена или доступна только для чтения. Выберите другую.`,
+        restartNeeded: `Перемещение не закончено. Перезапустите программу запуска, чтобы завершить его, и повторите попытку.`,
+        running: `Чтобы переместить, закройте: {{title}}.`,
+        sameFolder: `{{title}}: уже находится в этой папке.`
+      },
+      sizeLine: `Размер установки: {{size}}`,
+      title: `Переместить: {{title}}`
+    },
+    note: {
+      preloadOpensOn: `Предзагрузка с
+{{date}}`,
+      preloadOpensOnDate: `Предзагрузка с {{date}}`,
+      releasesOn: `Выход
+{{date}}`,
+      updateNeedsAttention: `Папка доступна только для чтения или защищена`,
+      updateNeedsAttentionAria: `Обновление. {{note}}`,
+      updatePreloaded: `Обновление предзагружено`
+    },
+    prereqFailure: {
+      launchAnyway: `Всё равно запустить`,
+      tryAgain: `Попробовать снова`
+    },
+    protonRuntimeGate: {
+      downloadCta: `Установите и начните играть`,
+      downloading: `Загрузка: {{downloaded}} из {{total}}`,
+      installFailed: `Не удалось завершить настройку. Проверьте подключение и повторите попытку.`,
+      phase: {
+        downloading: `Загрузка`,
+        extracting: `Распаковка файлов`,
+        verifying: `Проверка загрузки`
+      },
+      progressLabel: `Ход установки необходимых компонентов`,
+      retryCta: `Попробовать снова`,
+      setupMessage: `Чтобы играть в игры для Windows на Linux, необходимо установить несколько дополнительных компонентов. Установка и настройка компонентов выполняется всего раз\xA0— затем их будут использовать все запускаемые игры для Windows.`,
+      title: `Разовая настройка`
+    },
+    selectiveInstall: {
+      baselineUnknown: `Эта установка не записала, какие компоненты она содержит, поэтому содержимое диска нельзя отобразить. Нижеуказанные размеры описывают установку, которую создаст этот выбор, а всё невыбранное может быть удалено.`,
+      componentAria: `{{title}}`,
+      componentsAria: `Установить компоненты`,
+      diskAdds: `Добавляет {{size}} на диск`,
+      diskFrees: `Освобождает {{size}} дискового пространства`,
+      diskNoChange: `Нет изменений в использовании диска`,
+      downloadSize: `Объем загрузки: {{size}}`,
+      groupExpandAria: `Показать параметры в {{title}}`,
+      groupRequiredError: `Выберите как минимум один параметр в {{group}}.`,
+      modifyingAria: `Изменение: {{title}}`,
+      required: `(Обязательно)`,
+      requiredAria: `{{title}} (обязательно)`,
+      requiredStorage: `Требуемый объем: {{size}}`
+    },
+    state: {
+      availabilityUnknown: `Доступность неизвестна`,
+      comingSoon: `Скоро появится`,
+      driveNotResponding: `Ожидание`,
+      driveNotRespondingAria: `Ожидание диска установки`,
+      fixingPermissions: `Настройка прав доступа`,
+      installed: `Установлено`,
+      installing: `Установка…`,
+      installingPrereqs: `Установка дополнительного ПО`,
+      loading: `Загрузка…`,
+      moving: `Перемещение`,
+      paused: `Пауза`,
+      preload: `Предзагрузка`,
+      preloaded: `Предзагрузка завершена`,
+      preloading: `Предзагрузка`,
+      queued: `В очереди`,
+      repairing: `Исправление…`,
+      running: `Запуск`,
+      signIn: `Войти`,
+      subscribed: `Активно`,
+      unavailable: `Несовместимо`,
+      updateAvailable: `Доступно обновление`,
+      updating: `Обновление…`,
+      verifying: `Проверка…`,
+      waitingForDiskSpace: `Ожидание`,
+      waitingForDiskSpaceAria: `Ожидание свободного места на диске`,
+      waitingForGameExit: `Ожидание закрытия игры «{{game}}»`,
+      waitingForNetwork: `Ожидание`,
+      waitingForNetworkAria: `Ожидание подключения к сети`
+    },
+    toasts: JSON.parse(`{"addonsApplyFailed":"Не удалось применить изменения в выборе дополнений для {{title}}. Список выбранных дополнений не изменился. Повторите попытку.","addonsConfigNotPersisted":"Изменения дополнений для игры «{{title}}» начали применяться, но выбранные дополнения не удалось сохранить, поэтому в следующий раз их, возможно, придётся выбрать заново. Попробуйте применить изменения ещё раз.","addonsDispatchFailed":"Не удалось добавить некоторые дополнения для {{title}} в очередь загрузки. Список выбранных дополнений сохранён. Попробуйте применить изменения ещё раз.","addonsDispatched":"Изменения в выборе дополнений для {{title}} применены. Новые дополнения добавлены в очередь на странице «Загрузки».","addonsPersistedOnly":"Список выбранных дополнений для {{title}} сохранён, но ни одно дополнение не удалось добавить в очередь загрузки. Убедитесь, что игра {{title}} установлена, и повторите попытку.","allFilesVerified":"Все файлы проверены","alreadyInstalling":"Уже устанавливается или установлено: {{title}}. Проверьте страницу «Загрузки», чтобы узнать статус.","downloadCancelled":"Отменена загрузка: {{title}}.","downloadFailed":"Не удалось загрузить: {{title}}. Проверьте подключение и повторите попытку.","downloadFailedDataDriveFull":"Couldn't download {{title}}. {{drive}} is full. Free up space, then resume your downloads.","downloadFailedDataDriveFullAlone":"Couldn't download {{title}}. {{drive}} is full. Free up space, then resume it.","downloadFailedDiskFull":"Не удалось загрузить {{title}}. Освободите место и попробуйте снова.","downloadFailedLocationUnavailable":"Не удалось загрузить: {{title}}. Диск установки более недоступен — подключите его снова или выберите другое расположение, а затем повторите попытку.","downloadFailedWithCause":"Загрузка «{{title}}» не завершена. {{cause}}","downloadsFailedMany":"Загрузок завершились ошибкой: {{count}}. Проверьте подключение и повторите попытку.","fortniteLogsFailed":"Не удалось открыть папку журнала Fortnite: {{message}}","fortniteLogsMissing":"Папка с журналами Fortnite не найдена на этом компьютере.","fortniteLogsWindowsOnly":"Журналы Fortnite доступны только на Windows.","installFailed":"Не удалось установить: {{title}}: {{message}}","installFinished":"Завершена установка: {{title}}.","installLocationNotWritable":"Не удалось начать установку: {{title}}. Эта папка предназначена только для чтения или защищена. Выберите другое расположение и попробуйте снова.","installLocationOccupied":"Невозможно установить приложение {{title}} в этой папке, так как оно в ней уже установлено. Выберите другое расположение.","installLocationUnavailable":"Не удалось начать установку: {{title}}. Место установки недоступно — переподключите диск или выберите другую папку, затем повторите попытку.","launchAccessDenied":"Не удалось запустить {{title}}: доступ к программе был отклонён. Возможно, ваш антивирус или права доступа к папке игры блокируют этот процесс.","launchBlockedByAntivirus":"Ваш антивирус заблокировал запуск {{title}}.","launchBlockedByAppControl":"Функция управления приложениями Windows заблокировала {{title}}. Чтобы разрешить, откройте приложение «Безопасность Windows» > раздел «Управление приложениями и браузером» или обратитесь к администратору вашей организации.","launchBlockedByPolicy":"Политика на этом ПК блокирует {{title}}. Обратитесь к администратору компьютера, чтобы получить разрешение.","launchCorrupted":"Не удалось запустить: {{title}}. Файлы игры могут быть повреждены. Проверьте файлы игры.","launchCouldNotStart":"Не удалось запустить {{title}}.","launchCouldNotStartCode":"Не удалось запустить {{title}} (ошибка {{code}}).","launchFailed":"Не удалось запустить: {{title}}: {{message}}","launchFolderRemoved":"Папка установки {{title}} отсутствует. Установите её заново, чтобы играть.","launchNeedsElevation":"{{title}}: для запуска требуются права администратора.","launchNeedsUpdate":"Игра «{{title}}» обновляется. Она запустится после завершения обновления.","launchWhenReady":"{{title}} запустится, когда всё будет готово.","modifyFailed":"Не удалось изменить компоненты {{title}}: {{message}}","moveFailed":"Не удалось переместить: {{title}}. Содержимое по-прежнему находится в исходной папке.","moveFailedAccessDenied":"Не удалось переместить: {{title}}. Программе запуска запрещено производить запись в эту папку. На устройстве Mac откройте раздел «Конфиденциальность и безопасность» в системных настройках. Содержимое по-прежнему находится в исходной папке.","moveFailedDriveCannotRunPrograms":"Не удалось переместить: {{title}}. На этом диске невозможно сохранять файлы исполняемыми. Выберите другой диск. Содержимое по-прежнему находится в исходной папке.","moveFailedFilesInUse":"Не удалось переместить: {{title}}. Некоторые файлы открыты в другой программе. Закройте её и повторите попытку.","moveFailedLinksUnsupported":"Не удалось переместить: {{title}}. Формат этого диска не поддерживает ссылки, необходимые для работы игры. Выберите диск в формате APFS или Mac OS Extended. Содержимое по-прежнему находится в исходной папке.","moveFailedNotEnoughSpace":"Не удалось переместить: {{title}}. На диске закончилось свободное место. Содержимое по-прежнему находится в исходной папке.","moveFailedOperationStarted":"Не удалось переместить: {{title}}. Запущено обновление или загрузка. Содержимое по-прежнему находится в исходной папке.","moveFailedRestartNeeded":"Не удалось завершить перемещение: {{title}}. Чтобы завершить перемещение, необходимо перезапустить программу запуска.","moved":"{{title}}: перемещено. Новый путь: {{path}}","movedOldCopyLeft":"{{title}} перемещается в {{path}}. Программе запуска не удалось удалить старую папку {{oldPath}}, поэтому администратору необходимо удалить её вручную.","optionsBusy":"Не удалось изменить параметры {{title}}, пока эта игра загружается или находится в очереди. Попробуйте ещё раз после завершения.","prereqDeclined":"Для {{title}} требуется {{name}}, но запрос прав администратора был отклонён.","prereqDeclinedGeneric":"Для работы {{title}} нужен дополнительный компонент, но запрос прав администратора был отклонён.","prereqFailed":"{{title}}: не удалось установить необходимый компонент ({{name}}).","prereqFailedCode":"{{title}}: не удалось завершить установку {{name}} (код {{code}}).","prereqFailedGeneric":"{{title}}: не удалось установить необходимый компонент.","refreshInfoBuildCheckFailed":"Не удалось проверить наличие обновления сборки для: {{title}}: {{message}} — информация каталога была обновлена.","refreshInfoCatalogFailedNoUpdate":"Не удалось обновить данные каталога для: {{title}}: {{message}} — проверка сборки всё равно прошла успешно, обновлений нет.","refreshInfoCatalogFailedUpdateAvailable":"Не удалось обновить данные каталога для: {{title}}: {{message}} — проверка сборки всё равно прошла успешно, доступно обновление.","refreshInfoCatalogFailedUpdateStarted":"Не удалось обновить данные каталога для: {{title}}: {{message}} — проверка сборки всё равно прошла успешно, найдено обновление, и оно загружается.","refreshInfoFailed":"Не удалось обновить информацию: {{title}}: {{message}}","refreshInfoStarted":"Обновление информации: {{title}}…","refreshInfoSuccess":"{{title}}: информация обновлена — обновлений нет.","refreshInfoUpdateAvailable":"Обновлена информация: {{title}} — доступно обновление.","refreshInfoUpdateStarted":"Обновлена информация: {{title}} — найдено и загружается обновление.","uninstallFailed":"Не удалось удалить: {{title}}: {{message}}","uninstallFilesInUse":"Не удалось удалить: {{title}}. Некоторые файлы могут быть открыты в другом приложении — закройте его и попробуйте снова.","uninstalled":"Удалено: {{title}}","unknownError":"Неизвестная ошибка","untitledGame":"Ваша игра","updateFailed":"Не удалось обновить: {{title}}: {{message}}","updateHeldFolderNotWritable":"{{title}} не может обновиться, так как папка доступна только для чтения или защищена.","updating":"Обновление: {{title}}…","verifyRepairStarted":"{count, plural, one {{title}: found 1 corrupted file on disk, repairing it} other {{title}: found # corrupted files on disk, repairing them}}"}`),
+    tooltip: {
+      availabilityAccountRestricted: `Не удалось подтвердить доступность этой игры для вашей учётной записи. Повторите попытку позже.`,
+      availabilityUnknown: `Не удалось проверить, доступна ли эта игра. Повторите попытку позже.`,
+      clickToPause: `Нажмите, чтобы приостановить`,
+      clickToResumeDownload: `Нажмите, чтобы продолжить загрузку`,
+      clickToResumeInstall: `Установка прервана — нажмите, чтобы продолжить`,
+      clickToResumePreload: `Нажмите, чтобы продолжить предзагрузку`,
+      clickToResumeRepair: `Нажмите, чтобы продолжить исправление`,
+      downloadBeforeRelease: `Загрузка до выхода`,
+      downloadNotPermitted: `Сейчас этот продукт нельзя загрузить с этой учётной записью. Подробности можно найти на странице продукта в магазине или в вашей учётной записи.`,
+      downloadedAwaitingRelease: `Загружено — ожидает выхода`,
+      driveNotResponding: `Диск установки не отвечает. Убедитесь, что он подключён и исправен.`,
+      driveNotRespondingClickToPause: `Диск установки не отвечает. Убедитесь, что он подключён и исправен. Нажмите, чтобы приостановить.`,
+      fixingPermissions: `Изменение прав доступа к папке игры. Вы сможете сыграть, когда всё завершится.`,
+      installTreeInProgress: `Невозможно запустить, пока не завершится установка или обновление этой игры и её дополнений.`,
+      moving: `Перемещение файлов. Вы сможете играть, как только перемещение завершится.`,
+      notAvailablePlatform: `Несовместимо с этой платформой`,
+      notReleased: `Эта игра ещё не вышла`,
+      preloadSoon: `Предзагрузка скоро будет доступна`,
+      preloadingClickToPause: `Предзагрузка до выхода. Нажмите, чтобы приостановить.`,
+      updateAvailable: `Доступно обновление`,
+      waitingDownloads: `Ожидание завершения других загрузок…`,
+      waitingForDiskSpace: `Ожидание свободного места на диске`,
+      waitingForDiskSpaceClickToPause: `Ожидание свободного места на диске. Нажмите, чтобы приостановить`,
+      waitingForDiskSpaceFull: `На {{drive}} нет свободного места. Освободите место, затем продолжите загрузку`,
+      waitingForDiskSpaceFullAuto: `На {{drive}} нет свободного места. Загрузка продолжится, когда освободится место`,
+      waitingForDiskSpaceFullAutoClickToPause: `На {{drive}} нет свободного места. Загрузка продолжится, когда освободится место. Нажмите, чтобы приостановить`,
+      waitingForDiskSpaceFullClickToPause: `На {{drive}} нет свободного места. Освободите место, затем продолжите загрузку. Нажмите, чтобы приостановить`,
+      waitingForDiskSpaceNeeds: `Требуется: {{need}}, доступно: {{free}}. Загрузка продолжится, когда освободится место`,
+      waitingForDiskSpaceNeedsClickToPause: `Требуется: {{need}}, доступно: {{free}}. Загрузка продолжится, когда освободится место. Нажмите, чтобы приостановить`,
+      waitingForNetwork: `Мы обнаружили проблему с сетью. Загрузка автоматически возобновится при восстановлении подключения.`,
+      waitingForNetworkClickToPause: `Мы обнаружили проблему с сетью. Загрузка возобновится автоматически после восстановления подключения. Нажмите, чтобы приостановить.`
+    },
+    uninstallConfirm: {
+      confirmCta: `Удалить`,
+      message: `Это безвозвратно удалит установленные файлы с вашего устройства. Чтобы играть снова, вам нужно будет загрузить и установить: {{title}}.`,
+      messageWithSize: `Это безвозвратно удалит {{size}} установленных файлов с вашего устройства. Чтобы играть снова, вам нужно будет загрузить и установить: {{title}}.`,
+      title: `Удалить: {{title}}?`
+    }
+  },
+  F = e({
+    default: () => I
+  }),
+  I = {
+    bottomBar: {
+      found_one: `Найдена {{count}} игра`,
+      found_other: `Найдено игр: {{count}}`,
+      found_zero: `Пока нет игр`,
+      scanning: `Сканирование игр`,
+      scanningAria: `Идёт поиск установленных игр, пока что найдено {{count}} игр. Открыть настройки.`
+    },
+    scanning: {
+      phase: {
+        checkingLibrary: `Проверяем вашу библиотеку`,
+        importingFabContent: `Импортируем вашу библиотеку Fab`,
+        readingPreviousLauncherData: `Проверяем предыдущую программу запуска`,
+        resolvingGameDetails: `Ищем сведения об игре`
+      }
+    },
+    settings: {
+      action: `Сканировать`,
+      busy: `Сканирование`,
+      busyAria: `Сканирование установленных игр`,
+      description: `Найдите их на этом устройстве и добавьте в свою библиотеку`,
+      title: `Сканировать для поиска установленных игр`
+    },
+    toast: {
+      didNotStart: `Не удалось импортировать ваши установленные игры. Мы повторим попытку при следующем открытии программы запуска.`,
+      fabFailed_one: `Не удалось импортировать {{count}} элемент Fab.`,
+      fabFailed_other: `Не удалось импортировать элементов Fab: {{count}}.`,
+      fabImported_one: `Импортирован {{count}} элемент Fab`,
+      fabImported_other: `Импортировано элементов Fab: {{count}}`,
+      fabSourceUnusable: `Не удалось прочитать часть библиотеки Fab из предыдущей программы запуска, поэтому некоторые элементы не были импортированы.`,
+      failed_one: `Не удалось импортировать {{count}} элемент.`,
+      failed_other: `Не удалось импортировать элементов: {{count}}.`,
+      imported_one: `Импортирован {{count}} элемент`,
+      imported_other: `Импортировано элементов: {{count}}`,
+      imported_zero: `Ничего не импортировано`
+    }
+  },
+  L = e({
+    default: () => R
+  }),
+  R = {
+    error: {
+      cancelled: `Установка отменена`,
+      close: `Закрыть`,
+      elevation: `Требуется одобрение администратора`,
+      fullLog: `Полный журнал: {{path}}`,
+      header: `Настройка: {{appName}}`,
+      incompletePayload: `Установщик неполон или повреждён`,
+      installFailed: `Сбой установки`,
+      prerequisite: `Не удалось установить обязательный компонент Windows`,
+      rebootRequired: `Для завершения установки требуется перезагрузка`,
+      rebootRequiredRepair: `Для завершения восстановления требуется перезагрузка`,
+      repairCancelled: `Восстановление отменено`,
+      repairFailed: `Не удалось восстановить файлы программы запуска Epic Games`,
+      signatureFailed: `Не удалось выполнить проверку подписи`,
+      uninstallFailed: `Ошибка удаления`
+    },
+    maintenance: {
+      alreadyInstalled: `Эта версия уже установлена`,
+      cancel: `Отмена`,
+      uninstall: `Удалить`
+    },
+    progress: {
+      checkingPrerequisites: `Проверка обязательных компонентов…`,
+      closingLauncher: `Закрытие программы запуска…`,
+      creatingShortcuts: `Создание ярлыков…`,
+      downloadingVcRedistX64: `Загрузка среды выполнения Microsoft Visual C++ (64-битная версия)…`,
+      downloadingVcRedistX86: `Загрузка среды выполнения Microsoft Visual C++ (32-битная версия)…`,
+      downloadingWebView2: `Скачивание среды выполнения Microsoft WebView2`,
+      extractingFiles: `Извлечение файлов…`,
+      finalizing: `Заканчиваем…`,
+      installingRosetta: `Установка Rosetta 2…`,
+      installingVcRedistX64: `Установка среды выполнения Microsoft Visual C++ (64-битная версия)…`,
+      installingVcRedistX86: `Установка среды выполнения Microsoft Visual C++ (32-битная версия)…`,
+      installingWebView2: `Установка среды выполнения Microsoft WebView2…`,
+      preparingRepair: `Подготовка к восстановлению…`,
+      registeringProtocol: `Регистрация ссылок…`,
+      removingFiles: `Удаление файлов…`,
+      removingItem: `Удаление: {{name}}…`,
+      removingRegistry: `Удаление настроек…`,
+      removingShortcuts: `Удаление ярлыков…`,
+      writingRegistry: `Сохранение настроек…`
+    },
+    state: {
+      cancelling: `Идёт отмена`,
+      complete: `Завершено`,
+      installing: `Установка`,
+      uninstalling: `Удаление`
+    },
+    uninstallConfirm: {
+      calculatingSize: `Вычисление размера…`,
+      emptyEngines: `Версии Unreal Engine или инструменты не установлены`,
+      emptyFab: `Нет загрузок из библиотеки Fab`,
+      emptyGames: `Нет установленных игр или приложений`,
+      enginesNote: `Каждая версия Unreal Engine удаляется вместе со всем содержимым её папки. Проекты, сохранённые за пределами этих папок, не затрагиваются удалением.`,
+      enginesOwnNote: `Движки, которые вы собрали или добавили самостоятельно, не удаляются.`,
+      fabCustomFolder: `Загрузки Fab, сохранённые в {{path}}, не удаляются.`,
+      fabNoDownloads: `На этом компьютере нет загрузок из библиотеки Fab.`,
+      fabRecords: `Также удаляет из программы запуска список ваших загрузок Fab и материалов Fab, добавленных в ваши проекты.`,
+      fabRecordsOnly: `Если отметить это поле, в программе запуска удалится только список ваших загрузок Fab и материалов Fab, добавленных в проекты. Сами файлы останутся на месте.`,
+      fabWarning: `Приложения, использующие файлы из вашей библиотеки Fab (например, сцена Blender, которая на них ссылается), больше не смогут их найти.`,
+      frees: `Освободит {{size}}`,
+      freesAtLeast: `Освободит не менее {{size}}`,
+      gamesNote: `Удаляются только игры и приложения, установленные через: {{appName}}.`,
+      keptWarning: `Ваши игры и приложения останутся на этом компьютере, а {{appName}} снова найдёт их, когда вы выполните переустановку. До тех пор некоторые из них могут не запускаться или не позволять вам войти.`,
+      loading: `Проверка установленных игр и приложений…`,
+      nothingElse: `Это приведёт к удалению программы запуска и её настроек с этого компьютера.`,
+      sectionEngines: `Удалить Unreal Engine и инструменты`,
+      sectionFab: `Удалить мои загрузки из библиотеки Fab`,
+      sectionGames: `Удалить игры и приложения`,
+      sizeGb: `{{size}} ГБ`,
+      sizeMb: `{{size}} МБ`,
+      title: `Удалить: {{appName}}?`
+    }
+  },
+  z = e({
+    default: () => B
+  }),
+  B = {
+    card: {
+      untitledSubscription: `Подписка`
+    },
+    collectionDetail: {
+      backAria: `Вернуться к коллекциям`,
+      emptyCta: `Просмотреть библиотеку`,
+      emptyMessage: `Просматривайте свою библиотеку и добавляйте игры или приложения в эту коллекцию`,
+      emptyTitle: `Пока нет элементов`,
+      notFound: `Коллекция не найдена.`
+    },
+    collections: {
+      atMaximum: `Достигнуто максимальное количество коллекций: {{max}}`,
+      backToCollections: `Вернуться к коллекциям`,
+      cancelCta: `Отмена`,
+      card: {
+        itemCount_one: `{{count}} элемент`,
+        itemCount_other: `Элементов: {{count}}`,
+        menuAria: `Параметры: {{name}}`
+      },
+      createCta: `Создать`,
+      createTitle: `Создать коллекцию`,
+      deleteConfirmation: {
+        title: `Удалить коллекцию`,
+        warning: `Удалить: {{name}}? Отменить удаление этой группы невозможно. Ваши игры сохраняются за вами и остаются установленными.`
+      },
+      deleteCta: `Удалить`,
+      emptyCta: `Создать коллекцию`,
+      emptyMessage: `Группируйте свои игры и приложения в коллекции, чтобы поддерживать порядок в библиотеке.`,
+      emptyTitle: `Пока нет коллекций`,
+      errors: {
+        addItemFailed: `Не удалось добавить в: {{name}}. Повторите попытку.`,
+        createFailed: `Не удалось создать коллекцию. Повторите попытку.`,
+        deleteFailed: `Не удалось удалить: {{name}}. Повторите попытку.`,
+        duplicateName: `Коллекция с таким названием уже существует`,
+        removeItemFailed: `Не удалось удалить из: {{name}}. Повторите попытку.`,
+        renameFailed: `Не удалось переименовать: {{name}}. Повторите попытку.`,
+        reorderFailed: `Не удалось сохранить новый порядок коллекции. Повторите попытку.`
+      },
+      fieldLabel: `Название коллекции`,
+      fieldPlaceholder: `Многопользовательские игры`,
+      newCta: `Новая коллекция`,
+      railEmpty: `Эта коллекция пока пуста.`,
+      railNoMatches: `Нет игр, соответствующих вашему запросу.`,
+      removeFromCollection: `Убрать из коллекции`,
+      renameCta: `Переименовать`,
+      renameTitle: `Переименовать коллекцию`,
+      searchAria: `Поиск в коллекциях`,
+      searchInCollection: `Поиск: {{name}}`,
+      searchItemsAria: `Поиск в коллекции`,
+      searchItemsPlaceholder: `Поиск в коллекции`,
+      searchPlaceholder: `Поиск в коллекциях`,
+      sort: {
+        dateCreated: `Дата создания`
+      },
+      sortAria: `Сортировать коллекции`
+    },
+    count: {
+      filtered: `({{filtered}} из {{total}} игр)`,
+      games_one: `({{count}} игра)`,
+      games_other: `(игр: {{count}})`,
+      itemRange_one: `{{filtered}}/{{total}} элемента`,
+      itemRange_other: `Элементов: {{filtered}}/{{total}}`,
+      items_one: `{{count}} элемент`,
+      items_other: `Элементов: {{count}}`,
+      showing: `Отображается игр: {{filtered}} из {{total}}`
+    },
+    detail: {
+      achievementCount: `{{unlocked}} из {{total}}`,
+      achievementRarity: `{{rarity}}%`,
+      achievementXp: `{{xp}} ед. опыта`,
+      achievementsTitle: `Прогресс достижений`,
+      activityDownloaded: `Загружено`,
+      activityEmptyMessage: `Когда вы установите и запустите эту игру, здесь будут отображаться время игры, обновления и установки.`,
+      activityEmptyMessageApp: `Как только вы установите и запустите это приложение, здесь появятся данные об использовании, обновлениях и установках.`,
+      activityEmptyTitle: `Пока нет активности`,
+      activityInstalled: `Установлено`,
+      activityLastPlayed: `Последняя игра`,
+      activityLastPlayedApp: `Последний запуск`,
+      activityNeverPlayed: `В игру не играли`,
+      activityNeverPlayedApp: `Игра не запускалась`,
+      activityNoInstalls: `Нет записанных установок`,
+      activityNoUpdates: `Обновлений пока нет`,
+      activityPurchased: `Куплено`,
+      activityTitle: `Активность`,
+      activityTotalPlayTime: `Общее время игры`,
+      activityTotalPlayTimeApp: `Общее время`,
+      activityUnavailableMessage: `Epic Games не видит никаких данных, связанных с этим продуктом. Активность доступна только для игр, приобретённых через Epic Games Store.`,
+      activityUnavailableMessageApp: `Epic Games не видит никаких данных, связанных с этим продуктом. Активность доступна только для приложений, приобретённых через Epic Games Store.`,
+      activityUnavailableTitle: `Эта игра управляется {{source}}`,
+      activityUpdated: `Игра обновлена`,
+      activityUpdatedApp: `Приложение обновлено`,
+      addFavorite: `Добавить в избранное: {{title}}`,
+      addToCollection: `Добавить в коллекцию`,
+      additionalCommandLine: `Аргументы запуска`,
+      addonLabel: `Дополнение`,
+      addonsTitle: `Дополнения`,
+      available: `Доступно`,
+      backToList: `Вернуться к списку`,
+      baseGame: `Основная игра`,
+      commandLineCatalogSourceLink: `<pfa>Элемент каталога</pfa>`,
+      commandLineCatalogTip: `Аргументы устанавливаются для этой сборки в каталоге. Все, кто играет в неё, получают их. Нажмите, чтобы открыть его в PFA.`,
+      commandLineLaunchOptionsMeta_one: `{{count}} предустановка`,
+      commandLineLaunchOptionsMeta_other: `Предустановки: {{count}}`,
+      commandLineLaunchOptionsSource: `Предустановки меню запуска`,
+      commandLineLaunchOptionsSourceNote: `Необязательно, при каждом запуске`,
+      commandLineLaunchOptionsTip: `Другие способы запустить эту игру из её меню запуска. Каждый из них добавляет свои аргументы, только если вы выберете его.`,
+      commandLineManifestSource: `Сборка игры`,
+      commandLineManifestTip: `Аргументы, встроенные в эту версию игры.`,
+      commandLineNone: `Нет`,
+      commandLineNotInstalled: `Не установлено`,
+      commandLineOpenInPfa: `Открыть этот элемент каталога в PFA`,
+      commandLinePrecedenceNote: `Верхняя строка определяет содержимое игры, формируясь из расположенных ниже строк. Если две строки задают одно и то же, приоритет у верхней строки.`,
+      commandLineShowLauncherArgs: `Отобразить стандартные аргументы программы запуска`,
+      commandLineShowLauncherArgsTip: `Что программа запуска добавляет каждый раз, например ваши данные для входа и язык.`,
+      commandLineUserDisabled: `Отключено, не используется`,
+      commandLineUserSource: `Ваши пользовательские параметры`,
+      commandLineUserSourceNote: `Задано в разделе <manage>Управление</manage>`,
+      commandLineUserTip: `Аргументы, которые вы добавили вручную в разделе «Управление». Они используются каждый раз, когда вы нажимаете «Играть», пока переключатель включён.`,
+      deploymentBranch: `Ветка`,
+      deploymentBuildNumber: `Номер сборки`,
+      deploymentBuildUnavailable: `Не удалось загрузить сведения о сборке.`,
+      deploymentCalendarOffset: `Смещение календаря`,
+      deploymentCalendarOffsetValue: `{{minutes}} ({{days}})`,
+      deploymentCalendarTime: `Календарное время`,
+      deploymentCalendarTimeHint: `Текущее время плюс смещение календаря. Обновляется со временем.`,
+      deploymentChangelist: `Список изменений`,
+      deploymentControlPanel: `Панель управления администратора`,
+      deploymentLoading: `Получение сведений о сборке…`,
+      deploymentNoBuildInfo: `Это развёртывание не публикует сведения о сборке.`,
+      deploymentNoRecord: `Запись о развертывании для этой сборки не найдена.`,
+      deploymentProductVersion: `Версия продукта`,
+      deploymentTitle: `Размещение бэкенда MCP`,
+      deploymentUnreachable: `Не удалось получить информацию о сборке.`,
+      detailsTitle: `Подробности`,
+      developer: `Разработчик`,
+      downloadPausedLabel: `Загрузка приостановлена`,
+      downloadSize: `Размер загрузки`,
+      downloading: `Скачивание {{percent}}%`,
+      getInStore: `Купить в магазине`,
+      getInStoreUnavailable: `У этой игры нет страницы в Epic Games Store.`,
+      heroGoToImage: `Перейти к изображению {{index}} из {{total}}`,
+      heroImages: `Изображения продукта`,
+      heroMute: `Заглушить`,
+      heroNextImage: `Следующее изображение`,
+      heroPauseTrailer: `Приостановить трейлер`,
+      heroPlayTrailer: `Смотреть трейлер`,
+      heroPrevImage: `Предыдущее изображение`,
+      heroTrailerProgress: `Ход трейлера`,
+      heroUnmute: `Включить звук`,
+      hiddenFactsCount: `+{{count}}`,
+      hiddenFacts_one: `Ещё {{count}} деталь: {{list}}`,
+      hiddenFacts_other: `Ещё деталей: {{count}}; {{list}}`,
+      install: `Установить: {{title}}`,
+      installOptions: `Параметры установки для «{{title}}»`,
+      installSize: `Размер установки`,
+      lastUpdated: `Последнее обновление`,
+      mediaCount_one: `{{count}} материал`,
+      mediaCount_other: `Материалов: {{count}}`,
+      mediaFrameAlt: `Скриншот: {{title}} ({{index}} из {{count}})`,
+      mediaGalleryTitle: `Материалы: {{title}}`,
+      mediaNext: `Далее`,
+      mediaPosition: `{{index}} из {{count}}`,
+      mediaPrevious: `Назад`,
+      moreGameActions: `Больше действий для: {{title}}`,
+      moreOptions: `Параметры: {{title}}`,
+      noOwnedAddons: `У вас пока нет дополнений для этой игры.`,
+      notAvailable: `Недоступно`,
+      notInstalled: `Не установлено`,
+      owned: `В коллекции`,
+      ownedEditionNote: `У вас есть базовое издание этой игры.`,
+      platform: `Платформа`,
+      platformAndroid: `Android`,
+      platformIos: `iOS`,
+      platformLinux: `Linux`,
+      platformMac: `Mac`,
+      platformWindows: `Windows`,
+      play: `Играть в: {{title}}`,
+      playNow: `Играть сейчас`,
+      preparing: `Подготовка загрузки`,
+      readyToInstall: `Готово к установке`,
+      recentlyUnlocked: `Недавно разблокировано`,
+      refreshingInfo: `Обновление каталога и информации о сборке…`,
+      releaseDate: `Дата выхода`,
+      removeFavorite: `Удалить из избранного: {{title}}`,
+      requiredSpace: `Требуемый объём памяти`,
+      shortcutBanner: `Ярлык из библиотеки {{source}}`,
+      sizeOnDisk: `Размер на диске`,
+      upToDate: `Установлена последняя версия игры`,
+      update: `Обновить: {{title}}`,
+      updateAvailable: `Доступно обновление`,
+      upgradesTitle: `Улучшения`,
+      verifying: `Проверка {{percent}}%`,
+      version: `Версия`,
+      versionLabel: `Версия {{version}}`,
+      versionNotAvailable: `Версия недоступна`,
+      viewAll: `Показать все`
+    },
+    empty: {
+      collectionsLibraryEmptyMessage: `Добавьте игры и приложения в свою библиотеку перед тем, как создавать коллекции.`,
+      cta: `Просмотр магазина`,
+      favoritesLibraryEmptyMessage: `Добавьте игры и приложения в свою библиотеку, прежде чем добавлять в избранное.`,
+      libraryEmptyTitle: `Ваша библиотека пуста`,
+      message: `Начните с просмотра игр, приложений и многого другого.`,
+      title: `Здесь пока пусто`
+    },
+    favorites: {
+      emptyCta: `Просмотр библиотеки`,
+      emptyMessage: `Нажмите сердечко на элементе, чтобы добавить его сюда`,
+      emptyTitle: `В списке избранного пока пусто`
+    },
+    filters: {
+      aria: `Фильтры библиотеки`,
+      clear: `Очистить`,
+      clearAll: `Убрать фильтры`,
+      closeAria: `Закрыть фильтры`,
+      features: `Особенности`,
+      genre: `Жанр`,
+      installed: `Установлено`,
+      installedPill: `Только установленные`,
+      installedScopePill: `Установлено`,
+      keyword: `Ключевое слово`,
+      keywordAria: `Фильтровать игры по ключевому слову`,
+      keywordPlaceholder: `Фильтровать по имени…`,
+      moreFiltersAria: `Другие фильтры`,
+      platform: `Платформа`,
+      reset: `Сбросить`,
+      scopeAria: `Фильтры области`,
+      showInstalledOnly: `Показывать только установленные`,
+      showInstalledOnlyAria: `Показывать только установленные игры`,
+      sort: `Сортировка`,
+      status: `Статус`,
+      tagsError: `Не удалось загрузить эти параметры фильтра.`,
+      tagsPartialError: `Не удалось загрузить некоторые параметры.`,
+      tagsRetryAria: `Повторить загрузку параметров фильтра «{{section}}»`,
+      title: `Фильтры`,
+      titleAndSort: `Фильтровать и сортировать`
+    },
+    focus: {
+      adding: `Добавление в вашу библиотеку…`,
+      addingTitle: `Добавление в вашу библиотеку: {{title}}…`,
+      stillAdding: `Всё ещё добавляем в вашу библиотеку: {{title}}. Этот продукт скоро появится здесь.`,
+      stillAddingUntitled: `Всё ещё добавляем игру в вашу библиотеку. Она скоро появится здесь.`,
+      untitled: `Ваша новая игра`
+    },
+    hidden: {
+      errors: {
+        hideFailed: `Не удалось скрыть: {{title}}. Повторите попытку.`,
+        unhideFailed: `Не удалось показать: {{title}}. Повторите попытку.`
+      }
+    },
+    installRecords: {
+      copied: `Скопировано`,
+      copy: `Скопировать код`,
+      gamesAreSafe: `Ваши игры не были затронуты — они всё ещё на вашем диске. Если какая-то игра отсутствует, установите её снова в ту же папку, и мы проверим уже имеющиеся у вас файлы, вместо того чтобы загружать их заново.`,
+      learnMore: `Узнайте больше об этой проблеме`,
+      recovered: {
+        body: `У нас возникла проблема при чтении вашего списка установленных игр, поэтому мы восстановили его по состоянию на {{when}}. Игры, которые вы установили или удалили позже, могут отсутствовать или быть устаревшими.`,
+        bodyNoDate: `При чтении списка ваших установленных игр возникла проблема, поэтому мы восстановили то, что удалось прочесть. Некоторые игры могут отсутствовать или быть устаревшими.`,
+        title: `Библиотека восстановлена`
+      },
+      referenceCode: `Код для ссылки: {{code}}`,
+      reset: {
+        body: `Возникла проблема при чтении списка ваших установленных игр, и нам не удалось его восстановить, поэтому ваша библиотека начнёт работу с нуля.`,
+        title: `Нам пришлось сбросить вашу библиотеку`
+      }
+    },
+    lastPlayed: {
+      justNow: `Только что`
+    },
+    list: {
+      cardAria: `{{title}} — {{status}}`,
+      colAchievements: `Достижения`,
+      colAddons: `Дополнения`,
+      colLastPlayed: `Последняя игра`,
+      colSize: `Размер`,
+      colStatus: `Статус`,
+      colTimePlayed: `Время в игре`,
+      colTitle: `Заголовок`,
+      downloadProgressAria: `Прогресс загрузки: {{title}}`,
+      installed: `Установлено`,
+      railAria: `Игры в библиотеке`,
+      running: `Запущено`,
+      settingsAria: `Настройки: {{title}}`,
+      titleHeader: `Заголовок`
+    },
+    pageHeader: {
+      friendsAriaCount_one: `{{count}} друг в сети`,
+      friendsAriaCount_other: `Друзей в сети: {{count}}`,
+      title: `Мой контент`,
+      titleCollections: `Коллекции`,
+      titleLibrary: `Библиотека`
+    },
+    results: {
+      count_one: `{{count}} результат`,
+      count_other: `Результатов: {{count}}`
+    },
+    search: {
+      aria: `Поиск в библиотеке по названию`,
+      clearAria: `Очистить поиск`,
+      filterAria: `Фильтровать библиотеку по названию`,
+      filterPlaceholder: `Фильтровать по названию`,
+      headerPlaceholder: `Поиск в библиотеке...`,
+      placeholder: `Поиск в библиотеке`
+    },
+    segments: {
+      allContent: `Весь контент`,
+      apps: `Приложения и редакторы`,
+      favorites: `Избранное`,
+      games: `Игры`
+    },
+    sort: {
+      "alphabeticalA-Z": `По алфавиту от A до Z`,
+      "alphabeticalZ-A": `По алфавиту от Z до A`,
+      aria: `Сортировать библиотеку`,
+      fallback: `Сортировка`,
+      recentlyPlayed: `Недавняя активность`,
+      recentlyPurchased: `Недавние покупки`,
+      timePlayed: `Время в игре`
+    },
+    states: {
+      emptyCategory: `Нет элементов в этой категории.`,
+      emptyUserCollection: `В этой коллекции пока нет элементов.`,
+      errorMessage: `Не удалось загрузить вашу библиотеку. Повторите попытку.`,
+      errorTitle: `Что-то пошло не так`,
+      noFavorites: `Избранного пока нет. Нажмите на значок сердца на карточке в библиотеке, чтобы добавить элемент в избранное.`,
+      noResultsHiddenMessage_one: `{{count}} элемент скрыт в этом режиме просмотра.`,
+      noResultsHiddenMessage_other: `Элементов скрыто в этом режиме просмотра: {{count}}.`,
+      noResultsHiddenOnlyMessage_one: `Единственный элемент в этом режиме просмотра скрыт.`,
+      noResultsHiddenOnlyMessage_other: `Все элементы ({{count}}) в этом режиме просмотра скрыты.`,
+      noResultsHiddenOnlyTitle: `Все элементы здесь скрыты`,
+      noResultsMessage: `Попробуйте другие условия поиска или сбросьте фильтры`,
+      noResultsTitle: `Нет результатов`,
+      offlineMessage: `Подключитесь к интернету, чтобы загрузить вашу библиотеку игр.`,
+      offlineTitle: `Вы не в сети`,
+      resetFilters: `Убрать фильтры`,
+      showHiddenItems: `Показать скрытые элементы`
+    },
+    tabs: {
+      all: `Все`,
+      apps: `Приложения и редакторы`,
+      appsAndEditors: `Приложения и редакторы`,
+      aria: `Вкладки библиотеки`,
+      collections: `Коллекции`,
+      favorites: `Избранное`,
+      filteredCount: `{{filtered}} из {{total}} элементов соответствуют вашим фильтрам`,
+      games: `Игры`,
+      moreAria: `Больше коллекций`,
+      myContent: `Мой контент`,
+      viewModeAria: `Режим просмотра`
+    },
+    title: `Библиотека`,
+    toolbar: {
+      filterAndSort: `Фильтр и сортировка`,
+      filters: `Фильтр`,
+      gridView: `Сетка`,
+      installedTooltip: `Установлено`,
+      listView: `Подробности`,
+      platformQuickFilter: `Показывать только игры {{platform}}`,
+      refresh: `Обновить библиотеку`,
+      showInstalledOnly: `Показывать только установленные`,
+      toggleFilterAndSort: `Включить фильтр и сортировку`,
+      toggleFilters: `Переключить фильтры`,
+      viewModeMenuAria: `Выберите режим просмотра`
+    },
+    unified: {
+      category: {
+        all: `Все`,
+        apps: `Приложения и редакторы`,
+        favorites: `Избранное`,
+        games: `Игры`
+      },
+      categoryGroupAria: `Фильтровать по категории`,
+      clearAll: `Очистить всё`,
+      installedChip: `Только установленные`
+    }
+  },
+  V = e({
+    default: () => H
+  }),
+  H = {
+    infoPlist: {
+      NSBluetoothAlwaysUsageDescription: `Программе запуска Epic Games требуется доступ к Bluetooth для поддержки платёжных служб.`,
+      NSInputMonitoringUsageDescription: `Программа запуска Epic Games использует отслеживание ввода с клавиатуры только при включённом режиме рации. Оно никогда не используется в фоновом режиме.`,
+      NSMicrophoneUsageDescription: `Программа запуска Epic Games использует микрофон, только когда вы используете голосовой чат или диктовку при преобразовании речи в текст. Он никогда не используется в фоновом режиме.`,
+      NSSpeechRecognitionUsageDescription: `Программа запуска Epic Games использует распознавание речи, только когда вы используете преобразование речи в текст, чтобы преобразовать вашу речь в текстовое сообщение чата. Оно никогда не используется в фоновом режиме.`
+    }
+  },
+  U = e({
+    default: () => W
+  }),
+  W = {
+    actions: {
+      getClient: `Получить {{client}}`,
+      linkAccount: `Связать учётные записи`,
+      redeem: `Активировать`,
+      stopWaiting: `Прекратить ожидание (установка продолжится в {{client}})`,
+      stopWaitingAria: `Прекратить ожидание (установка продолжится в {{client}}): {{title}}`
+    },
+    activity: {
+      unavailableMessage: `Этой игрой управляет {{client}}, поэтому история запусков и установок здесь не сохраняется.`,
+      unavailableTitle: `Данные об активности недоступны`
+    },
+    browserPage: {
+      errorBody: `Не удалось связать ваши учётные записи. Вернитесь в программу запуска Epic Games и повторите попытку.`,
+      errorTitle: `Что-то пошло не так`,
+      successBody: `Вы можете закрыть эту вкладку и вернуться в программу запуска Epic Games.`,
+      successTitle: `Ваши учётные записи связаны`
+    },
+    state: {
+      accountLinkRequired: `Требуется вход в учётную запись {{client}}`,
+      awaitingInstall: `Ожидание установки…`,
+      redemptionRequired: `Требуется активация {{client}}`,
+      waitingForClient: `Ожидание {{client}}…`
+    },
+    toasts: {
+      accountLinkOpenFailed: `Не удалось открыть страницу для привязки ваших учётных записей Epic и {{client}}. Повторите попытку позже.`,
+      accountLinkUndetermined: `Не удалось проверить, связана ли ваша учётная запись Epic с {{client}}. Всё равно открываем приложение. Возможно, в нём потребуется войти в учётную запись.`,
+      accountLinkUnresolved: `Не удалось определить, к какой учётной записи привязать эту игру. Повторите попытку позже.`,
+      accountNotLinked: `Ваша учётная запись Epic не привязана к {{client}}. Привяжите её сначала, а затем попробуйте снова.`,
+      accountNotLinkedUnknownClient: `Ваша учётная запись Epic не связана с партнёрской учётной записью, необходимой для этой игры. Свяжите учётные записи (это нужно сделать только один раз), а затем повторите попытку.`,
+      acquisitionFailed: `Не удалось запустить установщик {{client}}. Проверьте подключение и повторите попытку.`,
+      acquisitionStarted: `Завершите установку {{client}} в установщике, затем {{title}} начнёт устанавливаться автоматически.`,
+      acquisitionStartedForPlay: `Завершите установку {{client}} в программе установки, после чего {{title}} запустится автоматически.`,
+      authFailed: `Не удалось подтвердить ваш аккаунт Epic через {{client}}. Повторите попытку позже.`,
+      codesHeldElsewhere: `Коды {{client}} для этой игры отсутствуют в вашей привязанной учётной записи {{client}}. За помощью обратитесь в службу поддержки игроков Epic Games.`,
+      elevationDeclined: `Программе установки {{client}} необходимо ваше разрешение на запуск. Повторите попытку и выберите «Да», когда увидите окно с запросом Windows.`,
+      elevationDeclinedUnknownClient: `Для установки необходимого для этой игры приложения необходимо ваше разрешение. Повторите попытку и выберите «Да», когда увидите окно с запросом Windows.`,
+      handoffFailed: `Не удалось передать {{title}} в {{client}}. Убедитесь, что {{client}} установлен, и повторите попытку.`,
+      installStarted: `Открываем {{client}}, чтобы установить {{title}}.`,
+      inviteUnsupported: `{{title}} запускается через {{client}}, поэтому присоединиться к ней через это подключение невозможно. Запустите игру в режиме {{client}} и присоединитесь из этого режима.`,
+      launchStarted: `Запускаем {{title}} через {{client}}.`,
+      redeemFailedGeneric: `Не удалось активировать ваши коды {{client}}. Попробуйте ещё раз.`,
+      redeemPartial: `Не удалось активировать коды {{client}} для: {{items}}. Повторите активацию.`,
+      redeemUnnamedItem: `безымянный элемент`,
+      redeemed: `Ваши коды {{client}} активированы. Теперь вы можете играть.`,
+      redemptionRequired: `Прежде чем вы сможете установить эту игру или сыграть в неё, необходимо активировать коды {{client}}. Активируйте их, чтобы продолжить.`,
+      signInRequired: `Войдите в учётную запись Epic, чтобы играть в {{title}} через {{client}}.`,
+      waitEnded: `Ожидание {{title}} прекращено. Установка в {{client}}, если она идёт, продолжится.`
+    },
+    tooltip: {
+      accountLinkRequired: `Привяжите свою учётную запись Epic к {{client}}, чтобы установить эту игру или сыграть в неё.`,
+      awaitingInstall: `Ожидание завершения установки этой игры в {{client}}.`,
+      clientUnavailableHere: `{{client}} недоступен на этой платформе.`,
+      installsThrough: `Устанавливается и запускается через {{client}}.`,
+      redemptionRequired: `Активируйте коды {{client}} этой игры, чтобы установить её или сыграть в неё.`,
+      runsThrough: `Запускается через {{client}}.`
+    }
+  },
+  G = e({
+    default: () => K
+  }),
+  K = {
+    about: {
+      attributions: {
+        description: `ПО с открытым исходным кодом, входящее в состав программы запуска`,
+        label: `Уведомления о стороннем ПО`,
+        openFailed: `Не удалось открыть файл с уведомлениями о стороннем ПО.`
+      },
+      cachedData: {
+        action: `Очистить и перезапустить`,
+        description: `Очистит временные файлы, а затем перезапустится`,
+        error: `Не удалось очистить кэш. Эти данные всё ещё используются. Повторите попытку.`,
+        measuring: `Подсчёт…`,
+        title: `Кэшированные данные`
+      },
+      checkFailed: `Ошибка проверки`,
+      checkForUpdates: `Проверьте наличие обновлений`,
+      checkNow: `Проверить сейчас`,
+      checking: `Проверка…`,
+      eosSdkVersion: `Версия EOS SDK`,
+      feedbackHistoryDescription: `Просмотр отправленных отзывов`,
+      logs: `Журналы`,
+      logsDescription: `Откройте журналы программы запуска для устранения неполадок`,
+      newVersionAvailable: `Доступна новая версия ({{version}})`,
+      openLogsFolder: `Открыть папку`,
+      releaseNotesDescription: `Прочитайте об изменениях в этой версии`,
+      removeLauncherData: {
+        action: `Удалить`,
+        content: {
+          compatPrefix: `Данные о совместимости для {{title}}`,
+          fabLibrary: `Загрузки из библиотеки Fab`,
+          orphanCompatPrefix: `Данные о совместимости для уже удалённой игры ({{folder}})`
+        },
+        description: `Выполняет выход из учётной записи и сбрасывает программу запуска до состояния первого запуска`,
+        dialog: {
+          confirmExit: `Удалить и выйти`,
+          contentHeading: `Ваши установленные игры и другой контент`,
+          intro: `Вы выйдете из системы и с компьютера будут удалены данные программы запуска. Программа запуска не будет удалена.`,
+          keptHeading: `Не будет удалено`,
+          removedHeading: `Будет удалено`,
+          title: `Удалить данные программы запуска?`
+        },
+        kept: {
+          isolatedRun: `Эти данные сохраняются, так как программа запуска была запущена через изолированную учётную запись, а при изолированном запуске не затрагивается ничего за пределами этой папки данных.`,
+          outsideDataRoot: `Данные находятся в выбранной вами папке, поэтому они сохраняются.`
+        },
+        keptNote: `Ваши игры, приложения и другой указанный ниже контент останется на этом компьютере, а {{appName}} снова найдёт их при следующем запуске.`,
+        loading: `Проверка установленных игр и приложений…`,
+        packageRemoval: {
+          appImage: `Чтобы удалить саму программу запуска, удалите:`,
+          deb: `Чтобы удалить саму программу запуска, выполните:`
+        },
+        refusal: {
+          editorRunning: `Чтобы продолжить, закройте редактор для {{title}}.`,
+          gameRunning: `Закройте {{title}}, чтобы продолжить.`,
+          isolatedOnDefaultRoot: `Программа запуска была запущена через изолированную учётную запись, но она использует вашу обычную папку данных, поэтому удаление данных из этой папки также приведёт к удалению данных вашего обычного профиля. Сначала запустите изолированную учётную запись с отдельной папкой данных.`,
+          savesSyncing: `Дождитесь, пока завершится синхронизация сохранений для {{title}}.`,
+          sweepRunning: `Предыдущее удаление пока не завершено. Повторите попытку позже.`
+        },
+        removeContent: `Также удалить мои игры, приложения и другой контент, указанный ниже`,
+        removed: {
+          appPreferences: `Настройки приложения и сохранённое состояние окна`,
+          artCaches: `Кэшированное оформление игр`,
+          autostartEntry: `Элемент автозагрузки`,
+          browserData: `Данные браузера, в том числе файлы cookie и сохранённые данные сайтов`,
+          dataRoot: `Настройки, журналы, кэш и сохранённые данные`,
+          fabLibrary: `Загрузки из библиотеки Fab`,
+          proofOfPossessionKey: `Ключ безопасности для входа`,
+          sessionToken: `Сохранённый вход в систему`,
+          sessionTokenEnvironment: `Сохранённый вход в систему ({{environment}})`
+        },
+        title: `Удалить данные программы запуска`
+      },
+      retry: `Повторить`,
+      showNotifications: `Показывать уведомления`,
+      silenceWhileGaming: `Отключить уведомления во время работы игр и приложений`,
+      upToDate: `Актуальная версия`,
+      updateAvailable: `Доступна новая версия`,
+      updateStatus: {
+        buildUnavailable: `Сборка недоступна`,
+        downloadBlocked: `Не удалось установить после нескольких попыток — возможно, некоторые приложения блокируют установку.`,
+        downloadFailed: `Загрузка не удалась`,
+        downloaded: `Загружено, перезапустите для применения`,
+        notWritable: `Не удалось выполнить установку: у вас нет разрешения на обновление папки программы запуска`,
+        ready: `Готово`,
+        restartToUpdate: `Доступна новая версия. Перезапустите программу запуска, чтобы обновить.`
+      },
+      version: `Версия`
+    },
+    developer: JSON.parse(`{"autoUpdateInactiveTitles":{"description":"По умолчанию игры, в которые вы давно не играли, не обновляются автоматически — они обновятся при следующем запуске. Включите этот параметр, чтобы все установленные игры всегда были в актуальном состоянии. Другие настройки автоматического обновления продолжат действовать.","label":"Обновлять игры, в которые вы давно не играли"},"buildDetails":{"buildType":"Тип сборки","copied":"Скопировано","copy":"Скопировать детали","decision":"Обновить решение","environment":"Среда","eosSdkVersion":"Версия EOS SDK","launcherPath":"Путь к программе запуска","locale":"Языковой стандарт","osVersion":"Версия ОС","overlay":"Оверлей EOS","platform":"Платформа","releaseChannel":"Канал выпуска","selfUpdate":"Самообновление","tauriVersion":"Версия Tauri","version":"Версия","webviewVersion":"Версия WebView"},"buildPolling":{"description":"Частота поиска новых сборок игры","label":"Проверка обновлений","options":{"fast":"Высокая (раз в {{minutes}} мин.)","normal":"Обычная (раз в {{min}}–{{max}} мин.)","turbo":"Турбо (раз в {{minutes}} мин.)"}},"cliOverride":"(Задаётся через аргументы командной строки)","developerModeEnabled":"Показать расширенные инструменты","developerModeEnabledDescription":"Продвинутые инструменты для сотрудников Epic Games. Выключите, чтобы скрыть значки сборки, оверлеи и остальное содержимое этого раздела.","egsZeroTrust":{"description":"Войдите в Epic Zero Trust, который требуется для входа в магазин и отображения EGS v2.","label":"Используйте EGS Zero Trust","paste":{"apply":"Применить","description":"Войдите на страницу Zero Trust в браузере, затем вставьте сюда JSON страницы или токен.","error":"Этот токен не удалось применить.","errors":{"empty":"Вставьте JSON страницы Zero Trust или её токен.","expired":"Срок действия токена истёк. Получите новый на странице Zero Trust.","noExpiry":"Этот токен не имеет срока действия, потому использовать его невозможно.","notAToken":"Это не токен Zero Trust. Вставьте всю страницу Zero Trust или её токен.","wrongIssuer":"Этот токен не был выдан Epic Zero Trust."},"label":"Вставьте токен","openInBrowser":"Открыть в браузере","placeholder":"Вставьте JSON или токен"},"signIn":{"action":"Вход через Zero Trust","cancelled":"Окно входа было закрыто до завершения ввода данных.","description":"Откроет окно для входа, которое закроется автоматически после ввода данных.","error":"Вход не выполнен. Проверьте журналы и повторите попытку.","label":"Вход Zero Trust","timedOut":"Истекло время ожидания входа. Попробуйте ещё раз."},"status":{"active":"Время действия: {{env}} до {{time}}","audMismatch":"Этот токен предназначен для другого сервера. Выполните вход повторно для: {{env}}.","expired":"Срок истёк. Выполните повторный вход.","none":"Нет токена для: {{env}}"}},"environment":"Среда","environmentOptions":{"ci":"CI","gamedev":"Разработка игр","prod":"Производство"},"externalRescan":{"description":"Как часто мы ищем новые игры из других магазинов","label":"Проверьте другие магазины","option":"Раз в {{minutes}} мин.","options":{"fast":"Быстрая (раз в {{minutes}} мин.)","normal":"Обычная (раз в {{minutes}} мин.)","slow":"Медленная (раз в {{minutes}} мин.)","turbo":"Турбо (раз в {{minutes}} мин.)"}},"fabStyleOverrides":"Переопределения стиля Fab","fabStyleOverridesDescription":"Оформлять Fab в стиле программы запуска. Отключите, чтобы увидеть собственный стиль Fab.","flagFromSource":"От LaunchDarkly","flagFromSourceSameAsDefault":"От LaunchDarkly: то же, что и по умолчанию","flagLdValueAbsent":"Не задано в LaunchDarkly.","flagLdValueLabel":"Значение LD: {{value}}","flagMatchesDefault":"Соответствует значению по умолчанию","flagNotInSource":"Отсутствует в LaunchDarkly","flagOverridden":"Контроль перехвачен","flagSourceDefaults":"Только значения по умолчанию","flagSourceDefaultsDescription":"Ничего не получено. Значения, скомпилированные в этой сборке, с учётом всех переопределений.","flagSourceDirect":"Прямой","flagSourceDirectDescription":"Считывается напрямую из LaunchDarkly встроенным SDK.","flagSourceLabel":"Источник","flagSourceRelay":"Ретранслятор","flagSourceRelayDescription":"Получено от используемого нами ретранслятора флагов, который поддерживает единственное соединение с LaunchDarkly.","forceRtl":"Отразить интерфейс справа налево (RTL)","forceRtlDescription":"Отразить интерфейс программы запуска справа налево, не меняя текущий язык для проверки функции RTL без знания арабского. Отражается только интерфейс программы запуска. Встроенные веб-интерфейсы, такие как «Магазин» и Fab, сохраняют исходное направление текста, если не выбран истинный RTL-региональный стандарт. Перезагружает окно.","groups":{"build":"Сборка программы запуска","diagnostics":"Диагностика","downloads":"Загрузки","performance":"Производительность","social":"Общение","storeAndFab":"Магазин и Fab","tools":"Инструменты"},"hideSocialPanel":"Скрыть панель общения","hideSocialPanelDescription":"Скрыть закреплённую панель друзей и чата","installCheck":{"action":"Проверить","allClearBody":"Ничего не требовало исправления, поэтому ничего не было загружено.","allClearTitle":"Данные установки согласованы","busy":"Проверка…","busyAria":"Проверка данных установки","close":"Закрыть","copied":"Скопировано","copy":"Копировать","description":"Проверяет записи установки программы запуска, исправляет несоответствия и загружает обнаруженные данные. Игровые файлы не считываются и не изменяются.","failedTitle":"Проверка не выполнена","fix":{"addedToRepair":"добавлено в игры для восстановления","arpEntryAdded":"запись добавлена","arpEntryRemoved":"запись удалена","cacheRemoved":"удалено","componentsUpdated":"компоненты обновлены","entryDropped":"запись опущена","fileRewritten":"файл перезаписан","keptNewest":"сохранено {{detail}}","linkedToParent":"привязано к {{detail}}","notChanged":"не изменено","recordAndAddOnsDeleted":"запись и записи дополнений удалены","recordDeleted":"запись удалена","reportOnly":"только с отчётом","versionSet":"задана версия {{detail}}"},"modalTitle":"Проверка данных установки","problem":{"addOnNotOnLatestBuild":"Установка не обновлена до последней версии: {{subject}} ({{artifactId}})","arpEntryWithoutRecord":"Запись {{subject}} в установке и удалении программ не зарегистрирована","componentSelectionMissing":"Установка {{subject}} ({{artifactId}}) не имеет выбора компонентов","componentSelectionStale":"Выбор компонентов установки {{subject}} ({{artifactId}}) устарел","componentsNoLongerExist":"Установка {{subject}} ({{artifactId}}) выбирает удалённые компоненты: {{detail}}","duplicateAppId":"Установка {{subject}} ({{artifactId}}) дублирует: {{detail}}","fabPluginWithoutEngine":"Движок плагина Fab {{subject}} ({{artifactId}}) не установлен","fileHeaderUnreadable":"{{subject}}: заголовок нечитаем при запуске ({{detail}})","fileLeftover":"Оставшийся файл {{subject}}","fileUnparsableLines":"{{subject}}: не удалось выполнить синтаксический анализ {{detail}} строк","folderMissing":"В установке {{subject}} ({{artifactId}}) отсутствует папка","folderSpelledDifferently":"Название папки записано по-разному: {{detail}}","manifestMissing":"В установке {{subject}} ({{artifactId}}) отсутствует манифест","manifestUnreadable":"Манифест установки {{subject}} ({{artifactId}}) нечитаем","manifestVersionMismatch":"Версия установки {{subject}} ({{artifactId}}) отличается от её манифеста","missingField":"В установке {{subject}} ({{artifactId}}) отсутствует: {{detail}}","missingParentLink":"В установке {{subject}} ({{artifactId}}) отсутствует родительская ссылка","noSdmetaForTags":"Установка {{subject}} ({{artifactId}}) имеет метки, но в её сборке нет списка компонентов","orphanAddOn":"Установка {{subject}} ({{artifactId}}) является дополнением, у которого нет базовой игры в своей папке","parentInOtherFolder":"Родительский элемент установки {{subject}} ({{artifactId}}) в другой папке","parentInvalid":"Установка {{subject}} ({{artifactId}}) имеет недействительную родительскую ссылку","parentMissing":"Родительский элемент установки {{subject}} ({{artifactId}}) не существует","pendingTagsDisagree":"Ожидающие компоненты установки {{subject}} ({{artifactId}}) отличаются от текущего списка","recordWithoutArpEntry":"Установка {{subject}} ({{artifactId}}) не имеет записи в установке и удалении программ","requiredComponentsMissing":"В установке {{subject}} ({{artifactId}}) отсутствуют необходимые компоненты: {{detail}}","sdmetaFetchFailed":"Установка {{subject}} ({{artifactId}}) не смогла получить последний список компонентов ({{detail}})","staleManifestSummary":"Сводка манифеста {{subject}} не имеет записи","stalePendingUninstall":"Ожидание удаления {{subject}} больше не существует","staleQueueEntry":"Запись в очереди скачивание для {{subject}} не зарегистрирована","stuckIncomplete":"Установка {{subject}} ({{artifactId}}) зависла и не завершена","twoBaseGamesInFolder":"Две базовые игры в {{subject}}: {{detail}}","unexplainedTags":"Установка {{subject}} ({{artifactId}}) содержит метки, не объясняемые ни одним компонентом: {{detail}}","unownedManifest":"Манифест {{subject}} в {{detail}} не имеет записи"},"problemsTitle":"Проблемы и исправления","refusedBody":"Выполняется скачивание, обновление или удаление. Завершите или отмените его, а затем повторите попытку.","refusedTitle":"Проверка сейчас невозможна","repairBody":"Запустите восстановление для каждой из этих игр, чтобы их файлы соответствовали исправленным записям.","repairFolder":"Папка: {{dir}}","repairGame":"{{title}} ({{artifactId}})","repairTitle":"Игры для восстановления","row":"{{problem}} → {{action}}","title":"Проверка данных установки","uploadBody":"Передайте этот код службе поддержки. Журналы, записи установки до и после исправлений и отчёт о проверке были загружены вместе с ним.","uploadFailed":"Доказательства не были отправлены, но исправления были сохранены. {{error}}","uploadTitle":"Загрузка кода"},"launchDarklyConfigs":"Конфигурация LaunchDarkly","loadingFlags":"Загрузка флагов…","noFlagsFound":"Флагов не найдено.","patch":"Патч","patchBrowse":"Просмотр…","patchBuildinfoFilter":"Сведения о сборке программы запуска","patchDownloading":"Загрузка {{percent}}","patchError":{"alreadyCurrent":"Вы уже используете эту версию.","bundleMissing":"Не удалось найти {{fileName}} рядом с информацией о сборке. Поместите этот файл в ту же папку.","failed":"Сбой патча. Проверьте подключение и журналы для получения подробностей.","input":"Введите опубликованную версию сборки — релизную сборку, например 0.40.0+gf18ca21, или dev-сборку, например 0.40.1-RC.393.","invalidBuildinfo":"Этот файл не является файлом информации об опубликованной сборке программы запуска. Выберите JSON-файл buildinfo для платформы.","localFailed":"Не удалось применить исправление из этого файла. Подробности можно найти в журнале.","noPlatformEntry":"В сведениях о сборке нет обновления программы запуска для этой платформы.","notFound":"Не удалось получить эту версию. Проверьте строку версии и подключение и повторите попытку.","signatureMismatch":"Подпись файла обновления не соответствует ключу обновления этой программы запуска.","unavailableThisSession":"Во время этого сеанса автоматическое обновление недоступно. Перезапустите программу запуска и повторите попытку.","versionMismatch":"Файл обновления подписан для версии, отличной от указанной в сведениях о сборке."},"patchLazy":"Установить как отложенное обновление","patchLazyStaged":"Продукт загружен. Нажмите кнопку «{{label}}» на нижней панели, чтобы установить его, или он установится при следующем открытии программы запуска.","patchLocalPlaceholder":"Файл не выбран","patchLocalStaged":"Готово. Нажмите {{label}} на нижней панели, чтобы установить.","patchPlaceholder":"к примеру, 0.40.0+gf18ca21 или 0.40.1-RC.393","patchSource":{"label":"Патч от","localFile":"Локальные сведения о сборке","version":"Облачная версия"},"patchSwitchesToManual":"Переключает канал выпуска на ручной","patchToTag":"Переключиться на определённую сборку","preferredCdn":{"default":"Автоматически","description":"Новые и возобновлённые загрузки сначала используют эту сеть CDN. Для сборок, которым требуются подписанные ссылки на загрузку, служба загрузки всё равно выбирает CDN.","label":"Предпочитаемая сеть CDN"},"replayFirstRun":{"action":"Сбросить и перезапустить","description":"Выйдите из учётной записи, отключите все остальные магазины и удалите игры, установленные через них. Затем перезапустите систему, чтобы процедура первого запуска (FTUE), которая включает в себя перенос данных со старой программы запуска и вход в учётную запись, запустилась с самого начала.","error":"Не удалось сбросить FTUE. Проверьте журналы и повторите попытку.","heading":"Начать сначала","label":"Сбросить и активировать FTUE"},"restart":{"action":"Перезапустить","description":"Закройте и снова откройте программу запуска","error":"Перезапуск не удался. Проверьте журнал и повторите попытку.","label":"Перезапустите программу запуска"},"retryCanceledUpdates":{"description":"Повторите попытку, когда станет доступна другая сборка","label":"Повторить отменённые обновления"},"show":"Показать","showBuildBadges":"Показать значки сборки","showBuildBadgesDescription":"Показать сборку, канал и среду","showDownloadDebugInfo":"Включить информацию для отладки загрузки","showLogConsole":"Показать консоль журнала","showLogConsoleDescription":"Открывает отдельное окно, в котором отображается журнал программы запуска по мере его записи. Закрытие окна не закрывает программу запуска.","showPerformanceOverlay":"Показать оверлей производительности","socialOverlay":{"build":"Сборка панели социальных функций (Social Overlay)","description":"Загрузите панель по этому URL-адресу вместо готовой сборки. Размещение только в Epic (*.epicgames.dev, *.ol.epicgames.net) или localhost, а программа запуска должна работать с -debugtools. Оставьте это поле пустым, чтобы использовать готовую сборку. Как только изменения вступят в силу, программа запуска будет перезапущена.","error":"URL-адрес был отклонён. Используйте абсолютный URL-адрес HTTPS с размещением в Epic (*.epicgames.dev или *.ol.epicgames.net) или localhost.","load":"Загрузить"},"v1Migration":{"appliedSummary_one":"{{count}} настройка была перенесена.","appliedSummary_other":"Настроек было перенесено: {{count}}.","description":"Выполните миграцию из предыдущей программы запуска вручную и шаг за шагом.","failed":"Не удалось выполнить перенос: {{error}}","heading":"Перенести из предыдущей программы запуска","label":"Перенести из предыдущей программы запуска","noConfigFound":"На этом компьютере не обнаружена предыдущая версия программы запуска, поэтому ничего не изменилось.","nothingToCarry":"Настройки предыдущей программы запуска были читаемы, но из них ничего не переносится.","preview":"Предпросмотр изменений","previewSummary_one":"{{count}} настройка была бы перенесена.","previewSummary_other":"Настроек было бы перенесено: {{count}}.","run":"Запустить перенос","saveFailed":"Настройки предыдущей программы запуска были прочитаны, но сохранить их не удалось. Ничего не изменилось.","severalAccounts":"На этом компьютере обнаружено несколько учётных записей предыдущей программы запуска. Невозможно определить, какая из них используется для входа, поэтому индивидуальные настройки учётной записи были пропущены.","status":{"accountUnknown":"Учётная запись неизвестна","carried":"Перенесено","declined":"Сохранено значение по умолчанию","noEquivalent":"Здесь нет эквивалента","notSet":"Никогда не устанавливалось","unreadable":"Не удалось прочитать"},"steps":{"games":{"description":"Перенесите установленные игры из предыдущей программы запуска, чтобы не загружать их снова","disabledReason":"Включите настройку содержимого предыдущей программы запуска, чтобы импортировать игры.","failed":"Не удалось выполнить перенос: {{error}}","importedSummary_one":"Перенесена {{count}} игра.","importedSummary_other":"Перенесено игр: {{count}}.","label":"Установленные игры","noneImported":"Не найдено игр от предыдущих программ запуска для переноса.","scanning":"Поиск установленных игр…","start":"Импортировать игры"},"settings":{"description":"Место установки, язык, уведомления, ограничения загрузки и автообновление","label":"Настройки"}}},"view":"Смотреть","whatsNewPopup":{"description":"Открывает всплывающее окно с описанием последних изменений, которое пользователи видят после обновления. Не меняет то, что они увидят в следующий раз.","label":"Показать всплывающее окно «Что нового»"}}`),
+    downloads: {
+      autoLaunchOnDownloadComplete: {
+        description: `Запускать игры и приложения по завершении установки`,
+        title: `Запустить игры после установки`
+      },
+      automaticDownloads: {
+        description: `Игры, которые вы давно не запускали, обновятся при запуске`,
+        title: `Автоматически обновлять игры, в которые вы играли недавно`
+      },
+      changeInstallDirectory: `Изменить`,
+      defaultInstallDirectory: `Место установки игр`,
+      downloadSchedule: {
+        description: `Загрузка только в запланированные часы`,
+        endTime: `Окончание`,
+        equalTimesError: `Время начала и окончания не могут совпадать. Укажите отличающееся время.`,
+        startTime: `Начало`,
+        title: `Расписание загрузок`
+      },
+      fab: {
+        heading: `Fab`,
+        leftovers: {
+          action: `Обзор`,
+          calculating: `Вычисление размера…`,
+          description: `{{size}} используется незавершёнными загрузками Fab`,
+          dialog: {
+            description: `Загрузки Fab, которые не были завершены. Удаление этих файлов освободит место на диске и не повлияет на ваши проекты.`,
+            freed: `Освобождено: {{size}}`,
+            nothingLeft: `Больше нет незавершённых загрузок Fab.`,
+            remove: `Удалить`,
+            removeAll: `Удалить всё`,
+            removed_one: `Removed {{count}} download`,
+            removed_other: `Removed {{count}} downloads`,
+            title: `Незавершённые загрузки Fab`
+          },
+          removing: `Удаление…`,
+          title: `Незавершённые загрузки Fab`,
+          toast: {
+            failed: `Не удалось удалить незавершённую загрузку Fab: {{error}}`,
+            removed_one: `Removed {{count}} unfinished Fab download`,
+            removed_other: `Removed {{count}} unfinished Fab downloads`,
+            removedFreed_one: `Removed {{count}} unfinished Fab download and freed {{size}}`,
+            removedFreed_other: `Removed {{count}} unfinished Fab downloads and freed {{size}}`
+          }
+        }
+      },
+      gameplayLimit: {
+        description: `Действует при запущенных играх и приложениях`,
+        title: `Ограничение скорости активной загрузки`,
+        unlimited: `Без ограничений`
+      },
+      inPlaceEngineUpdates: {
+        description: `Такой способ экономит место на диске и должен ускорить обновление, но установленные копии движка могут не работать до его завершения`,
+        title: `Обновлять Unreal Engine прямо в папке установки`
+      },
+      memoryLimit: {
+        description: `Объём оперативной памяти, который можно использовать для загружаемых данных до их записи на диск: от {{min}} до {{max}} МБ на этом компьютере`,
+        descriptionUnknownMax: `Объём оперативной памяти, который можно использовать для загружаемых данных до их записи на диск`,
+        info: `Это может повлиять на скорость установки и обновления: чем меньше выделено памяти, тем больше загружаемых данных приходится записывать на диск и считывать с него`,
+        title: `Лимит оперативной памяти при загрузке`,
+        unit: `МБ`
+      },
+      speedLimit: {
+        description: `Оставьте пустым, чтобы не было лимита`,
+        title: `Ограничение скорости загрузки`,
+        unlimited: `Без ограничений`
+      },
+      speedUnit: {
+        bits: `Мегабит в секунду`,
+        bytes: `Мегабайт в секунду`,
+        description: `Выберите, как отображаются скорости загрузки и диска`,
+        title: `Индикация скорости`
+      },
+      toolsInstallDirectory: `Место установки инструментов для разработчиков`,
+      updateGamesWhilePlaying: {
+        description: `Обновления загружаются с учётом действующего ограничения скорости, а процесс обновления завершается после закрытия игры. Требуется свободное место для временной копии изменённых файлов. Вы не сможете запустить игру снова, пока не завершится обновление`,
+        title: `Загружать обновления во время игры`
+      },
+      verifyAllFilesOnUpdate: {
+        description: `Также проверяет файлы, которые не изменяются при обновлении (это может занять больше времени)`,
+        title: `Проверять все файлы при обновлении`
+      },
+      verifyFilesOnDrive: {
+        description: `Повторно считывает каждый записанный файл с диска, а не из оперативной памяти, чтобы выявить неисправности накопителя. На жёстких дисках проверка занимает больше времени.`,
+        title: `Проверять файлы непосредственно на диске`
+      }
+    },
+    errors: {
+      saveFailed: `Не удалось сохранить эту настройку. Проверьте подключение и повторите попытку.`
+    },
+    general: {
+      cloudSaves: `Облачные сохранения`,
+      cloudSavesDescription: `Синхронизировать сохранения с вашей учётной записью Epic в играх, которые поддерживают эту функцию`,
+      launchOnStartup: `Запускать программу при запуске`,
+      launchOnStartupDescription: `Программа будет запускаться при включении компьютера`,
+      minimizeToTray: `Оставлять программу запуска запущенной при закрытии`,
+      minimizeToTrayDescription: `Программа запуска продолжает работать в системном трее`,
+      minimizeToTrayDescriptionMac: `Программа запуска продолжает работать в строке меню`,
+      minimizeToTrayMac: `Оставлять программу запуска запущенной при закрытии`,
+      startUpLocation: `Вкладка при запуске`,
+      startUpLocationDefault: `Последняя использованная`,
+      startUpLocationDescription: `Выберите, какую вкладку открывать при запуске`,
+      verboseLogs: `Подробные журналы`,
+      verboseLogsDescription: `Записывает дополнительные сведения в файлы журналов программы запуска для диагностики проблем.`
+    },
+    info: {
+      moreInfo: `Дополнительная информация`
+    },
+    language: {
+      description: `Выберите язык, используемый во всей программе запуска.`,
+      system: `Системные установки по умолчанию`,
+      title: `Язык`
+    },
+    library: {
+      manageHiddenItems_one: `Управление скрытыми элементами ({{count}})`,
+      manageHiddenItems_other: `Управление скрытыми элементами ({{count}})`,
+      manageHiddenItemsEmpty: `Управление скрытыми элементами — ничего не скрыто`,
+      showHiddenItems: `Показать скрытые элементы`,
+      showHiddenItemsFailed: `Не удалось сохранить эту настройку. Повторите попытку.`
+    },
+    nav: {
+      about: `Описание`,
+      debug: `Отладка`,
+      downloads: `Загрузки`,
+      general: `Общие`,
+      library: `Библиотека`,
+      navigation: `Навигация`,
+      notifications: `Уведомления`,
+      system: `Система`
+    },
+    navigation: {
+      addTabs: {
+        description: `Выберите или перетащите элементы, чтобы добавить их`,
+        title: `Добавьте на вкладки`
+      },
+      contextMenu: {
+        customize: `Настройка верхней панели…`,
+        moveLeft: `Движение влево`,
+        moveRight: `Движение вправо`,
+        remove: `Удалить из верхней панели`,
+        unpin: `Открепить от верхней панели`
+      },
+      editCue: {
+        body: `Выберите, что отображается в верхней панели, и измените порядок. Вы также можете нажать правой кнопкой мыши на верхнюю панель, чтобы увидеть дополнительные действия.`,
+        dismiss: `Закрыть`,
+        edit: `Редактировать верхнюю панель`,
+        title: `Настроить верхнюю панель`
+      },
+      gamePicker: {
+        empty: `Игр не найдено`,
+        searchPlaceholder: `Поиск в библиотеке`,
+        title: `Закрепить игру`
+      },
+      hideLabels: `Скрыть названия вкладок`,
+      hideLabelsDescription: `Показывать только значки на верхней панели`,
+      items: {
+        divider: `Разделитель`,
+        game: `Закрепить игру`
+      },
+      limitGames: `Можно закрепить до {{max}} игр. Удалите закреплённую игру, чтобы закрепить новую.`,
+      limitItems: `Верхняя панель заполнена. Вмещает до {{max}} элементов. Удалите один из текущих, чтобы добавить новый.`,
+      presets: {
+        both: `Игрок и разработчик`,
+        bothDescription: `Макет по умолчанию`,
+        custom: `Пользовательский`,
+        customDescription: `Собственный макет`,
+        customOverflow: `+{{count}}`,
+        developer: `Разработчик`,
+        developerDescription: `Каждый раздел разработки`,
+        player: `Игрок`,
+        playerDescription: `Магазин и библиотека`
+      },
+      removeItem: `Удалить: {{item}}`,
+      resetConfirm: {
+        body: `Верхняя панель вернётся к стандартным настройкам Epic, и ваш пользовательский макет будет удалён.`,
+        cancel: `Отмена`,
+        confirm: `По умолчанию`,
+        title: `Восстановить верхнюю панель до настроек по умолчанию?`
+      },
+      resetToDefault: `По умолчанию`,
+      setupDescription: `Вы можете настроить её ниже`,
+      setupTitle: `Настроить верхнюю панель`,
+      showClips: `Показать клипы`,
+      showClipsDescription: `Добавьте вкладку «Клипы» на верхнюю панель, чтобы просматривать и редактировать ваши клипы из Fortnite и Rocket League`,
+      yourTabs: {
+        description: `Перетащить для упорядочивания`,
+        title: `Ваши вкладки`
+      }
+    },
+    pageTitle: `Настройки`,
+    performanceProfile: {
+      advanced: {
+        title: `Расширенные флаги`,
+        warning: `Представленные ниже настройки могут повлиять на работу магазина или функции входа`,
+        warningTitle: `Экспериментальные настройки`
+      },
+      advancedOptions: {
+        button: `Открыть`,
+        description: `Переопределить индивидуальные настройки производительности`,
+        label: `Расширенные настройки`,
+        modalTitle: `Расширенные настройки`
+      },
+      destroyBackgroundedTabs: {
+        description: `Закрывать вкладку «Магазин» после того, как вы её покинете`,
+        label: `Закрыть фоновые вкладки`
+      },
+      destroyMode: {
+        description: `Закрывать веб-интерфейс магазина при переходе в другой раздел. Применяется немедленно — перезапуск не требуется.`,
+        fiveMinutes: `Через 5 мин.`,
+        heading: `Закрыть фоновые вкладки`,
+        immediate: `Незамедлительно`,
+        never: `Никогда`,
+        thirtySeconds: `Через 30 сек.`
+      },
+      flags: {
+        aggressiveCacheDiscard: {
+          description: `Снижает использование ОЗУ, но задействует ЦП и диск: страницы повторно загружают и декодируют ресурсы при высвобождении памяти.`,
+          label: `Активно очищать кэши`,
+          tooltip: `Сброс кэшей рендерера при нехватке памяти.`
+        },
+        aggressiveDomstorageFlushing: {
+          label: `Интенсивная очистка локального хранилища`,
+          tooltip: `Сохранять данные DOM-хранилища при каждой записи. Небольшое повышение активности диска.`
+        },
+        capV8Heap128Mb: {
+          description: `На сложных страницах может не хватать памяти`,
+          label: `Ограничить кучу V8 до 128 МБ`,
+          tooltip: `Ограничить кучу V8 каждого рендерера.`
+        },
+        disableBackgroundNetworking: {
+          description: `Фоновые обновления не будут запускаться`,
+          label: `Отключить сетевую активность в фоне`,
+          tooltip: `Блокировать фоновый HTTP-трафик Chromium`
+        },
+        disableComponentUpdate: {
+          label: `Отключить обновления компонентов Chromium`,
+          tooltip: `Пропускать фоновые обновления компонентов Chromium`
+        },
+        disableDomainReliability: {
+          label: `Отключить мониторинг надёжности домена`,
+          tooltip: `Отключить подоменные сообщения об ошибках Chromium.`
+        },
+        disableGpu: {
+          label: `Отключить ускорение видеокарты`,
+          tooltip: `Принудительная отрисовка процессором. Уменьшает VRAM за счёт процессора.`
+        },
+        inProcessGpu: {
+          label: `Запуск графического процессора в процессе`,
+          tooltip: `Объединить процесс видеокарты с процессом отрисовки. Чем меньше процессов, тем ниже базовое потребление ОЗУ.`
+        },
+        jitless: {
+          description: `Использует меньше памяти, но может снизить производительность`,
+          label: `Запускать V8 без JIT`,
+          tooltip: `Отключить JIT-компиляцию в V8.`
+        },
+        killAudioServiceOop: {
+          label: `Отключить звук вне основного процесса`,
+          tooltip: `Воспроизводить звук в основном процессе. На один рендерер меньше за счёт изоляции звука.`
+        },
+        killInterestCohort: {
+          label: `Отключить когорту интересов`,
+          tooltip: `Отключить FLoC / Topics API.`
+        },
+        killMediaRouter: {
+          label: `Отключить медиамаршрутизатор`,
+          tooltip: `Отключить компоненты трансляции / маршрутизации медиа.`
+        },
+        killOptimizationGuide: {
+          label: `Отключить руководство по оптимизации`,
+          tooltip: `Отключить службу руководства по оптимизации Chromium.`
+        },
+        killOptimizationHints: {
+          label: `Отключить подсказки по оптимизации`,
+          tooltip: `Отключить предварительную выборку Chromium / подсказки загрузки.`
+        },
+        killPrivacySandboxAds: {
+          label: `Отключить API рекламных объявлений Privacy Sandbox`,
+          tooltip: `Отключить рекламные компоненты Privacy Sandbox в Chromium.`
+        },
+        killTranslate: {
+          label: `Отключить перевод страницы`,
+          tooltip: `Отключить встроенный компонент Chromium для перевода.`
+        },
+        lowEndDeviceMode: {
+          label: `Режим для слабых устройств`,
+          tooltip: `Сообщить Chromium, что это слабое устройство. Сокращает внутренние кэши и предвыборку.`
+        },
+        prewarmStore: {
+          label: `Предварительная загрузка магазина`,
+          tooltip: `Загружать магазин в фоновом режиме после входа, чтобы он открывался мгновенно. Отключите для экономии памяти.`
+        },
+        tightenDiskCache: {
+          label: `Оптимизировать дисковый кэш HTTP`,
+          tooltip: `Уменьшить дисковый HTTP-кэш Chromium.`
+        },
+        tightenMediaCache: {
+          label: `Оптимизировать кэш мультимедиа`,
+          tooltip: `Уменьшить дисковый кэш медиафайлов Chromium.`
+        }
+      },
+      hybridGpu: {
+        description: `Используйте Windows для выбора видеокарты для программы запуска`,
+        label: `Настройки графики Windows`,
+        openSettings: `Открыть настройки`,
+        title: `Ноутбуки с гибридной графикой`
+      },
+      indicator: {
+        tooltipCustom: `Пользовательский профиль производительности активен. Нажмите, чтобы открыть настройки производительности.`,
+        tooltipLowResources: `Низкий профиль ресурсов активен. Нажмите, чтобы открыть настройки производительности.`
+      },
+      pending: {
+        restartLabel: `Перезапустите, чтобы применить`,
+        restartingLabel: `Перезапуск…`,
+        tooltip: `Перезапустите, чтобы применить настройки производительности.`
+      },
+      preloadStore: {
+        label: `Выполните предзагрузку Магазина`
+      },
+      preset: {
+        custom: {
+          description: `Используйте индивидуальные настройки производительности`,
+          label: `Пользовательские настройки`
+        },
+        default: {
+          description: `Сохраняет фоновые вкладки загруженными`,
+          label: `По умолчанию`
+        },
+        editHint: `Выберите «Пользовательские настройки», чтобы изменить установки ниже.`,
+        groupLabel: `Профиль производительности`,
+        heading: `Профиль производительности`,
+        lockedTooltip: `Установите профиль производительности на «Пользовательский», чтобы изменить эту установку.`,
+        lowResources: {
+          description: `Уменьшает использование памяти, перезагружая фоновые вкладки и ограничивая фоновые функции.`,
+          label: `Низкое потребление ресурсов`
+        }
+      },
+      readonlyHint: `Переключитесь на «Пользовательский», чтобы редактировать отдельные флаги.`,
+      unloadAfter: {
+        label: `Выгрузить Магазин и Fab после`,
+        options: {
+          fiveMinutes: `5\xA0минут`,
+          immediate: `Незамедлительно`,
+          never: `Никогда`,
+          thirtySeconds: `30\xA0секунд`
+        }
+      }
+    },
+    releaseChannel: {
+      channelLines: {
+        canary: `Раннее тестирование: новейшие функции, может быть нестабильным`,
+        manual: `Вручную: оставайтесь на текущей сборке, пока не смените каналы или не установите патч вручную`,
+        stable: `Стабильный: производственные релизы`,
+        stage: `Тестирование: предрелизные сборки`
+      },
+      heading: `Канал выпуска`,
+      helperIntro: `Выберите канал выпуска, за которым вы хотите следить.`,
+      options: {
+        canary: `Раннее тестирование`,
+        manual: `Вручную`,
+        stable: `Стабильный`,
+        stage: `Тестирование`
+      },
+      updating: `Обновление…`
+    },
+    search: {
+      label: `Настройки поиска`,
+      noResults: `Нет результатов`,
+      placeholder: `Поиск`
+    },
+    sections: {
+      about: `Описание`,
+      developerBuild: `Подробности сборки`,
+      developerBuildDetails: `Подробности сборки`,
+      developerDebug: `Отладка и диагностика`,
+      developerEnvironment: `Среда и самообновление`,
+      developerExperimental: `Экспериментальные функции`,
+      developerGameUpdates: `Обновления игры`,
+      downloads: `Загрузки`,
+      languageAndStartup: `Язык и запуск`,
+      library: `Библиотека`,
+      navigation: `Навигация`,
+      notificationsAndWindow: `Уведомления и окно`,
+      performance: `Производительность`
+    },
+    system: {
+      cpuRendering: `Использовать отрисовку процессором`,
+      cpuRenderingDescription: `Отрисовывает программу запуска на вашем процессоре вместо видеокарты. Попробуйте этот способ, если страницы в программе запуска отображаются пустыми, чёрными или искажёнными. Изменения вступят в силу после перезапуска.`,
+      cpuRenderingDescriptionOverridden: `Отрисовывает программу запуска на вашем процессоре вместо видеокарты. Эта настройка не действует: способ отрисовки программы запуска определяется параметром запуска или настройками графики вашей системы.`,
+      rendering: `Отрисовка`,
+      restartNow: `Перезапустить сейчас`,
+      restarting: `Перезапуск…`
+    },
+    title: `Настройки`
+  },
+  q = e({
+    default: () => J
+  }),
+  J = {
+    gameInvites: {
+      accept: `Принять`,
+      decline: `Отклонить`,
+      toastMessage: `Игрок {{name}} выслал Вам приглашение.`
+    },
+    micPermissionPreAlert: {
+      body: `Чтобы общаться в голосовом чате группы, программе запуска Epic Games требуется доступ к вашему микрофону. Выберите {{ok}}, а затем разрешите доступ, когда система запросит разрешение.`,
+      title: `Разрешить доступ к микрофону`
+    },
+    panel: {
+      keyboardEntry: `Панель общения`,
+      keyboardEntryEnd: `Конец панели общения`,
+      loadError: {
+        message: `Проверьте подключение и повторите попытку.`,
+        retry: `Попробовать снова`,
+        title: `Не удалось загрузить панель общения`
+      },
+      loading: `Загрузка панели общения`
+    }
+  },
+  Y = e({
+    default: () => X
+  }),
+  X = {
+    app: {
+      menu: {
+        go: `Перейти`,
+        settings: `Настройки…`
+      }
+    },
+    product: {
+      name: `Программа запуска Epic Games`
+    },
+    social: {
+      chatWindowTitle: `Окно чата`,
+      friendsWindowTitle: `Друзья`,
+      voiceParty: {
+        overlay: {
+          deafened: `Звук отключён`,
+          inParty: `В голосовом чате группы`,
+          muted: `Микрофон отключён`,
+          speaking: `Говорит в голосовом чате группы`
+        }
+      }
+    },
+    store: {
+      egsZeroTrustSignInTitle: `Вход Epic Zero Trust — {{host}}`
+    },
+    tray: {
+      dock: {
+        busy: `…`,
+        percent: `{{percent}}%`
+      },
+      eta: {
+        hrsAndMins: `осталось {{hours}} ч. {{mins}} мин.`,
+        hrsOne: `остался 1 ч.`,
+        hrsOther: `осталось {{count}} ч.`,
+        lessThanMin: `осталось меньше 1 мин.`,
+        minsOne: `осталась 1 мин.`,
+        minsOther: `осталось {{count}} мин.`
+      },
+      menu: {
+        downloads: `Загрузки`,
+        exit: `Закрыть`,
+        fab: `Fab`,
+        library: `Библиотека`,
+        openProduct: `Открыть: {{product}}`,
+        preferences: `Предпочтения`,
+        signOut: `Выйти`,
+        store: `Магазин`,
+        unrealEngine: `Разработка`
+      },
+      tooltip: {
+        driveFull: `Epic Games: на {{drive}} нет свободного места. Загрузок в ожидании: {{count}}`,
+        fallbackTitle: `игра`,
+        finalizing: `Epic Games: завершение: {{title}}`,
+        installing: `Epic Games: установка: {{title}}; {{percent}}%`,
+        installingStarting: `Epic Games: установка: {{title}}`,
+        paused: `Epic Games: установка приостановлена: {{title}}; {{percent}}%`,
+        queued: `Epic Games: в очереди на установку: {{title}}`,
+        repairing: `Epic Games: восстановление: {{title}}; {{percent}}%`,
+        secondLine: `{{speed}}, {{eta}}`,
+        uninstalling: `Epic Games: освобождение места от: {{title}}`,
+        verifying: `Epic Games: проверка: {{title}}; {{percent}}%`,
+        verifyingStarting: `Epic Games: проверка {{title}}`,
+        waitingForExit: `Epic Games: {{title}} обновится после закрытия`,
+        waitingForNetwork: `Epic Games: ожидание сети для продолжения загрузки продукта «{{title}}», {{percent}}%`
+      }
+    },
+    update: {
+      swappingTitle: `Установка обновления`
+    },
+    v1Removal: {
+      close: `Закрыть`,
+      slowPermission: `Найдите запрос разрешения Windows на панели задач.`,
+      slowRemoving: `Это может занять несколько минут. Вы можете продолжать использовать ваш ПК.`,
+      stepClosing: `Программа запуска Epic Games закрывается`,
+      stepOf: `Шаг {{current}} из {{total}}`,
+      stepPermission: `Ожидаем вашего разрешения`,
+      stepRemoving: `Удаление старой программы запуска`,
+      stepReopening: `Перезапуск программы запуска Epic Games`,
+      stuck: `Удаление старой программы запуска занимает больше времени, чем ожидалось.`,
+      stuckDetail: `Подождите несколько минут, и откройте программу запуска Epic Games снова.`,
+      title: `Удаление старой программы запуска Epic Games`
+    },
+    webview: {
+      attachFailedMessage: `Не удалось запустить программу запуска Epic Games: Microsoft Edge WebView2 не отвечает.
+
+Убедитесь, что все остальные экземпляры программы запуска полностью завершили работу, и повторите попытку. Если проблема не исчезнет, попробуйте восстановить среду выполнения WebView2 в параметрах Windows или переустановить её с сайта https://developer.microsoft.com/microsoft-edge/webview2/.`,
+      attachFailedTitle: `Программа запуска Epic Games`,
+      browserGoneMessage: `Окно программы запуска Epic Games перестало отображаться. Перезапустите её, чтобы продолжить.`,
+      browserGoneQuit: `Выйти`,
+      browserGoneRestart: `Перезапустить`,
+      runtimeMissingMessage: `Программе запуска Epic Games требуется среда выполнения Microsoft Edge WebView2, но операционная система Windows не может её найти.
+
+Если операционная система Windows выполняет установку или обновление, подождите немного и выберите «Повторить». В противном случае установите её из https://developer.microsoft.com/microsoft-edge/webview2/ и выберите «Повторить».`
+    }
+  },
+  Z = e({
+    default: () => Q
+  }),
+  Q = {
+    article: {
+      desc: {
+        fullReleaseNotes: `Это лишь часть нововведений в {{release}}. Полный список можно найти в примечаниях к выпуску.`,
+        realityscan22: `RealityScan 2.2 уже доступна для загрузки. В этой версии появилась одна из самых востребованных возможностей\xA0— поддержка видеокарт AMD.`
+      },
+      title: {
+        fullReleaseNotes: `Полные примечания к выпуску`,
+        whatsNew: `Что нового в {{release}}`
+      }
+    },
+    back: `Назад к инструментам`,
+    details: {
+      developer: `Разработчик`,
+      downloadSize: `Размер загрузки`,
+      installSize: `Размер установки`,
+      modulesInstalled: `Модули установлены`,
+      modulesInstalledValue: `{{installed}} из {{total}}`,
+      modulesManageAria: `Управление модулями, установлено: {{value}}`,
+      moreInfo: `Дополнительные сведения`,
+      platform: `Платформа`,
+      pluginsInstalled: `Установленные плагины`,
+      pluginsInstalledValue: `{{installed}} из {{total}}`,
+      pluginsManageAria: `Управление плагинами, установлено: {{value}}`,
+      productWebsite: `Сайт продукта`,
+      releaseDate: `Дата выхода`,
+      requiredSpace: `Требуемый объём памяти`,
+      version: `Версия`
+    },
+    heading: {
+      details: `Подробности`,
+      documentation: `Документация`,
+      media: `Мультимедиа`,
+      overview: `Обзор`,
+      resources: `Источники`,
+      social: `Подписаться`,
+      systemRequirements: `Системные требования`,
+      whatsNew: `Что нового`
+    },
+    link: {
+      announcement: `Анонс`,
+      community: `Сообщество`,
+      docBasics: `Понимание основ`,
+      docContent: `Работа с контентом`,
+      docCpp: `Программирование на C++`,
+      docNewUsers: `Unreal Engine для новых пользователей`,
+      docPipeline: `Настройка производственного конвейера`,
+      documentation: `Документация`,
+      fullReleaseNotes: `Полные заметки о выпуске`,
+      seeAllDocumentation: `Просмотреть всю документацию`
+    },
+    module: {
+      summary: {
+        availableCount: `{{total}}`,
+        availableLabel: `Доступные модули`,
+        blurb: `Модули добавляют целевые платформы, образцы контента и исходный код движка в эту версию.`,
+        configure: `Настроить модули`,
+        installedCount: `{{installed}} из {{total}}`,
+        installedLabel: `Модули установлены`,
+        installedUnknown: `Не записано`,
+        manage: `«Управление модулями»`,
+        onDiskLabel: `Размер на диске`,
+        requiredLabel: `Требуемый объём памяти`,
+        unavailable: `Сведения о модулях недоступны для этой установки, поэтому их нельзя изменить здесь.`
+      }
+    },
+    overview: {
+      metahuman: `MetaHuman — это полноценная платформа, которая позволяет любому автору создавать, анимировать и использовать полностью оснащённых фотореалистичных цифровых людей в различных проектах на базе Unreal Engine 5.`,
+      realityscan21: `Новая версия RealityScan 2.1 предлагает улучшения автоматизации и интересные обновления для импорта и рабочих процессов LiDAR.`,
+      realityscan211: `Новая версия RealityScan 2.1.1 приносит обновления для импорта и экспорта COLMAP, обновления для экспортёров XMP и списков изображений, а также несколько исправлений программных ошибок.`,
+      realityscan22: `RealityScan 2.2 приносит долгожданную поддержку графических процессоров AMD.`,
+      realityscanMobile: `Получите все возможности RealityScan в карманном формате с сопутствующим приложением <storeLink>RealityScan Mobile</storeLink>.`,
+      twinmotionDocs: `Twinmotion\xA0— это инструмент визуализации в реальном времени на базе Unreal Engine, который позволяет любому специалисту\xA0— от архитекторов, градостроителей и ландшафтных дизайнеров до дизайнеров потребительских товаров, транспорта и даже одежды\xA0— быстро и легко создавать из проектных данных высококачественные изображения, панорамы, обычные VR-видео или VR-видео 360° и интерактивные презентации.`,
+      ue427: `Unreal Engine 4.27 предлагает функции и обновления для всех авторов: готовый к производству набор функций для виртуального производства, а также новые возможности для архитектуры, строительства, инжиниринга и промышленности, благодаря которым Unreal Engine остаётся на переднем крае технологий. Unreal Engine 4.27 даёт все нужные инструменты и рабочие процессы для решения ваших задач.`,
+      ue427Features: `GPU Lightmass обеспечивает высокоскоростное запекание, позволяя менять освещение и планировку в тот же день, а поддержка нескольких видеокарт расширяет возможности камер и позволяет одновременно снимать двумя камерами при использовании In Camera VFX. Готовый к производству пиксель-стриминг даёт пользователям больше творческой свободы и больше способов развёртывания Unreal Engine. RAD Game Tools присоединилась к Epic Games, а пакет сжатия Oodle и Bink Video теперь доступны всем разработчикам на Unreal Engine.`,
+      ue50: `Unreal Engine 5.0 позволяет разработчикам игр и авторам контента из разных отраслей воплощать трёхмерный контент и опыт нового поколения в реальном времени с большей свободой, точностью и гибкостью, чем когда-либо прежде.`,
+      ue51: `Unreal Engine 5.0 стал революционным выпуском, предложившим пользователям целый ряд новых инструментов. Версия 5.1 развивает основу 5.0, предоставляя обновления и улучшения, чтобы ещё больше упростить создание трёхмерного контента и интерактивного опыта нового поколения в реальном времени. Мы сосредоточились на том, чтобы наш набор функций был надёжным, удобным для работы и универсальным с учётом потребностей различных отраслей.`,
+      ue52: `Unreal Engine 5.2 развивает основу и возможности версий 5.0 и 5.1 и предлагает пользователям ещё больше новых инструментов. Версия 5.2 содержит дополнительные обновления и улучшения, которые упрощают создание трёхмерного контента и интерактивного опыта нового поколения в реальном времени. Мы по-прежнему стремимся к тому, чтобы наш набор функций был надёжным, удобным в работе и универсальным, учитывая потребности различных отраслей.`,
+      ue53: `Unreal Engine 5.3 ещё больше улучшает базовый инструментарий UE5. Эта версия содержит улучшения в самых разных областях, включая рендеринг, создание миров, процедурную генерацию контента, инструменты для анимации и моделирования, виртуальное производство, симуляцию и многое другое.`,
+      ue54: `Unreal Engine 5.4 ещё больше совершенствует базовый инструментарий UE5. Эта версия содержит улучшения в самых разных областях, включая рендеринг, создание миров, процедурную генерацию контента, инструменты для анимации и моделирования, виртуальное производство, симуляцию и многое другое.`,
+      ue55: `Версия Unreal Engine 5.5 продолжает совершенствовать инструментарий UE5. Эта версия содержит улучшения в самых разных областях, включая анимацию, рендеринг, виртуальное производство, моушен-дизайн и многое другое.`,
+      ue56: `Версия Unreal Engine 5.6 продолжает совершенствовать инструментарий UE5. Эта версия содержит улучшения в самых разных областях, включая рендеринг, создание миров, анимацию, MetaHuman, процедурную генерацию контента и многое другое.`,
+      ue57: `Версия Unreal Engine 5.7 привносит дальнейшие улучшения в инструментарий UE5. Эта версия содержит улучшения в самых разных областях, включая рендеринг, персонажей и анимацию, создание миров, процедурную генерацию контента и многое другое.`,
+      ue58: `Версия Unreal Engine 5.8 привносит дальнейшие улучшения в инструментарий UE5. Эта версия содержит улучшения в самых разных областях, включая рендеринг, персонажей и анимацию, создание миров, процедурную генерацию контента и многое другое.`
+    },
+    plugin: {
+      remove: {
+        body: `Это удаляет {{plugin}} из этой версии движка. Вы сможете установить его снова позже, при этом он загрузится с нуля.`,
+        bodyMarketplace: `Это удаляет {{plugin}} из этой версии движка. Чтобы вернуть его, установите снова из Fab.`,
+        cancel: `Отмена`,
+        confirm: `Удалить`,
+        title: `Удалить {{plugin}}?`
+      },
+      toast: {
+        installFailed: `Не удалось установить: {{plugin}}. Повторите попытку.`,
+        removeBlockedEditorRunning: `Перед удалением {{plugin}} закройте {{engine}}.`,
+        removeFailed: `Не удалось удалить: {{plugin}}. Повторите попытку.`
+      }
+    },
+    resource: {
+      desc: {
+        community: `Задавайте вопросы и делитесь своими разработками с другими разработчиками.`,
+        datasets: `Примеры проектов и наборы данных для изучения и практики.`,
+        documentation: `Полные ресурсы для изучения Unreal Engine.`,
+        onlineLearning: `Обучающие курсы и руководства для начинающих.`,
+        plugins: `Скачивайте плагины, которые позволяют подключать к этому инструменту другие используемые вами инструменты.`,
+        roadmap: `Чтобы узнать, какие функции и обновления появятся в Unreal Engine.`,
+        samples: `Изучите Unreal Engine на примере демонстрационного контента.`,
+        snippets: `Фрагменты кода или скрипта, которые можно использовать в проекте.`,
+        tutorials: `Новейшие руководства и курсы от наших экспертов.`
+      },
+      title: {
+        documentation: `Документация`,
+        forums: `Форумы`,
+        onlineLearning: `Дистанционное обучение`,
+        plugins: `Плагины`,
+        roadmap: `План развития`,
+        samples: `Проекты-образцы`,
+        snippets: `Фрагменты`,
+        tutorials: `Обучение`
+      }
+    },
+    social: {
+      followAria: `Подпишитесь на {{subject}} в {{network}}`
+    },
+    state: {
+      installing: `Установка...`,
+      notCompatible: `Несовместимо с этой платформой`,
+      updateAvailable: `Доступно обновление`,
+      updateInProgress: `Идёт обновление`
+    },
+    sysReq: {
+      label: {
+        compiler: `Компилятор`,
+        cudaCapability: `Вычислительная возможность CUDA`,
+        graphics: `Видеокарта`,
+        graphicsDriver: `Драйвер видеокарты`,
+        memory: `Оперативная память`,
+        os: `Операционная система`,
+        processor: `Процессор`,
+        storage: `Место на диске`,
+        vram: `Видеопамять`
+      },
+      note: {
+        realityscanLinuxCli: `RealityScan работает преимущественно на Windows. Сборка для Linux рекомендуется только для рабочих процессов с использованием командной строки.`,
+        realityscanNoGpu: `Без совместимой видеокарты NVIDIA RealityScan по-прежнему работает и может регистрировать изображения, но не может создавать модели или текстуры.`,
+        realityscanOutOfCore: `Большая часть обработки выполняется вне оперативной памяти, поэтому её объём не является ограничивающим фактором. 16 ГБ позволяют обрабатывать тысячи изображений высокого разрешения.`,
+        realityscanSse42: `Процессор должен поддерживать SSE4.2 или новее.`,
+        realityscanWindowsN: `Для изданий Windows N требуется Media Feature Pack. Для изданий Windows Server требуется включение функции Media Foundation.`,
+        twinmotionDirectXRuntime: `Требуется DirectX End-User Runtimes (июнь 2010 года).`,
+        twinmotionIntelArc: `Видеокарты Intel Arc официально не поддерживаются.`,
+        twinmotionLegacyWindows: `Windows 7 и 8.1 (64-разрядные версии) могут запускать Twinmotion, но они официально не поддерживаются, поскольку Microsoft прекратила их поддержку.`,
+        twinmotionMacLegacyOs: `Версии macOS старше 14.6.1 могут запускать Twinmotion, но официально они не поддерживаются.`,
+        twinmotionMacLumen: `В macOS Lumen поддерживает только программную трассировку лучей, что может повлиять на внешний вид сцены.`,
+        twinmotionMacNoPathTracer: `Path Tracer не поддерживается в macOS.`,
+        twinmotionMacNoVr: `Режим VR не поддерживается в macOS из-за аппаратных ограничений и ограничений драйверов на компьютерах Mac.`,
+        twinmotionMacXcode: `Начиная с Twinmotion 2026.1, Apple требует установки Xcode.`,
+        twinmotionPathTracingVram: `Для использования Path Tracer рекомендуется не менее 8 ГБ видеопамяти.`,
+        twinmotionProjectSize: `Минимальный уровень подходит для проектов с геометрией и данными до 1 ГБ. Для более крупных проектов, таких как большие здания, города или ландшафты, требуется высокий уровень.`,
+        twinmotionSsd: `И SSD, и жёсткий диск подходят даже для очень больших проектов, но проекты, хранящиеся на SSD, загружаются и сохраняются быстрее.`,
+        twinmotionStudioDriver: `На NVIDIA RTX 5090 используйте Studio Driver вместо Game Ready Driver.`,
+        ueAppleSilicon: `Поддержка чипа Apple предварительна в версии 5.0 и экспериментальна для редактора в версии 5.1. Некоторые SDK пока не включают сборки ARM64.`,
+        ueGlibc: `Требуется glibc 2.28 или новее. Если редактор или установленная игра запускается очень медленно, убедитесь, что glibc версии 2.35 или новее, поскольку в более ранних версиях используется медленная реализация dlopen.`,
+        ueLumenHardwareMac: `Lumen с аппаратной трассировкой лучей в настоящее время не поддерживается в macOS.`,
+        ueLumenHardwarePc: `Для Lumen с аппаратной трассировкой лучей требуется включённый Shader Model 6, а также видеокарта NVIDIA RTX серии 20, AMD RX серии 6000 или Intel Arc серии A либо более новая.`,
+        ueLumenSoftwareMac: `Для Lumen с программной трассировкой лучей требуется Mac с видеокартой Intel или AMD либо с чипом Apple M1 или новее.`,
+        ueLumenSoftwarePc: `Для Lumen с программной трассировкой лучей требуется видеокарта, которая поддерживает DirectX 11 с Shader Model 5.`,
+        ueMegaLightsMac: `MegaLights в настоящее время не поддерживается на macOS.`,
+        ueMegaLightsPc: `Для MegaLights требуются те же условия, что и для Lumen с аппаратной трассировкой лучей: Shader Model 6 и видеокарта NVIDIA RTX серии 20, AMD RX серии 6000, Intel Arc серии A или новее.`,
+        ueNaniteMac: `Nanite требует Apple M2 или новее и находится в стадии бета-тестирования на macOS.`,
+        ueNanitePc: `Для Nanite требуется DirectX 12 с атомарными операциями Shader Model 6.6 либо Vulkan с VK_KHR_shader_atomic_int64, а также новейшие графические драйверы.`,
+        ueVirtualShadowMapsMac: `Виртуальные карты теней требуют Apple M2 или новее и находятся в стадии бета-тестирования на macOS.`,
+        ueVirtualShadowMapsPc: `Виртуальные карты теней имеют те же требования, что и Nanite: DirectX 12 с атомарными операциями Shader Model 6.6 или Vulkan с VK_KHR_shader_atomic_int64.`,
+        ueVsNintendo: `Visual Studio 2022 требуется для разработки Nintendo, а также для AGDE ниже версии 26.1.102.`,
+        ueXcode264: `Xcode 26.4 не совместим с этой версией.`
+      },
+      tier: {
+        highEnd: `Высокий уровень`,
+        minimum: `Минимальные`,
+        recommended: `Рекомендуется`
+      }
+    },
+    versionPicker: {
+      aria: `Выберите версию {{name}}`,
+      groupOther: `Другие сборки`,
+      groupUe4: `Unreal Engine 4`,
+      groupUe5: `Unreal Engine 5`,
+      internal: `Внутренняя сборка`,
+      label: `Выбрать версию`,
+      latest: `Последняя стабильная версия`,
+      preview: `Предпросмотр`,
+      unstable: `Нестабильная версия`
+    },
+    whatsNew: {
+      playAria: `Посмотреть видео о {{release}}`,
+      tag: {
+        news: `Новости`,
+        release: `Версия`
+      }
+    }
+  },
+  $ = e({
+    default: () => te
+  }),
+  te = {
+    autoUpdate: {
+      description: `Автоматически загружать обновления для этой версии при их наличии`,
+      saveFailed: `Не удалось сохранить настройку автоматического обновления. Повторите попытку.`,
+      title: `Автоматические обновления`
+    },
+    card: {
+      allVersions: `Все версии`,
+      cancel: `Отмена`,
+      changelist: `CL-{{changelist}}`,
+      configureInstallAria: `Настроить установку для элемента «{{name}}»`,
+      folderMissing: `Папка не найдена`,
+      folderMissingHint: `Переместите папку обратно или удалите эту сборку из списка`,
+      forgetLocal: `Удалить из списка`,
+      forgetLocalDone: `{{name}}: удалено из списка`,
+      forgetLocalFailed: `Не удалось удалить этот движок из списка. Повторите попытку.`,
+      forgetLocalHint: `Ваши файлы останутся на месте`,
+      get: `Получить`,
+      getApp: `Скачать приложение`,
+      getWithFortnite: `Получите с Fortnite`,
+      goToProductPage: `Перейти на страницу продукта`,
+      install: `Установить`,
+      installOtherVersions: `Установить другие версии`,
+      installed: `Установлено · {{type}}`,
+      installedSeparately: `Установлено отдельно`,
+      installedSeparatelyHint: `Программа запуска не устанавливала эту сборку, поэтому не может обновить, восстановить или удалить её`,
+      installedSize: `Установлено · {{size}}`,
+      internalBuildName: `Unreal Engine {{version}} {{name}}`,
+      interrupted: `Прервано`,
+      launch: `Запустить`,
+      launching: `Запуск...`,
+      localEngineName: `Unreal Engine {{version}}`,
+      manage: `Управление модулями`,
+      manageModulesAndPlugins: `Управление модулями и плагинами`,
+      missingFiles: `Отсутствующие файлы`,
+      moreInfo: `Дополнительные сведения`,
+      nameWithUpdate: `{{name}} — {{update}}`,
+      notBuilt: `Редактор не собран`,
+      notBuiltHint: `Скомпилируйте редактор, чтобы запустить эту сборку`,
+      notInstalled: `Не установлено · {{type}}`,
+      notInstalledPlain: `Не установлено`,
+      open: `Открыть`,
+      openInBrowser: `Открыть в браузере`,
+      openInstallLocation: `Открыть путь для установки`,
+      openInstallLocationFailed: `Не удалось открыть папку установки. Повторите попытку позже.`,
+      openInstallLocationNotFound: `Не удалось найти папку установки. Возможно, она была перемещена или удалена.`,
+      optionsAria: `Больше вариантов для: {{name}}`,
+      parentUpdateAvailable: `Доступно обновление: {{name}}`,
+      pause: `Пауза`,
+      percentComplete: `Выполнено: {{percent}}%`,
+      repair: `Исправить`,
+      resume: `Продолжить`,
+      retry: `Повторить`,
+      running: `Запуск`,
+      setCurrent: `Сделать текущей версией`,
+      showLocalDetails: `Показать подробности`,
+      showSourceOnGitHub: `«Показать исходный код на GitHub»`,
+      turnOffAutoUpdate: `Отключить автоматические обновления`,
+      turnOnAutoUpdate: `Включить автоматические обновления`,
+      uninstall: `Удалить`,
+      upToDate: `Актуальная версия · {{size}}`,
+      update: `Обновить`,
+      updateAvailable: `Доступно обновление · +{{size}}`,
+      updateAvailablePlain: `Доступно обновление`,
+      updateParent: `Обновить: {{name}}`,
+      verify: `«Проверить и восстановить»`
+    },
+    chrome: {
+      documentation: `Документация`,
+      forums: `Форумы`,
+      roadmap: `Дорожная карта`,
+      tutorials: `Обучение`
+    },
+    components: {
+      core: `Основные компоненты`,
+      "debug-symbols": `Символы редактора для отладки`,
+      "engine-source": `Исходники движка`,
+      metahuman: `Основные данные MetaHuman Creator`,
+      "starter-content": `Набор для начинающих`,
+      templates: `Шаблоны и функциональные наборы`
+    },
+    description: {
+      easyAntiCheat: `Передовой античит-сервис для многопользовательских игр`,
+      eos: `Открытый и модульный набор сервисов для разработки игр`,
+      epicDeveloperPortalManage: `Всё необходимое для управления организацией и продуктами`,
+      kws: `Инструменты, помогающие разработчикам в работе с молодой аудиторией любого масштаба`,
+      lore: `Контроль версий нового поколения с открытым исходным кодом`,
+      metahuman: `Комплексный фреймворк для детализированных цифровых людей`,
+      publishEgs: `Инструменты для самостоятельной публикации игр на ПК`,
+      realityscanMobileOnTheGo: `Ваше карманное приложение для фотограмметрии на ходу`,
+      unrealEngine: `Самый открытый и продвинутый инструмент для творчества в реальном времени`
+    },
+    develop: {
+      navAria: `Разработка разделов`,
+      tabs: {
+        engines: `Инструменты`,
+        fab: `Fab`,
+        learn: `Обучение`,
+        news: `Новости`,
+        projects: `Проекты`
+      }
+    },
+    engines: {
+      addLocal: `Добавить папку движка…`,
+      addLocalDone: `Добавлено: {{name}}`,
+      addLocalDuplicate: `Этот движок уже есть в вашем списке`,
+      addLocalFailed: `Не удалось добавить этот движок. Повторите попытку.`,
+      addLocalNotEngine: `Эта папка не содержит сборку Unreal Engine. Выберите папку, которая содержит Engine.`,
+      categories: {
+        addedFromDisk: `Установлено отдельно`,
+        all: `Все инструменты`,
+        contentCreation: `Создание контента`,
+        dropdownAria: `Категория`,
+        gameDevelopment: `Разработка игр`,
+        onlineServices: `Сетевые службы`,
+        publishing: `Публикация`
+      },
+      controlValueAria: `{{control}}: {{value}}`,
+      empty: `Нет инструментов, соответствующих выбранным фильтрам.`,
+      eula: {
+        accept: `Принять и установить`,
+        accepting: `Подготовка к установке…`,
+        intro: `Чтобы установить {{title}}, ознакомьтесь и примите лицензионное соглашение с конечным пользователем.`,
+        placeholder: `Продолжая, вы принимаете лицензионное соглашение с конечным пользователем для этого продукта.`,
+        refuse: `Отказаться`,
+        title: `Лицензионное соглашение с конечным пользователем`
+      },
+      filterAndSort: `Фильтр и сортировка`,
+      filters: {
+        clear: `Очистить`,
+        closeAria: `Закрыть`,
+        groupStatus: `Статус`,
+        groupVersion: `Версия`,
+        label: `Фильтры`,
+        panelAria: `Фильтры движка`,
+        toggleAria: `Переключить фильтры`
+      },
+      footprint: `{{size}}`,
+      getStarted: {
+        getUefn: `Загрузить Unreal Editor для\xA0Fortnite`,
+        installUe: `Установить Unreal Engine`,
+        installUefn: `Установите Unreal Editor для Fortnite`,
+        learnUe: `Узнать об UE`,
+        learnUefn: `Узнать об UEFN`,
+        ueDescription: `От визуализации проектов и кинематографического контента до высококачественных игр для ПК, консолей, мобильных устройств, VR и AR — Unreal Engine предоставляет вам всё необходимое для запуска, выпуска, развития и для того, чтобы вы выделились из общего течения.`,
+        uefnDescription: `Каждый день миллионы игроков запускают Fortnite, чтобы получить доступ к постоянно растущей библиотеке игр от инди-разработчиков и профессиональных студий, охватывающих самые разные жанров: боевики, выживалки, ролевые игры, ужастики и многое другое. Создайте своё будущее уже сегодня!`
+      },
+      linux: {
+        cta: `Скачать для Linux`,
+        ctaAria: `Скачать {{name}} для Linux`,
+        intro: `Программа запуска не устанавливает Unreal Engine на Linux, но она может открывать ваши проекты и самостоятельно настроенную версию движка.`,
+        linkAccount: `Привяжите свою учётную запись к GitHub`,
+        localBody: `Программа запуска находит движок после того, как был запущен его редактор. Вы также можете выполнить поиск движков прямо сейчас или самостоятельно добавить папку с движком.`,
+        localHeading: `Уже есть?`,
+        openQuickstart: `Руководство по быстрому запуску на Linux`,
+        openSource: `Unreal Engine на GitHub`,
+        quickstartBody: `В руководстве Epic по быстрому запуску на Linux объясняется, как загрузить Unreal Engine для Linux и запустить его.`,
+        quickstartHeading: `Скачать сборку для Linux`,
+        sourceBody: `Исходный код доступен на GitHub. Вы сможете увидеть репозиторий, как только ваша учётная запись Epic Games будет привязана к GitHub.`,
+        sourceHeading: `Сборка из исходного кода`,
+        title: `Unreal Engine на Linux`
+      },
+      moreActionsAria: `Другие действия инструментов`,
+      rescanFailed: `Движки не найдены. Попробуйте ещё раз.`,
+      rescanFound_one: `Найден {{count}} новый движок`,
+      rescanFound_other: `Найдены новые движки: {{count}}`,
+      rescanLocal: `Найти версии движка на этом устройстве`,
+      rescanNone: `Новых движков не найдено`,
+      search: `Поиск инструментов`,
+      searchClearAria: `Очистить поиск`,
+      sectionInstalled: `Установленные инструменты`,
+      sectionServices: `Сервисы`,
+      sectionTools: `Больше инструментов`,
+      sectionToolsAndServices: `Дополнительные инструменты и службы`,
+      sort: {
+        changelistNewest: `Список изменений (новые)`,
+        changelistOldest: `Список изменений (старые)`,
+        nameAsc: `Название (A-Z)`,
+        nameDesc: `Название (Z-A)`,
+        recent: `Недавно запущено`,
+        size: `Размер установки`,
+        sizeSmallest: `Размер установки (наименьший)`,
+        usageLeast: `Реже всего используется в проектах`,
+        usageMost: `Чаще всего используется в проектах`,
+        versionNewest: `Версия (сначала новые)`,
+        versionOldest: `Версия (сначала старые)`
+      },
+      table: {
+        actionsAria: `Действия`,
+        category: `Категория`,
+        changelist: `Список изменений`,
+        columnsMenuAria: `Выберите столбцы`,
+        description: `Описание`,
+        name: `Название`,
+        size: `Размер`,
+        status: `Статус`,
+        usedInProjects: `Используется в проектах`
+      },
+      title: `Инструменты`,
+      toggleFilterAndSortAria: `Переключить фильтр и сортировку`,
+      uninstallGuard: {
+        body_one: `{{count}} локальный проект зависит от Unreal Engine {{version}}. Если вы удалите Unreal Engine, его нельзя будет открыть, пока вы не переустановите движок.`,
+        body_other: `Локальные проекты ({{count}}) зависят от Unreal Engine {{version}}. Если вы удалите Unreal Engine, их нельзя будет открыть, пока вы не переустановите движок.`,
+        bodyPlain: `Версия Unreal Engine {{version}} будет удалена с вашего устройства. Его можно переустановить в любой момент.`,
+        cancel: `Отмена`,
+        confirm: `Удалить`,
+        title: `Удалить Unreal Engine {{version}}?`
+      }
+    },
+    install: {
+      autoLaunchLabel: `Запустить после установки`,
+      autoUpdateLabel: `Автоматически загружать обновления при наличии`,
+      goToStorePage: `Перейти на страницу в магазине`,
+      manageTabsAria: `Модули и плагины для {{title}}`,
+      manageTitle: `Модули и плагины {{title}}`,
+      modulesHint: `Выберите, какие модули установить с этой версией. Установить или удалить модули можно позже.`,
+      modulesNoMatch: `Модули по запросу «{{query}}» не найдены.`,
+      modulesSearchLabel: `Поиск модулей`,
+      modulesSelected: `Выбрано: {{selected}} из {{total}}`,
+      moreInfo: `Подробнее об этой версии`,
+      prepareFailed: `Не удалось подготовить установку. Повторите попытку.`,
+      productNotAvailable: `Этот продукт недоступен для вашей учётной записи.`,
+      summaryHeading: `Входит в эту версию`,
+      summaryNoPlugins: `Не включено`,
+      summarySelectModules: `Выберите модули`,
+      summarySelectPlugins: `Выберите плагины`,
+      summarySelectedWithSize: `Выбрано {{selected}} из {{total}} · {{size}}`,
+      summaryViewPlugins: `Просмотреть плагины`,
+      tabModules: `Модули`,
+      tabPlugins: `Плагины`,
+      tabSettings: `Настройки`,
+      tabsAria: `Параметры установки для «{{title}}»`,
+      versionLabel: `Версия`,
+      whatsNewLink: `Обновления и примечания к версии`
+    },
+    learn: {
+      externalAria: `{{name}} (откроется в браузере)`,
+      samples: {
+        action: `Найдите образцы на Fab`,
+        description: `Изучите примеры игр, показы и ресурсы от преподавателей из Epic Games. Учитесь на их примере, используйте их как советников, либо как мудрый фундамент для собственных проектов.`,
+        eyebrow: `Идеальная отправная точка для каждого разработчика`,
+        heading: `Найдите примеры проектов от Epic Games`
+      },
+      title: `Обучение`
+    },
+    localDetails: {
+      added: `Добавлено`,
+      addedByYou: `Вами`,
+      addedFound: `Обнаружено автоматически`,
+      branch: `Ветка`,
+      buildType: `Тип сборки`,
+      buildTypeBinary: `Бинарная сборка`,
+      buildTypeSource: `Сборка из исходного кода`,
+      buildVersion: `Версия сборки`,
+      path: `Путь`,
+      size: `Размер`
+    },
+    module: {
+      categoryComponent: `Компонент`,
+      categoryTargetPlatform: `Целевая платформа`,
+      descriptionMissing: `Пока нет описания для этого модуля.`,
+      filterAll: `Все`,
+      filterAria: `Отфильтруйте модули по состоянию установки`,
+      filterInstalled: `Установлено`,
+      filterNotInstalled: `Не установлено`,
+      removeWarning: `Может прервать проекты`,
+      requires: `Требуется: {{modules}}`
+    },
+    moduleDescriptions: {
+      __ue_core: `Для установки необходимы указанные компоненты.`,
+      editor_symbols: `Включает символы для отладки проектов на C++ в редакторе.`,
+      engine_source: `Включает исходные файлы движка в формате .cpp, упрощающие просмотр и отладку кода. Данные файлы не могут быть изменены или созданы заново.`,
+      metahuman_content: `Плагину MetaHuman Creator требуются основные данные.`,
+      platform_Android: `Включает двоичные файлы для Android.`,
+      platform_IOS: `Включает двоичные файлы для IOS.`,
+      platform_TVOS: `Включает двоичные файлы для tvOS. Требуется модуль целевой платформы iOS.`,
+      platform_VOS: `Включает двоичные файлы для visionOS. Требуется модуль целевой платформы iOS.`,
+      platform_WinARM64: `Включает двоичные файлы для Windows ARM64.`,
+      starter_content: `Включает высококачественные модели, которые можно использовать в новых проектах.`,
+      templates: `Включает шаблоны и функциональные наборы, которые можно использовать в новых проектах.`
+    },
+    news: {
+      categories: {
+        all: `Все`,
+        community: `Сообщество`,
+        events: `События`,
+        interviews: `Интервью`,
+        learning: `Обучение`,
+        news: `Новости`,
+        spotlights: `В центре внимания`,
+        techBlogs: `Техноблоги`
+      },
+      categorySelect: {
+        label: `Категория`
+      },
+      empty: `Отсутствуют истории, соответствующие вашим фильтрам.`,
+      featuredLabel: `Избранное`,
+      pagination: {
+        nextAria: `Следующая страница`,
+        pageAria: `Страница {{page}}`,
+        prevAria: `Предыдущая страница`
+      },
+      readMore: `Подробнее`,
+      tagSelect: {
+        empty: `Теги не найдены`,
+        label: `Фильтровать по тегам`,
+        searchPlaceholder: `Поиск по тегам`
+      },
+      tags: {
+        community: `Сообщество`,
+        event: `Событие`,
+        interview: `Интервью`,
+        learning: `Обучение`,
+        news: `Новости`,
+        spotlight: `В центре внимания`,
+        techBlog: `Техноблог`
+      },
+      title: `Новости`,
+      useTags: {
+        animation: `Анимация`,
+        architecture: `Архитектура`,
+        automotiveTransportation: `Автомобили и транспорт`,
+        broadcastLiveEvents: `Трансляции и прямые эфиры`,
+        filmTelevision: `Кино и телевидение`,
+        games: `Игры`,
+        moreUses: `Другие сферы применения`,
+        simulation: `Симуляторы`
+      }
+    },
+    pdp: {
+      breakWarning: `Удаление может нарушить работу существующих проектов`,
+      channel: {
+        archived: `В архиве`,
+        stable: `Стабильно`
+      },
+      mediaAria: `Медиагалерея: {{name}}`,
+      mediaThumbAria: `Показать медиафайл {{index}}`,
+      modifyComponents: `Изменить компоненты`,
+      modifyComponentsApply: `Изменить`
+    },
+    platforms: {
+      Android: `Android`,
+      Linux: `Linux`,
+      LinuxArm64: `Linux Arm64`,
+      Win32: `Win32`,
+      WinArm64: `Windows ARM64`,
+      Windows: `Windows`,
+      iOS: `iOS`,
+      macOS: `macOS`,
+      tvOS: `tvOS`,
+      visionOS: `visionOS`
+    },
+    plugin: {
+      categoryFab: `Из Fab`,
+      categoryIncluded: `Включённый плагин`,
+      descriptionFab: `Находите ресурсы, подходящие для вашего проекта, и перетаскивайте их прямо в сцену.`,
+      descriptionQuixelBridge: `Добавляйте ресурсы Megascans в проект, не выходя из редактора.`,
+      emptyInstall: `В комплект этой версии движка не входят плагины.`,
+      emptyManage: `В этой версии движка не установлены плагины.`,
+      getMore: `Получите другие плагины`,
+      hintInstall: `Выберите, какие плагины установить с этой версией. Установить или удалить плагины можно позже.`,
+      hintManage: `Установка или удаление плагина запускается сразу же, независимо от изменений в ваших модулях.`,
+      installedCount: `Установлено: {{installed}} из {{total}}`,
+      noMatch: `«{{query}}»: нет подходящих плагинов.`,
+      remove: `Удалить`,
+      removeAria: `Удалить {{plugin}}`,
+      searchLabel: `Поиск плагинов`,
+      stateIncomplete: `Частично установлено`,
+      stateInstalled: `Установлено`,
+      stateInstalling: `Установка`,
+      stateNotInstalled: `Не установлено`,
+      stateUpdating: `Обновление`,
+      updateAria: `Обновить: {{plugin}}`,
+      updateTooltip: `Доступно обновление. Нажмите, чтобы обновить.`
+    },
+    projects: {
+      add: {
+        added_one: `Добавлен {{count}} проект`,
+        added_other: `Добавлено проектов: {{count}}`,
+        alreadyAdded: `Эта папка уже есть в вашем списке`,
+        button: `Добавить проект`,
+        failed: `Не удалось добавить эту папку. Повторите попытку.`,
+        hint: `Выберите папку проекта или папку, содержащую ваши проекты.`,
+        menuItem: `Добавить папку проекта…`,
+        noProjects: `В этой папке не найдено проектов Unreal Engine или UEFN`
+      },
+      allTitle: `Все проекты`,
+      card: {
+        clone: `Клонировать`,
+        open: `Открыть`,
+        openIn: `Открыть в {{tool}}`,
+        optionsAria: `Больше вариантов для: {{name}}`,
+        pin: `Закрепить сверху`,
+        removeFromList: `Удалить из списка`,
+        rename: `Переименовать`,
+        showDetails: `Показать подробности`,
+        showInFolder: `Показать в папке`,
+        unpin: `Открепить сверху`
+      },
+      count_one: `{{count}} проект`,
+      count_other: `Проектов: {{count}}`,
+      creatorPortal: `Управление проектами в Творческом портале Fortnite`,
+      details: {
+        fortniteVersion: `Версия Fortnite`,
+        installLocation: `Путь`,
+        kind: `Создано через`,
+        lastOpened: `Последнее открытие`,
+        latestState: `Последнее состояние`,
+        version: `Версия движка`,
+        visibility: `Видимость`
+      },
+      emptyState: {
+        addTitle: `Добавить существующий проект`,
+        createAction: `Создать проект`,
+        createDescription: `Начните новый проект: {{engine}}.`,
+        createInstallDescription: `Установите Unreal Engine, чтобы начать свой первый проект.`,
+        createPendingDescription: `Начните новый проект в Unreal Engine.`,
+        createTitle: `Создать проект`,
+        goToTools: `Перейти к инструментам`,
+        islandDescription: `Создавайте собственные игры в Fortnite с помощью Unreal Editor для Fortnite.`,
+        islandInstallDescription: `Установите Unreal Editor для Fortnite, чтобы создать свой первый остров.`,
+        islandOpen: `Открыть UEFN`,
+        islandTitle: `Создать остров`,
+        message: `Начните что-то новое или покажите программе запуска, где находятся ваши проекты.`,
+        title: `Здесь пока нет проектов`,
+        toolsDescription: `Установите Unreal Engine, чтобы создать свой первый проект, или Unreal Editor для Fortnite, чтобы создавать острова в Fortnite.`,
+        toolsTitle: `Установите инструмент и начните творить`
+      },
+      engineNeedsRepair: `В Unreal Engine {{version}} отсутствуют файлы. Восстановите его в разделе с версиями, чтобы открыть этот проект.`,
+      engineNotInstalled: `Для этого проекта требуется Unreal Engine {{version}}, который не установлен.`,
+      engineUnknown: `Версия Unreal Engine этого проекта неизвестна. Используйте функцию «Открыть с помощью…», чтобы выбрать установленную версию движка.`,
+      filters: {
+        groupEnginesAndTools: `Создано через`,
+        groupLatestState: `Последнее состояние`,
+        groupVersion: `Версия движка`,
+        groupVisibility: `Видимость`
+      },
+      folders: {
+        add: `Добавить папку`,
+        close: `Закрыть`,
+        description: `Помимо обычных мест, программа запуска ищет проекты в этих папках.`,
+        empty: `Папки пока не добавлены.`,
+        loading: `Загрузка папок…`,
+        manage: `Управление папками проектов`,
+        moreActionsAria: `Другие действия с проектом`,
+        remove: `Удалить`,
+        removeAria: `Удалить {{path}}`,
+        removeFailed: `Не удалось удалить эту папку. Повторить попытку.`,
+        title: `Папки проектов`
+      },
+      footprint_one: `{{count}} проект · {{size}}`,
+      footprint_other: `Проектов: {{count}} · {{size}}`,
+      installEngine: `Установить UE {{version}}`,
+      installEngineAria: `Установить Unreal Engine {{version}} для {{name}}`,
+      installingEngine: `Установка…`,
+      kind: {
+        ue: `Unreal Engine`,
+        uefn: `Unreal Editor для Fortnite`
+      },
+      lastOpened: `Последнее открытие {{date}}`,
+      launchFailed: `Не удалось открыть этот проект.`,
+      loading: `Загрузка проектов…`,
+      notInstalled: `Не установлено`,
+      openAria: `Открыть: {{name}}`,
+      openWith: {
+        aria: `Открыть {{name}} с помощью установленной версии движка`,
+        body: `Версия Unreal Engine этого проекта неизвестна. Выберите установленную версию движка, чтобы открыть проект.`,
+        button: `Открыть с помощью…`,
+        cancel: `Отмена`,
+        custom: `Сборка из исходного кода или пользовательская сборка`,
+        empty: `На этом компьютере не установлен Unreal Engine.`,
+        engine: `Unreal Engine {{version}}`,
+        goToTools: `Перейти к инструментам`,
+        installHint: `Вы можете установить любую другую версию Unreal Engine на вкладке «Инструменты».`,
+        listLabel: `Установленные движки`,
+        loadFailed: `Не удалось составить список движков, установленных на этом компьютере.`,
+        open: `Открыть`,
+        title: `Открыть {{name}} с помощью…`
+      },
+      opened: `Открыто: {{relative}}`,
+      opening: `Открытие…`,
+      pagination: {
+        nextAria: `Следующая страница`,
+        pageAria: `Страница {{page}}`,
+        prevAria: `Предыдущая страница`
+      },
+      pinnedTitle: `Закреплено`,
+      rename: {
+        cancel: `Отмена`,
+        confirm: `Переименовать`,
+        fieldLabel: `Название проекта`,
+        hint: `Это изменяет имя, отображаемое в программе запуска. Файлы на диске не переименовываются.`,
+        title: `Переименовать проект`
+      },
+      revealFailed: `Не удалось открыть эту папку.`,
+      search: `Поиск по проектам`,
+      searchClearAria: `Очистить поиск`,
+      sort: {
+        nameAsc: `Название (A-Z)`,
+        nameDesc: `Название (Z-A)`,
+        oldest: `Последнее открытие (сначала давно)`,
+        recent: `Последнее открытие (сначала недавно)`,
+        sizeLargest: `Размер (сначала большой)`,
+        sizeSmallest: `Размер (сначала маленький)`,
+        statusAsc: `Статус (сначала черновики)`,
+        statusDesc: `Статус (сначала актуальные)`,
+        versionNewest: `Версия (сначала новые)`,
+        versionOldest: `Версия (сначала старые)`,
+        visibilityAsc: `Видимость (сначала доступные)`,
+        visibilityDesc: `Видимость (сначала неопубликованные)`
+      },
+      table: {
+        ariaLabel: `Проекты`,
+        columnsMenuAria: `Выберите столбцы`,
+        createdWith: `Создано через`,
+        createdWithUe: `Unreal Engine {{version}}`,
+        description: `Описание`,
+        lastOpened: `Последнее открытие`,
+        moreAria: `Больше вариантов`,
+        name: `Название проекта`,
+        openAria: `Открыть проект`,
+        pinnedAria: `Закреплено`,
+        size: `Размер`,
+        status: `Статус`,
+        statusLabels: {
+          approved: `Одобрено`,
+          draft: `Черновик`,
+          failed: `Неудачно`,
+          inReview: `На проверке`,
+          upToDate: `Актуальная версия`
+        },
+        thumbnailAria: `Миниатюра`,
+        visibility: `Видимость`
+      },
+      title: `Проекты`,
+      uefn: {
+        alreadyRunning: `Unreal Editor для Fortnite уже запущен. Откройте этот остров из его браузера проектов или закройте редактор и попробуйте ещё раз.`,
+        busy: `Unreal Editor для Fortnite не может открывать острова, пока выполняется установка, обновление или восстановление редактора либо Fortnite. Повторите попытку, когда этот процесс завершится.`,
+        incomplete: `Завершите установку Unreal Editor для Fortnite, чтобы открыть этот остров.`,
+        latestState: {
+          approved: `Одобрено (ожидание публикации)`,
+          draft: `Черновик`,
+          failed: `Неудачно`,
+          inReview: `На проверке`,
+          upToDate: `Актуальная версия`
+        },
+        notInstalled: `Установите Unreal Editor для Fortnite, чтобы открыть этот остров.`,
+        updateRequired: `Обновите Unreal Editor для Fortnite, чтобы открыть этот остров.`,
+        visibility: {
+          listed: `Доступно`,
+          unlisted: `Скрыто`,
+          unpublished: `Не опубликовано`
+        }
+      },
+      version: `UE {{version}}`,
+      versionUnknown: `Неизвестная версия`
+    },
+    status: {
+      failed: `Не завершено`,
+      installed: `Установлено`,
+      installing: `Установка`,
+      needsRepair: `Требуется исправление`,
+      notInstalled: `Не установлено`,
+      resume: `Прервано`,
+      update: `Доступно обновление`
+    },
+    stores: {
+      appleCredit: `Apple, логотип Apple и App Store являются товарными знаками Apple Inc., зарегистрированными в США и других странах.`,
+      download: `Загрузить: {{name}} на {{store}}`,
+      subtitle: `Выберите магазин, чтобы установить приложение {{name}}.`,
+      title: `Установить: {{name}}`
+    },
+    table: {
+      notEnoughRoom: `Недостаточно места`
+    },
+    tools: {
+      fallbackTitle: `Инструмент Epic`,
+      tagline: {
+        realityscan: `Ведущее решение для продвинутой фотограмметрии`,
+        twinmotion: `Быстрая и простая 3D-визуализация в реальном времени`,
+        uefnBuild: `Всё необходимое для создания следующей игры в Fortnite`
+      }
+    },
+    type: {
+      engine: `Движок`,
+      service: `Служба`,
+      tool: `Инструмент для авторов`,
+      uefn: `UEFN`
+    }
+  },
+  ne = e({
+    default: () => re
+  }),
+  re = {
+    category: {
+      fix: `Исправление программной ошибки`,
+      update: `Обновить`
+    },
+    close: `Закрыть`,
+    doNotShowAgain: `Больше не показывать`,
+    empty: `Пока нет примечаний к выпуску.`,
+    feedback: {
+      link: `Сообщить о программной ошибке, предложить функцию или поделиться мнением`
+    },
+    releaseHeading: `<version>Версия {{version}}</version><date>{{date}}</date>`,
+    releaseNotes: `Примечания к выпуску`,
+    showOnStartup: `Показывать нововведения после обновлений`,
+    versionRail: `Версии`
+  };
+export {
+  t as S, w as _, q as a, v as b, V as c, F as d, N as f, E as g, ee as h, Y as i, z as l, k as m, $ as n, G as o, j as p, Z as r, U as s, ne as t, L as u, S as v, g as x, b as y
+};
+//# sourceMappingURL=locale-ru-BBCG5awS.js.map

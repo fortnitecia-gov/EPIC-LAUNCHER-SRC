@@ -1,0 +1,193 @@
+(function() {
+  try {
+    var e = typeof window < `u` ? window : typeof global < `u` ? global : typeof globalThis < `u` ? globalThis : typeof self < `u` ? self : {};
+    e.SENTRY_RELEASE = {
+      id: `epic-games-launcher@0.134.0+gbf12404`
+    };
+    var t = new e.Error().stack;
+    t && (e._sentryDebugIds = e._sentryDebugIds || {}, e._sentryDebugIds[t] = `b48fc7e6-f6d2-47c5-9928-c4e1aadd082e`, e._sentryDebugIdIdentifier = `sentry-dbid-b48fc7e6-f6d2-47c5-9928-c4e1aadd082e`)
+  } catch {}
+})();
+import {
+  c as e,
+  i as t
+} from "./global-BRXaju-M.js";
+import {
+  Ft as n,
+  Pt as r
+} from "./notificationStore-DolLJr8L.js";
+import {
+  n as i,
+  r as a
+} from "./bindings-C35LqgP3.js";
+var o = t(e => ({
+  flags: {},
+  status: `uninitialized`,
+  hydrated: !1,
+  live: !1,
+  setSnapshot: t => e({
+    flags: t.flags,
+    status: t.status,
+    hydrated: t.hydrated,
+    live: t.live
+  }),
+  setFlag: (t, n) => e(e => ({
+    flags: {
+      ...e.flags,
+      [t]: n
+    }
+  })),
+  setLdState: ({
+    status: t,
+    hydrated: n
+  }) => e({
+    status: t,
+    hydrated: n
+  })
+}));
+
+function s(e, t) {
+  return t || e === `degraded` || e === `shutdown`
+}
+
+function c(e) {
+  return null
+}
+var l = !1;
+async function u(t) {
+  try {
+    let a = await i.getFeatureFlags();
+    a.status === `ok` ? (o.getState().setSnapshot(a.data), e(`info`, `Flags.Hydrated`, `feature flags hydrated`, {
+      count: Object.keys(a.data.flags).length,
+      status: a.data.status,
+      context: {
+        reason: t,
+        hydrated: a.data.hydrated,
+        live: a.data.live
+      }
+    })) : e(`warn`, `Flags.LoadFailed`, `get_feature_flags returned error; using defaults`, {
+      ...n(a.error),
+      context: {
+        reason: t,
+        error: r(a.error)
+      }
+    })
+  } catch (r) {
+    e(`warn`, `Flags.LoadFailed`, `get_feature_flags failed; using defaults`, {
+      ...n(r),
+      context: {
+        reason: t,
+        error: String(r)
+      }
+    })
+  }
+}
+
+function d() {
+  let t = 0,
+    n = Promise.resolve(),
+    r = [];
+  return {
+    applyEvent(e) {
+      t > 0 ? r.push(e) : e()
+    },
+    read(i) {
+      return t++, n = n.then(() => u(i)).finally(() => {
+        if (t--, t === 0)
+          for (let t of r.splice(0)) try {
+            t()
+          } catch (t) {
+            e(`warn`, `Flags.HeldEventApplyFailed`, `held flag event failed to apply`, {
+              context: {
+                error: String(t)
+              }
+            })
+          }
+      }), n
+    }
+  }
+}
+var f = /^[a-z][a-z0-9+.-]*:\/\//i;
+
+function p(e) {
+  if (!f.test(e)) return e;
+  try {
+    let t = new URL(e);
+    return `${t.protocol}//${t.host}${t.pathname}`
+  } catch {
+    return `<unparseable url>`
+  }
+}
+
+function m(e) {
+  return typeof e == `string` ? p(e) : Array.isArray(e) ? e.map(m) : typeof e == `object` && e ? Object.fromEntries(Object.entries(e).map(([e, t]) => [e, m(t)])) : e
+}
+
+function h(e) {
+  return JSON.stringify(m(e))
+}
+async function g() {
+  if (l) return;
+  l = !0;
+  let {
+    setFlag: t,
+    setLdState: r
+  } = o.getState(), i = d();
+  try {
+    await a.flagChangedEvent.listen(n => {
+      e(`debug`, `Flags.Changed`, `flag changed`, {
+        flag_key: n.payload.key,
+        context: {
+          value: h(n.payload.value)
+        }
+      }), i.applyEvent(() => t(n.payload.key, n.payload.value))
+    }), await a.ldStatusChangedEvent.listen(t => {
+      e(`info`, `Flags.StatusChanged`, `status changed`, {
+        status: t.payload.status,
+        context: {
+          hydrated: t.payload.hydrated,
+          live: t.payload.live
+        }
+      }), i.applyEvent(() => {
+        let {
+          hydrated: e,
+          live: n
+        } = o.getState();
+        r({
+          status: t.payload.status,
+          hydrated: t.payload.hydrated
+        }), t.payload.hydrated && !e ? i.read(`hydrated`) : t.payload.live && !n && i.read(`live`)
+      })
+    })
+  } catch (t) {
+    e(`warn`, `Flags.SubscribeFailed`, `feature-flag event subscription failed`, {
+      ...n(t),
+      context: {
+        error: String(t)
+      }
+    })
+  }
+  await i.read(`boot`)
+}
+
+function _(e, t) {
+  let n = o(e => e.status),
+    r = o(e => e.hydrated),
+    i = o(t => t.flags[e]),
+    a = c(e);
+  return a ? {
+    value: a.value,
+    ready: !0
+  } : {
+    value: i === void 0 ? t : i,
+    ready: s(n, r)
+  }
+}
+
+function v(e, t) {
+  return _(e, t).value
+}
+export {
+  c as a, s as i, _ as n, o, g as r, v as t
+};
+//# sourceMappingURL=useFeatureFlag-QzKRBgw9.js.map

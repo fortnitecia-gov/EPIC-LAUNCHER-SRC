@@ -1,0 +1,3348 @@
+(function() {
+  try {
+    var e = m === void 0 ? typeof global < `u` ? global : typeof globalThis < `u` ? globalThis : typeof self < `u` ? self : {} : m;
+    e.SENTRY_RELEASE = {
+      id: `epic-games-launcher@0.134.0+gbf12404`
+    };
+    var t = new e.Error().stack;
+    t && (e._sentryDebugIds = e._sentryDebugIds || {}, e._sentryDebugIds[t] = `eb4371cf-4a9b-4eb9-81da-29c1c0b84fd7`, e._sentryDebugIdIdentifier = `sentry-dbid-eb4371cf-4a9b-4eb9-81da-29c1c0b84fd7`)
+  } catch {}
+})();
+import {
+  n as e
+} from "./rolldown-runtime-BYF811LO.js";
+var t = e({
+    default: () => h
+  }),
+  n = {
+    epicGames: `EPIC GAMES`,
+    launcher: `Epic Games Launcher`
+  },
+  r = JSON.parse(`{"accountBanned":"Clips isn't available for this account","accountBannedBody":"This Epic account can't save or watch clips right now. If you think this is a mistake, contact Player Support.","accountBannedSupport":"Kontaktovat podporu pro hráče","addSticker":"Přidat nálepku","banner":{"connectedAccount":"Propojený účet","crossPlatform":"Your clips go wherever you play: clips you record on your phone or console show up here too.","hint":"Create a clip to dismiss this message","nintendo":"Nintendo","noLinks":"Clipping is now available in Fortnite. Clip on PC with this Epic account, or link your PlayStation, Xbox or Nintendo account to it to clip on console too.","pc":"PC","playStation":"PlayStation","title":"Clipping available","xbox":"Xbox"},"bringToFront":"Přenést do popředí","clearFilters":"Vymazat filtry","composeCancel":"Cancel highlight reel","delete":"Smazat klip","deleteAccept":"Smazat","deleteBody":"Opravdu chcete tento klip smazat? Smazání nelze vrátit zpět.","deleteCancel":"Zrušit","deleteFailed":"Nepodařilo se smazat klip. Zkuste to znovu.","deleteManyBody":"Are you sure you want to delete these clips? Deleting them can't be undone.","deleteManyFailed":"Couldn't delete the clips. Try again.","deleteManyTitle":"{count, plural, one {Delete # clip?} other {Delete # clips?}}","deleteManyWithReelsBody":"Are you sure you want to delete these clips? Highlight reels that use them are deleted with them. Deleting can't be undone.","deleteManyWithReelsTitle":"{count, plural, one {Delete # clip and highlight reels?} other {Delete # clips and highlight reels?}}","deleteSelected":"Smazat","deleteTitle":"Smazat klip?","deleteWithReelsBody":"Opravdu chcete tento klip smazat? S\xA0ním se smažou i\xA0sestřihy nejlepších momentů, které ho využívají. Smazání nelze vrátit zpět.","deleteWithReelsCount":"{count, plural, one {This also deletes # highlight reel.} other {This also deletes # highlight reels.}}","deleteWithReelsTitle":"Smazat klip a sestřihy nejlepších momentů?","displayMode":"Změnit režim zobrazení klipu","edit":"Upravit","edited":"Upraveno","editorCancel":"Zrušit","editorDiscard":"Zahodit","editorDiscardBody":"O úpravy tohoto klipu přijdete.","editorDiscardTitle":"Zahodit změny?","editorKeep":"Pokračovat v úpravách","editorSave":"Uložit","editorSaveFailed":"Nepodařilo se uložit vaše úpravy. Zkuste to znovu.","empty":"Žádné klipy","emptyCombined":"Ve filtrech nejsou žádné klipy","emptyCombinedDescription":"V tomto filtru nejsou žádné klipy.","emptyDescription":"Vytvořte ve hře klipy a\xA0ty se pak objeví zde.","emptyFavorites":"Zatím žádné oblíbené","emptyFavoritesDescription":"Vyberte srdíčko u klipu a přidejte ho do oblíbených.","emptyFortnite":"Žádné klipy ze hry Fortnite","emptyFortniteDescription":"Vytvářejte klipy ve Fortnite a\xA0zobrazí se v\xA0tomto filtru.","emptyReels":"Žádné sestřihy nejlepších momentů","emptyReelsDescription":"Vyberte možnost Vytvořit sestřih nejlepších momentů a vytvořte jej ze svých klipů.","emptyRocketLeague":"Žádné klipy z Rocket League","emptyRocketLeagueDescription":"Vytvářejte klipy ve hře Rocket League a\xA0zobrazí se v\xA0tomto filtru.","emptyUnseen":"Žádné nezhlédnuté klipy","emptyUnseenDescription":"Zhlédli jste všechny klipy ve své knihovně. Vytvářejte ve hře více klipů!","eventElimination":"Eliminace","eventGoal":"Gól","eventVictoryRoyale":"Victory Royale","expiresIn":"{count, plural, one {Expires in # day} other {Expires in # days}}","expiry":{"body":"{count, plural, one {Attention! Your unwatched clips will expire after # day. Watch your clips to ensure they're saved!} other {Attention! Your unwatched clips will expire after # days. Watch your clips to ensure they're saved!}}","ok":"OK","title":"Exspirující klipy"},"export":"Exportovat","exportCancel":"Cancel export","exportFailed":"Tento klip se nepodařilo exportovat.","exported":"Exportováno","favoriteAria":"Přidat klip {{game}} do oblíbených","favoriteFailed":"Nepodařilo se aktualizovat oblíbené položky. Zkuste to znovu.","filterClear":"Vymazat","filterClose":"Zavřít filtry","filterFavorites":"Oblíbené","filterGame":"Hra","filterPanel":"Filtry klipů","filterReels":"Sestřihy nejlepších momentů","filterShow":"Zobrazit","filterUnseen":"Neviděno","filters":"Filtry","forbidden":"Tento účet nemůže zobrazit klipy","gameFortnite":"Fortnite","gameRocketLeague":"Rocket League","island":{"label":"Zahrajte si ostrov z\xA0tohoto klipu zde:"},"listFailed":"Nepodařilo se načíst vaše klipy","loadMoreFailed":"Nepodařilo se načíst další klipy","loadingMore":"Načítám další klipy","more":"Další akce klipu","mute":"Ztlumit","newCount":"{count, plural, one {# new clip} other {# new clips}}","newCountMany":"Více než 9 nových klipů","newTag":"Nový","next":"Další klip","pause":"Pozastavit","play":"Přehrát","playFailed":"Tento klip nelze přehrát.","previous":"Předchozí klip","processingBanner":{"description":"Doručení klipů může trvat několik minut","title":"{count, plural, one {# clip processing…} other {# clips processing…}}"},"progressCompose":"Creating highlight reel","progressExport":"Exporting clip","progressMore":"+{{more}}","recordHint":"On PC, hold Esc in game to save a clip. You can change the key in the game's settings, under Controls.","reel":"Sestřih nejlepších momentů","reelBuild":"Create highlight reel","reelCreate":"Create highlight reel","reelCreateAction":"Vytvořit","reelCreateFailed":"Couldn't create the highlight reel.","reelFailed":"Couldn't create this highlight reel.","reelHint":"Pick {{min}} to {{max}} clips","reelMoveDown":"Posunout dolů","reelMoveUp":"Posunout nahoru","reelOrder":"Highlight reel order","reelPickedClip":"{{clip}}, number {{position}} in the reel","reelPreviewClip":"Play clip {{index}} of {{count}}","reelPreviewEmpty":"Pick clips to preview your highlight reel","reelRemove":"Odebrat","reelSummary":"{{picked}} of {{max}} clips · {{duration}}","refresh":"Obnovit","refreshFailed":"Nepodařilo se obnovit vaše klipy","removeSticker":"Odebrat nálepku","replay":"Přehrát znovu","retry":"Zkusit znovu","seek":"Posunout přehrávání","select":"Vybrat","selectCancel":"Zrušit","selectedCount":"{count, plural, one {# selected} other {# selected}}","showInFolder":"Zobrazit ve složce","staff":{"heading":"Klipy","linkLabel":"Postparty link","linkState":{"linked":"Propojeno","notLinked":"Not linked","unknown":"Neznámé"},"linkStatus":"{{state}} · {{accountId}}","mockActionsDescription":"Favorite, mark as viewed, delete, save edit and create highlight reel fail for every clip, mock clips included.","mockActionsLabel":"Simulovat selhání akcí s klipy","mockBanDescription":"Shows the ban notice in place of the library, as if the account link answered banned. Nothing is signed out.","mockBanLabel":"Mock account ban","mockClipsDescription":"Adds mock tiles made from your newest loaded clip that can play: a basic one, one per upload status, one whose media won't load, unseen, seen and favorite, edited, each event, three near expiry and three highlight reels (not composed, composed, compose fails). You can favorite and delete the mock tiles; that changes only the mocks. They can't be put in a highlight reel. With no such clip loaded, it adds nothing.","mockClipsLabel":"Falešné klipy","mockConsolesDescription":"The clipping available banner lists an Xbox, a PlayStation and a Nintendo account. The banner shows only with no clips.","mockConsolesLabel":"Mock linked consoles","mockExpiryReminderDescription":"Při každé další návštěvě sekce Klipy se jednorázové upozornění na vypršení platnosti klipů zobrazí 3\xA0sekundy po otevření, jako by se předtím nikdy nezobrazilo. Nikdy se nezaznamená jako zobrazené.","mockExpiryReminderLabel":"Simulovat upozornění na vypršení platnosti klipů","mockLatencyDescription":"Před každým požadavkem na načtení galerie počká nastavenou dobu. Projeví se při příštím požadavku. Chcete-li změnu vidět v seznamu, obnovte stránku.","mockLatencyLabel":"Simulovat pomalou síť","mockListFailureDescription":"První stránku seznamu klipů se nepodařilo načíst. Chybu zobrazíte obnovením seznamu.","mockListFailureLabel":"Simulovat chybu načtení seznamu","mockListLoadingDescription":"Po zapnutí zůstane místo seznamu klipů zobrazená zástupná struktura pro načítání.","mockListLoadingLabel":"Simulovat načítání seznamu","mockNextPageDescription":"Každá stránka po té první se nenačte, takže se při posunu dolů zobrazí možnost zkusit načtení znovu. Vyžaduje více než jednu stránku klipů.","mockNextPageLabel":"Simulovat chybu načtení dalších stránek","mockOfflineDescription":"Každý požadavek na načtení galerie selže, jako by byla síť odpojená. Načtené klipy zůstanou zobrazené. Chybu uvidíte po obnovení seznamu.","mockOfflineLabel":"Simulovat režim offline","mockOption":{"custom":"Vlastní","download":"Stahování","empty":"Prázdné","failed":"Nezdařilo se","forbidden":"Zakázáno (403)","off":"Vypnuto","render":"Render","unavailable":"Nedostupné","unsupported":"Nepodporováno","write":"Zápis"},"mockPlayFailureDescription":"V přehrávači se nepodaří přehrát žádný klip.","mockPlayFailureLabel":"Simulovat selhání přehrávání","mockSeconds":"{{count}} s","mockStickersDescription":"Seznam nálepek v editoru je prázdný nebo se nenačte. Možnost Vlastní také zobrazuje své první tři nálepky jako vlastní nálepky klipu v\xA0sekci Pro tento klip.","mockStickersLabel":"Testovací nálepky","mockTile":{"basic":"Základní klip","broken":"Média se nenačítají","caption":"Testovací klip: {{what}}","edited":"Upraveno","elimination":"Eliminace","expiryToday":"Vyprší dnes","expiryUrgent":"Vyprší zítra","expiryWarning":"Vyprší za 4\xA0dny","favorite":"Zobrazené a oblíbené","goal":"Gól","reelFails":"Highlight reel, compose fails","reelNew":"Highlight reel, not composed","reelReady":"Highlight reel, composed","statusBlocked":"Blokován","statusPendingModeration":"Čeká na moderování","statusProcessing":"Zpracování","statusQueued":"Ve frontě","statusUnknown":"Neznámý stav","unseen":"Neviděno","victory":"Victory Royale"},"mockVideoDescription":"Saving a clip to this computer and composing a highlight reel fail for this reason.","mockVideoLabel":"Simulovat selhání exportu","unlinkBody":"Your clips are kept. The launcher won't link this account again until you sign in again or restart it.","unlinkButton":"Odpojit","unlinkCancel":"Zrušit","unlinkConfirm":"Odpojit","unlinkDescription":"Unlinks this account from Postparty. Clips are kept.","unlinkFailed":"The account couldn't be unlinked. Try again.","unlinkLabel":"Postparty connection","unlinkRateLimited":"Postparty allows one unlink a minute. Try again in a minute.","unlinkTitle":"Unlink Postparty?"},"stickerLimit":"{count, plural, one {Můžete přidat až # nálepku} few {Můžete přidat až # nálepky} other {Můžete přidat až # nálepek}}","stickersAll":"Nálepky","stickersCustom":"Pro tento klip","stickersEmpty":"Žádné nálepky nejsou k dispozici","stickersFailed":"Došlo k\xA0chybě. Nálepky se nepodařilo načíst.","title":"Klipy","trimEndLabel":"Oříznout konec","trimRange":"{{start}} – {{end}} · {{length}}\xA0s","trimStartLabel":"Oříznout začátek","unavailable":"Klipy se nepodařilo načíst.","unavailableRefused":"Funkce Klipy není pro tento účet k dispozici.","unfavoriteAria":"Odebrat klip {{game}} z oblíbených","unmute":"Zrušit ztlumení","uploadStatus":{"blocked":"Blokován","pendingModeration":"Čeká na moderování","processing":"Zpracování","queued":"Ve frontě","unknown":"Neznámý stav"}}`),
+  i = {
+    copyDetails: `Kopírovat podrobnosti chyby`,
+    reload: `Obnovit`,
+    reloadPrompt: `Došlo k\xA0neočekávané chybě. Zkuste to prosím znovu načíst.`,
+    title: `Došlo k\xA0chybě`,
+    unexpected: `Došlo k neočekávané chybě`
+  },
+  a = {
+    createFailed: `Fab se nepodařilo otevřít. Zkuste to za chvíli znovu.`
+  },
+  o = {
+    restoredNotice: `Hry a aplikace, které jste si ponechali při odinstalaci launcheru, jsou zpět ve vaší knihovně.`
+  },
+  s = `Načítání…`,
+  c = {
+    autoAddedNotice: `Přidáno na horní lištu: {{label}}`,
+    autoAddedNoticeAction: `Přizpůsobit`,
+    clips: `Klipy`,
+    communities: `Komunity`,
+    develop: `Vývoj`,
+    developerNews: `Novinky pro vývojáře`,
+    engines: `Nástroje`,
+    fab: `Fab`,
+    goBack: `Vrátit se zpět`,
+    goForward: `Přejít vpřed`,
+    learn: `Zjistit`,
+    library: `Knihovna`,
+    moreAria: `Další navigace`,
+    moreMenuAria: `Další navigační položky`,
+    projects: `Projekty`,
+    settings: `Nastavení`,
+    store: `Obchod`,
+    trimmedNotice: `Některé položky horní lišty přesahují limit a nejsou zobrazeny. Úpravou horní lišty je odstraníte.`,
+    trimmedNoticeAction: `Upravit horní lištu`,
+    trimmedRemovedNotice: `Některé položky horní lišty překročily limit a byly odstraněny, když jste lištu uložili.`,
+    unrealEngine: `Unreal Engine`
+  },
+  l = {
+    itemAria: `{{title}}`,
+    launchAria: `Spustit {{title}}`,
+    notInstalled: `Není nainstalováno`,
+    play: `Hrát`,
+    resume: `Pokračovat`,
+    resumeAria: `Pokračovat v instalaci {{title}}`,
+    running: `Běží`,
+    title: `Rychlé spuštění`
+  },
+  u = {
+    emptyBody: `Zde se objeví hry a aplikace, které spustíte.`,
+    emptyTitle: `Žádná nedávná spuštění`,
+    itemAria: `{{title}}`,
+    launchAria: `Spustit {{title}}`,
+    resumeAria: `Pokračovat v instalaci {{title}}`,
+    status: {
+      installed: `Nainstalováno`,
+      notInstalled: `Není nainstalováno`,
+      resume: `Pokračovat`,
+      running: `Běží`
+    },
+    title: `Nedávné`,
+    triggerAria: `Nedávno hrané hry`
+  },
+  d = {
+    account: `Můj účet`,
+    accountBalance: `Zůstatek účtu`,
+    changeAccount: `Přepnout účet`,
+    coupons: `Poukazy`,
+    epicRewards: `Odměny Epic`,
+    exit: `Odejít`,
+    fabRefundPolicy: `Zásady vracení peněz na Fab`,
+    gifts: `Dárky`,
+    menuAria: `Menu prostředí`,
+    privacyPolicy: `Zásady ochrany osobních údajů`,
+    publisherIndex: `Rejstřík vydavatelů`,
+    quit: `Ukončit`,
+    redeemCode: `Uplatnit kód`,
+    rewardsBalance: `Odměny a zůstatek`,
+    settings: `Nastavení`,
+    signIn: `Přihlásit se`,
+    signOut: `Odhlásit se`,
+    storeRefundPolicy: `Zásady vracení peněz`,
+    submitFeedback: `Odeslat zpětnou vazbu`,
+    termsOfService: `Podmínky poskytování služeb`,
+    termsPolicies: `Podmínky a zásady`,
+    triggerAria: `Otevřít nabídku prostředí`
+  },
+  f = {
+    createFailed: `Obchod se nepodařilo otevřít. Zkuste to za chvíli znovu.`
+  },
+  p = {
+    applyingHint: `Může to chvilku trvat`,
+    applyingTitle: `Instalace aktualizace`,
+    applyingVersionLine: `Verze {{version}}`,
+    available: `Dostupná aktualizace`,
+    availableTooltip: `Stáhnout nyní`,
+    diskSpaceFailure: `Nedostatek místa na disku pro aktualizaci launcheru. Uvolněte místo a zkuste to znovu.`,
+    downloadLatestLauncher: `Stáhnout nejnovější launcher`,
+    downloadProgress: `{{received}} z {{total}} ({{percent}})`,
+    downloadProgressUnknownTotal: `{{received}} staženo`,
+    downloadedMessage: `Našli jsme a stáhli aktualizaci. Chcete restartovat a nainstalovat ji?`,
+    downloadedTitle: `Aktualizace stažena`,
+    downloading: `Stahování aktualizace`,
+    downloadingPercent: `Stahování aktualizace <percent>{{percent}}</percent>`,
+    downloadingTitle: `Stahování aktualizace`,
+    failedTitle: `Aktualizace se nezdařila`,
+    forcedCountdownMessage: `Launcher se restartuje za {{seconds}} sekund k instalaci požadované aktualizace.`,
+    forcedCountdownTitle: `Vyžaduje aktualizaci`,
+    forcedMessage: `Než budete pokračovat v používání Epic Games Launcheru, musíte provést aktualizaci. Nová verze byla stažena; restartujte nyní pro instalaci.`,
+    forcedTitle: `Vyžaduje aktualizaci`,
+    genericFailureManual: `Našli jsme aktualizaci, ale nepodařilo se ji automaticky stáhnout. Vyberte {{action}} pro ruční aktualizaci.`,
+    networkFailure: `Nepodařilo se spojit s aktualizačním serverem. Zkontrolujte své internetové připojení a zkuste to znovu. Mezitím můžete launcher nadále používat.`,
+    notPublishedFailure: `Tato aktualizace není pro vaši instalaci launcheru zatím k dispozici. Můžete launcher nadále používat a\xA0při příštím spuštění to launcher zkusí znovu.`,
+    notWritableFailure: `Epic Games Launcher potřebuje oprávnění administrátora k aktualizaci ve složce, ve které je nainstalován. Zvolte Opakovat a\xA0požádejte administrátora o\xA0schválení, nebo přesuňte launcher do složky Aplikace ve vaší domovské složce (~/Applications) a\xA0otevřete jej odtamtud.`,
+    preparingTitle: `Příprava aktualizace`,
+    relaunchFailed: `Restartování se nezdařilo. Zavřete a znovu otevřete launcher, abyste aplikovali aktualizaci.`,
+    restartAndUpdate: `Restartujte a aktualizujte`,
+    restartLater: `Restartovat později`,
+    restartNowCombined: `Restartovat nyní`,
+    restartToUpdate: `Restartovat pro aktualizaci`,
+    restarting: `Restartování…`,
+    retryDownload: `Opakovat aktualizaci`,
+    retryDownloadBlockedTooltip: `Tuto aktualizaci se nepodařilo nainstalovat po několika pokusech. Něco na vašem PC to možná blokuje – zkuste to znovu nebo restartujte PC.`,
+    retryDownloadTooltip: `Stažení aktualizace se nezdařilo. Zkuste to znovu.`,
+    versionLine: `Vaše verze: {{current}} -- Nejnovější: {{latest}}`
+  },
+  m = {
+    close: `Zavřít okno`,
+    maximize: `Maximalizovat okno`,
+    minimize: `Minimalizovat okno`,
+    restore: `Obnovit okno`
+  },
+  h = {
+    brand: n,
+    clips: r,
+    errorBoundary: i,
+    fabWebview: a,
+    keptContent: o,
+    loading: s,
+    navigation: c,
+    quickLaunch: l,
+    recent: u,
+    shellMenu: d,
+    storeWebview: f,
+    update: p,
+    window: m,
+    windowMenu: {
+      close: `Zavřít`,
+      maximize: `Maximalizovat`,
+      minimize: `Minimalizovat`,
+      restore: `Obnovit`
+    }
+  },
+  g = e({
+    default: () => _
+  }),
+  _ = {
+    account: {
+      fallback: `Účet`,
+      settings: `Nastavení`,
+      signOut: `Odhlásit se`,
+      status: {
+        away: `Pryč`,
+        online: `Online`
+      },
+      unknown: `Neznámé`
+    },
+    cabinedContentGate: {
+      goToEnginesCta: `Přejděte na nástroje`,
+      goToLibraryCta: `Přejít do knihovny`,
+      message: `Jestli chcete používat omezené funkce nebo rodičovský zámek, musí vám napřed rodič nebo opatrovník dokončit nastavení účtu. Požádejte jej, aby se podíval do e-mailu.`,
+      requestPermissionCta: `Požádat o svolení`,
+      title: `Obsah nedostupný`
+    },
+    login: {
+      back: `Zpět`,
+      browserHint: `Otevřeme váš prohlížeč.`,
+      copyLink: `Zkopírovat odkaz k přihlášení`,
+      copyLinkHint: `Prohlížeč se neotevřel? Zkopírujte odkaz k přihlášení a vložte jej do prohlížeče.`,
+      createAccount: `Vytvořit účet`,
+      environmentNotice: `Nacházíte se v prostředí {{environment}}.`,
+      errorBody: `Přihlášení se nezdařilo. Přejděte zpět do Epic Games Launcheru a zkuste to znovu.`,
+      errorTitle: `Došlo k chybě`,
+      failed: `Přihlášení se nezdařilo`,
+      linkCopied: `Odkaz zkopírován`,
+      linkCopyFailed: `Odkaz se nepodařilo zkopírovat. Zkuste to znovu.`,
+      loading: `Načítání…`,
+      signIn: `Přihlásit se`,
+      signInPrompt: `Hráli jste na jiném zařízení? {{label}}, abyste získali přístup k svému stávajícímu postupu a nákupům.`,
+      skip: `Přeskočit zatím`,
+      subtitleError: `Přihlášení se nezdařilo. Zkusit znovu?`,
+      successBody: `Jste přihlášeni. Zavřete tuto záložku a vraťte se do Epic Games Launcheru.`,
+      successTitle: `Vše je připraveno`,
+      switchToProduction: `Přepnout zpět na produkci`,
+      switchToProductionFailed: `Nepodařilo se uložit produkci. Vaše prostředí se nezměnilo. Zkuste to znovu.`,
+      switchToProductionRestartNeeded: `Produkce je uložena. Pro dokončení restartujte launcher.`,
+      timedOut: `Vypršel časový limit pro přihlášení. Zkuste to znovu, až budete připraveni.`,
+      title: `Přihlašte se do Epic Games`,
+      tryAgain: `Zkusit znovu`,
+      waitingBody: `Až dokončíte přihlášení, vraťte se sem.`,
+      waitingTitle: `Pokračovat ve svém prohlížeči`
+    }
+  },
+  v = e({
+    default: () => y
+  }),
+  y = {
+    actions: {
+      back: `Zpět`,
+      cancel: `Zrušit`,
+      change: `Změnit`,
+      clearSearch: `Vymazat hledání`,
+      close: `Zavřít`,
+      closeDialog: `Zavřít dialog`,
+      confirm: `Potvrdit`,
+      dismissNotification: `Zrušit oznámení`,
+      dismissQueuedNotifications_one: `Skrýt {{count}} další oznámení`,
+      dismissQueuedNotifications_other: `Skrýt další oznámení ({{count}})`,
+      ok: `OK`,
+      open: `Otevřít`,
+      retry: `Opakovat`,
+      save: `Uložit`,
+      view: `Zobrazit`
+    },
+    badges: {
+      giveFeedback: `Odeslat zpětnou vazbu`,
+      giveFeedbackHint: `Nahlásit chybu nebo poslat zpětnou vazbu`,
+      openBuildDetails: `Otevřít podrobnosti o sestavení`,
+      openSettings: `Otevřít nastavení…`,
+      previewFeedbackNotice: `You're using a preview version of the Epic Games Launcher. You can report any issues or submit suggestions using the ‘{{label}}’ button.`,
+      previewReleaseNotesHint: `Kliknutím zobrazíte, co se v jednotlivých verzích změnilo.`,
+      previewShort: `P`,
+      previewShortVersion: `P {{version}}`,
+      previewShortVersionOs: `P {{version}} ({{os}})`,
+      switchEnvironment: `Přepnout prostředí`,
+      switchReleaseChannel: `Přepnout kanál vydání`
+    },
+    buildBranches: {
+      local: `Místní sestavení`
+    },
+    punctuation: {
+      colon: `:`
+    },
+    releaseChannels: {
+      canary: `Kanál Canary`,
+      manual: `Ruční kanál`,
+      stable: `Stabilní kanál`,
+      stage: `Předprodukční kanál`
+    },
+    states: {
+      error: `Došlo k chybě`,
+      loading: `Načítání…`,
+      offlineCached: `Offline – zobrazená data z mezipaměti`
+    },
+    toastSummary: {
+      moreNotifications_one: `{{count}} další oznámení`,
+      moreNotifications_other: `Další oznámení ({{count}})`
+    },
+    toastWindow: {
+      title: `Oznámení`
+    },
+    viewMode: {
+      ariaLabel: `Vyberte režim zobrazení`,
+      grid: `Mřížka`,
+      list: `Seznam`
+    },
+    webviewFocus: {
+      fabEnd: `Konec obsahu Fab`,
+      fabStart: `Obsah Fab`,
+      storeEnd: `Konec obsahu obchodu`,
+      storeStart: `Obsah obchodu`
+    }
+  },
+  b = e({
+    default: () => x
+  }),
+  x = {
+    actions: {
+      cancel: `Zrušit`,
+      clearHistoryForever: `Smazat historii`,
+      clearRecent: `Vymazat seznam`,
+      install: `Nainstalovat`,
+      launch: `Spustit`,
+      pause: `Pozastavit`,
+      resume: `Pokračovat`,
+      start: `Spustit`,
+      viewDownloads: `Zobrazit stahování`
+    },
+    aria: {
+      actionProgress: `{{title}}: {{percent}}\xA0%`,
+      actionsList: `Položky ve stahování {{title}}`,
+      activeDownload: `Aktivní stahování: {{title}}`,
+      cancelDownloadFor: `Zrušit stažení pro {{title}}`,
+      cancelVerifyFor: `Zrušit ověření pro {{title}}`,
+      changeInstallLocation: `Změnit výchozí umístění pro instalaci`,
+      clearCompleted: `Vymazat dokončená stahování`,
+      clearHistory: `Vymazat historii stahování`,
+      collapseHistory: `Sbalit historii stahování`,
+      downloadNowFor: `Stáhnout nyní — {{title}}`,
+      expandHistory: `Rozbalit historii stahování`,
+      hideActions: `Skrýt, co stažení {{title}} obsahuje`,
+      install: `Nainstalovat {{title}}`,
+      installProgress: `Instaluje se: {{percent}}\xA0%`,
+      launch: `Spustit {{title}}`,
+      pauseDownload: `Pozastavit stahování pro {{title}}`,
+      pauseWaitingFor: `Pozastavit {{title}} – čeká se na ukončení hry`,
+      preparingFor: `Příprava {{title}}`,
+      resumeDownload: `Obnovit stahování pro {{title}}`,
+      showActions: `Zobrazit, co stažení {{title}} obsahuje`,
+      speedSeriesDownload: `Graf rychlosti stahování`,
+      speedSeriesRead: `Graf rychlosti čtení`,
+      speedSeriesWrite: `Graf rychlosti zápisu`,
+      startVerify: `Začněte ověřovat {{title}}`,
+      statusProgress: `{{status}}: průběh {{percent}}\xA0%`,
+      statusProgressIndeterminate: `{{status}}: {{title}}`,
+      statusProgressUnknown: `{{status}}: {{title}} — celková velikost ke stažení neznámá`,
+      uninstallProgress: `Uvolňování místa na disku z {{title}}`,
+      verifyProgress: `Ověřování souborů: {{percent}}\xA0%`
+    },
+    artifact: {
+      buildVersion: `Sestavení {{version}}`,
+      productBuild: `{{product}} sestavení`,
+      productBuildVersion: `{{product}} sestavení {{version}}`
+    },
+    empty: {
+      hint: `Stahování a aktualizace se zde objeví, jakmile budou probíhat.`,
+      title: `Žádné aktivní stahování`
+    },
+    eta: {
+      calculating: `Výpočet…`,
+      complete: `Dokončeno`
+    },
+    header: {
+      collapseAria: `Vrátit stahování do hlavního okna`,
+      detachAria: `Otevřít stahování v novém okně`,
+      settingsAria: `Otevřít nastavení`
+    },
+    indicator: {
+      ariaInProgress: `{{status}}: {{name}} {{percent}}\xA0%`,
+      ariaInProgressUnknown: `{{status}}: {{name}} — průběh neznámý`,
+      ariaProgressBar: `Průběh stahování`,
+      downloading: `Stahování...`
+    },
+    manage: {
+      label: `Stahování`
+    },
+    meta: {
+      downloaded: `Staženo`,
+      sizeUnknown: `Celková velikost neznámá`,
+      verified: `Ověřeno`,
+      verifyLabel: `Ověřování souborů`,
+      verifyProgress: `{{verified}} / {{total}} ověřeno`,
+      written: `Zapsáno`
+    },
+    operation: {
+      itemCount_one: `Počet položek: {{count}}`,
+      itemCount_other: `Položek: {{count}}`,
+      sizeAndPercent: `{{size}} | {{percent}}\xA0%`
+    },
+    pageTitle: `Stahování`,
+    panels: {
+      downloadSpeed: `Rychlost stahování`,
+      series: {
+        download: `Stahování`,
+        read: `Čtení`,
+        write: `Zápis`
+      },
+      verifyingNote: `Ověřování nainstalovaných souborů — bez síťové aktivity.`
+    },
+    relativeTime: {
+      justNow: `Právě teď`
+    },
+    rowActions: {
+      downloadNow: `Stáhnout nyní`,
+      moreActions: `Další akce pro {{title}}`,
+      moveDown: `Posunout dolů`,
+      moveToTop: `Přesunout nahoru`,
+      moveUp: `Posunout nahoru`,
+      viewInDevelop: `Zobrazit ve vývoji`,
+      viewInLibrary: `Zobrazit v\xA0knihovně`
+    },
+    sections: {
+      downloadHistory: `Historie stažení`,
+      downloading: `Stahování`,
+      failed: `Nezdařilo se`,
+      queued: `Ve frontě`,
+      recentlyUpdated: `Nedávno dokončené`,
+      scheduled: `Naplánované`
+    },
+    status: {
+      completed: `Dokončeno`,
+      dataDriveFullDetail: `{{drive}} is full. The launcher needs space there.`,
+      diskFullDetail: `Disk {{drive}} je plný`,
+      downloading: `Stahování`,
+      driveNotResponding: `Disk neodpovídá`,
+      driveNotRespondingDetail: `Instalační disk neodpovídá. Zkontrolujte, zda je připojen a\xA0funguje.`,
+      finalizing: `Dokončování`,
+      installingFiles: `Probíhá instalace souborů`,
+      needsSpaceDetail: `Vyžaduje {{need}}, k dispozici je {{free}}`,
+      paused: `Pozastaveno`,
+      pausing: `Pozastavování…`,
+      percent: `{{percent}}%`,
+      preparing: `Příprava`,
+      queued: `Ve frontě`,
+      queuedDetailBehind: `Čeká se na probíhající stahování`,
+      queuedDetailPaused: `Aktuální stahování je pozastaveno`,
+      queuedVerify: `Zařazeno do fronty – ověřit soubory`,
+      reclaimed: `{{reclaimed}} / {{total}} uvolněno`,
+      repairing: `Opravování`,
+      starting: `Začíná…`,
+      uninstalling: `Uvolňování místa`,
+      verifying: `Ověřování`,
+      waitingForDiskSpace: `Čeká se na místo na disku`,
+      waitingForExit: `Čekání na ukončení hry`,
+      waitingForGameExit: `Čekání na ukončení {{game}}`,
+      waitingForNetwork: `Čekání na síť`
+    },
+    storage: {
+      barLabel: `{{name}} — {{usage}}`,
+      dataDriveFull: `{count, plural, one {{drive} is full. # download is paused. Free up space, then resume it.} other {{drive} is full. # downloads are paused. Free up space, then resume them.}}`,
+      defaultInstallLocation: `Umístění instalace pro hry`,
+      driveFull_one: `Disk {{drive}} je plný. Čeká {{count}} stahování. Uvolněte místo a\xA0pak pokračujte ve stahování.`,
+      driveFull_other: `Disk {{drive}} je plný. Čeká na vás {{count}} stahování. Uvolněte místo a\xA0pak pokračujte ve stahování.`,
+      free: `{{free}} bez {{total}}`,
+      gamesAndToolsInstallLocation: `Umístění instalace pro hry a vývojářské nástroje`,
+      localDisk: `Místní disk`,
+      queuedNeed: `Ve frontě čekající stahování vyžadují přibližně {{needed}}. Disk {{drive}} má k dispozici {{free}}.`,
+      title: `Úložiště`,
+      toolsInstallLocation: `Umístění instalace pro vývojářské nástroje`,
+      usage: `{{used}} z {{total}} použito`
+    },
+    toasts: {
+      dataDriveFull: `{{drive}} is full. The launcher needs space there for its own files, so your downloads are paused. Free up space, then resume them.`,
+      driveFull: `Disk {{drive}} je plný. Uvolněte místo a\xA0pak pokračujte ve stahování.`
+    },
+    tooltip: {
+      cancel: `Zrušit`,
+      cancelNeedsPause: `Pro zrušení pozastavte`,
+      cancelVerify: `Zrušit ověření`,
+      pause: `Pozastavit`,
+      resume: `Pokračovat`
+    }
+  },
+  S = e({
+    default: () => C
+  }),
+  C = {
+    byCode: {
+      ADDON_NOT_READY: `Část této hry ještě není nainstalovaná nebo aktualizovaná. Obnovte nebo aktualizujte hru, případně vypněte doplněk v sekci {{label}}, a poté to zkuste znovu.`,
+      ALREADY_INSTALLING: `Tato položka se již instaluje nebo je nainstalována.`,
+      ARTIFACT_NOT_RELEASED: `Tento titul zatím není k dispozici. Zkontrolujte to znovu, až se přiblíží datum vydání.`,
+      AUTH_ERROR: `Přihlášení se nezdařilo. Přihlaste se prosím znovu.`,
+      CACHE_CORRUPTED: `Lokální data byla poškozena a byla resetována.`,
+      COMPONENT_LIST_UNAVAILABLE: `Nepodařilo se načíst možnosti instalace této hry. Zkontrolujte připojení a zkuste to znovu.`,
+      DATA_DRIVE_FULL: `Disk s daty launcheru je plný. Uvolněte tam místo a zkuste to znovu.`,
+      DOWNLOAD_ERROR: `Stahování se nepodařilo dokončit.`,
+      DOWNLOAD_NOT_PERMITTED: `Tento titul nelze pomocí tohoto účtu momentálně stáhnout.`,
+      ENGINE_EDITOR_RUNNING: `Editor Unreal používá tyto soubory. Zavřete ho a zkuste to znovu.`,
+      EOS_ERROR: `Funkce Epic Online Services nereaguje. Některé sociální funkce a funkce ve hře mohou být nedostupné.`,
+      EULA_DECLINED: `Musíte přijmout licenční smlouvu pro pokračování.`,
+      EULA_UNVERIFIED: `Licenční smlouvu této hry se nepodařilo zkontrolovat. Připojte se k internetu a zkuste to znovu.`,
+      FAB_ANOTHER_BUILD_OFFLINE: `Aktuálně jste v režimu offline. Stažená kopie této položky není s touto verzí enginu kompatibilní. Chcete-li pokračovat, připojte se prosím k internetu.`,
+      FAB_ERROR: `Fab to nedokázal dokončit. Zkuste to za chvíli znovu.`,
+      FEEDBACK_CONTENT_REJECTED: `Omlouváme se, nemůžeme odeslat tuto zpětnou vazbu, protože obsahuje nevhodný jazyk, obrázky nebo osobní údaje. Přeformulujte prosím svou zpětnou vazbu nebo odstraňte snímek obrazovky.`,
+      FEEDBACK_REJECTED: `Služba zpětné vazby tuto zprávu zamítla. Nejedná se o problém s přihlášením, proto opětovné přihlášení nepomůže. Zkuste jinou síť, pokud se to bude opakovat.`,
+      FEEDBACK_TOO_LARGE: `Tato zpráva je příliš velká k odeslání. Zkuste menší snímek obrazovky, nebo ji odešlete bez něj.`,
+      FILES_IN_USE: `Některé soubory se používají, takže to nebylo možné dokončit. Zavřete programy, které je používají, a zkuste to znovu.`,
+      FILES_STAY_DAMAGED: `Některé soubory této hry byly i po několika opětovných staženích stále poškozené. To obvykle znamená, že je mění něco v tomto počítači, například antivirus, paměť nebo disk. Prověřte tyto možnosti, nebo hru nainstalujte na jiný disk.`,
+      GAME_IN_ACTIVE_OPERATION: `Tato hra se instaluje, aktualizuje nebo ověřuje. Po dokončení to zkuste znovu.`,
+      IMPORTED_SELECTION_UNAVAILABLE: `Instalační data této hry z předchozího launcheru chybí, takže její stahování nelze obnovit. Odinstalujte hru a nainstalujte ji znovu.`,
+      INSTALLATION_NEEDS_REPAIR: `Tato hra vyžaduje instalaci povinné součásti a její instalační data jsou neúplná. Opravte instalaci a zkuste to znovu.`,
+      INSTALL_DRIVE_CORRUPT: `Jednotka, na které je tato hra nainstalována, vykazuje chyby. Zkontrolujte chyby na disku, nebo nainstalujte hru na jiný disk.`,
+      INSTALL_FOLDER_NOT_WRITABLE: `Launcher nemá oprávnění měnit soubory v\xA0této složce hry, protože je pouze pro čtení nebo chráněná.`,
+      INSTALL_FOLDER_REMOVED: `Složka s instalací této hry chybí. Nainstalujte hru znovu a můžete hrát.`,
+      INSTALL_LOCATION_NOT_RESPONDING: `Instalační disk přestal odpovídat. Zkontrolujte, zda je připojen a funguje, a poté to zkuste znovu.`,
+      INSTALL_LOCATION_OCCUPIED: `Jiná instalace je již v této složce. Vyberte jiné umístění.`,
+      INSTALL_LOCATION_UNAVAILABLE: `Instalační umístění není dostupné. Znovu připojte disk, nebo vyberte jiné umístění a zkuste to znovu.`,
+      INSTALL_SELECTION_MATCHED_NOTHING: `Žádná z vybraných součástí není v této sestavě, proto nebylo co stahovat. Otevřete možnosti instalace a vyberte znovu.`,
+      INSTALL_TREE_INCOMPLETE: `U této hry nebo některého z jejích doplňků ještě nebyla dokončena instalace nebo aktualizace. Obnovte ji a pak to zkuste znovu.`,
+      INSUFFICIENT_DISK_SPACE: `Nedostatek místa na disku. Uvolněte místo a zkuste to znovu.`,
+      INVALID_INPUT: `Uvedené údaje nejsou platné.`,
+      INVALID_STATE: `Launcher je v neočekávaném stavu. Restartujte.`,
+      IO_ERROR: `Došlo k chybě souborového systému.`,
+      LAUNCHER_DATA_ACCESS_DENIED: `The launcher can't write to its own data folder. Check that folder's permissions, then try again.`,
+      LAUNCHER_DATA_REMOVAL_IN_PROGRESS: `Data launcheru se už odstraňují.`,
+      LAUNCHER_DATA_REMOVAL_ISOLATED_DEFAULT_ROOT: `Data launcheru nelze odebrat, dokud izolované přihlašovací údaje používají vaši běžnou složku dat.`,
+      LAUNCHER_DATA_REMOVAL_REFUSED: `Něco je pořád spuštěné. Zavřete to a zkuste to znovu.`,
+      LAUNCHER_DATA_REMOVED: `Data launcheru byla odstraněna. Abyste mohli pokračovat, restartujte launcher.`,
+      LAUNCHER_DATA_WRITE_FAILED: `The launcher couldn't save to its own data folder. Try again.`,
+      LOOPBACK_BIND_FAILED: `Přihlášení vyžaduje místní port, který se na tomto počítači nepodařilo otevřít. Zkuste to znovu a restartujte počítač, pokud se to bude opakovat.`,
+      LOOPBACK_BIND_NOT_PERMITTED: `Přihlášení vyžaduje lokální port a bezpečnostní software na tomto počítači ho blokuje. Zkontrolujte nastavení brány firewall a zkuste to znovu.`,
+      LOOPBACK_PORT_UNAVAILABLE: `Tento počítač neměl žádný volný lokální port pro dokončení přihlášení. Zkuste to za chvíli znovu, nebo restartujte počítač, pokud se to bude opakovat.`,
+      NETWORK_ERROR: `Chyba sítě. Zkontrolujte připojení a zkuste to znovu.`,
+      NOT_ENTITLED: `This isn't in your account yet. Try again to accept its license and add it.`,
+      NOT_FOUND: `Požadovaná položka nebyla nalezena.`,
+      PARENT_DIRECTORY_MISMATCH: `Tento doplněk lze nainstalovat pouze do složky své hry. Nainstalujte jej přímo z dané hry.`,
+      PARENT_INSTALL_STARTING: `Hra, ve které toto běží, se teprve začíná instalovat. Zkuste to za chvíli znovu.`,
+      PARENT_NOT_INSTALLED: `Toto běží ve hře, která není nainstalována. Nainstalujte tuto hru a zkuste to znovu.`,
+      PLATFORM_UNAVAILABLE: `Tento titul není dostupný na vaší platformě.`,
+      PREREQ_INSTALL_FAILED: `Nelze spustit hru, protože se nepodařilo nainstalovat požadovanou komponentu. Zkuste to znovu, nebo opravte instalaci.`,
+      PRODUCT_NOT_AVAILABLE: `Tento produkt není pro váš účet k\xA0dispozici.`,
+      PROJECT_NAME_TAKEN: `Složka s tímto názvem projektu již na daném místě existuje. Vyberte jiný název nebo umístění.`,
+      PROJECT_UNAVAILABLE: `Tento projekt byl přesunut či smazán nebo jeho soubor nelze načíst.`,
+      RATE_LIMITED: `Děláte to příliš často. Chvíli počkejte a zkuste to znovu.`,
+      SELF_UPDATE_NOT_WRITABLE: `Nemáte oprávnění k aktualizaci launcheru v jeho aktuální složce. Požádejte administrátora o instalaci aktualizace, nebo přesuňte launcher do složky, kterou vlastníte.`,
+      SELF_UPDATE_UNAVAILABLE: `Právě teď není k dispozici žádná aktualizace launcheru k instalaci. Zkuste to znovu později.`,
+      SERIALIZATION_ERROR: `Launcher obdržel neočekávaná data ze služby.`,
+      SERVER_ERROR: `Služba je nedostupná. Zkuste to prosím znovu za chvíli.`,
+      SIGN_IN_ALREADY_IN_PROGRESS: `Přihlášení se stále dokončuje. Chvíli počkejte a zkuste to znovu.`,
+      UPDATE_REQUIRED: `Tato hra se aktualizuje. Můžete hrát po dokončení aktualizace.`
+    },
+    byCodeOnMac: {
+      INSTALL_DRIVE_CORRUPT: `Jednotka, na které je tato hra nainstalována, vykazuje chyby. Opravte ji pomocí První pomoci v aplikaci Disková utilita v systému macOS nebo hru nainstalujte na jiný disk.`
+    },
+    byCodeOnWindows: {
+      FILES_STAY_DAMAGED: `Některé soubory této hry byly i po několika opětovných staženích stále poškozené. To obvykle znamená, že je mění něco v tomto počítači. Spusťte Diagnostiku paměti Windows, zkontrolujte antivirový program nebo nainstalujte hru na jiný disk.`,
+      INSTALL_DRIVE_CORRUPT: `Jednotka, na které je tato hra nainstalována, vykazuje chyby. Opravte ji pomocí nástroje Windows Check Disk, nebo hru nainstalujte na jiný disk.`
+    },
+    byStage: {
+      credential_rejected: `Vaše přihlášení bylo zamítnuto. Přihlaste se prosím znovu.`,
+      forbidden: `Váš účet nemá přístup k tomu.`,
+      not_authenticated: `K tomu se musíte přihlásit.`,
+      refresh_transient: `Nemohli jsme se spojit s vaším Epic účtem. Zkontrolujte připojení a zkuste to znovu.`,
+      session_cap_reached: `Váš účet má právě teď příliš mnoho aktivních relací. Zkuste to znovu za několik minut.`,
+      session_expired: `Vaše relace vypršela. Přihlaste se prosím znovu.`,
+      user_cancelled: `Přihlášení bylo zrušeno.`
+    },
+    navFailure: {
+      body: `Zkontrolujte své internetové připojení a znovu načtěte stránku.`,
+      reload: `Obnovit`,
+      reloading: `Obnovuje se`,
+      title: `Nepodařilo se načíst tuto stránku`
+    },
+    unknown: `Došlo k\xA0chybě. Zkuste to prosím znovu.`
+  },
+  w = e({
+    default: () => T
+  }),
+  T = {
+    accept: `Přijmout`,
+    accepting: `Přijímá se…`,
+    dismiss: `Zrušit`,
+    intro: `Zkontrolujte a přijměte níže uvedenou smlouvu pro pokračování.`,
+    placeholder: `Úplné znění smlouvy je k dispozici na webových stránkách Epic Games. Pokračováním souhlasíte s jejími podmínkami.`,
+    readAndAgree: `Potvrzuji přečtení licenční smlouvy s\xA0koncovým uživatelem a\xA0souhlasím s\xA0ní`,
+    title: `Licenční ujednání s koncovým uživatelem (EULA)`
+  },
+  E = e({
+    default: () => D
+  }),
+  D = {
+    badge: {
+      aria: `Spravuje {{store}}. Aktualizace nespravuje Epic Games.`
+    },
+    filters: {
+      source: `Zdroj`
+    },
+    launch: {
+      failed: `Nepodařilo se předat tuto hru {{store}}. Otevřete {{store}} a spusťte ji odtud.`
+    },
+    metadata: {
+      attribution: `Metadata poskytuje IGDB.com`
+    },
+    settings: {
+      description: `Zobrazit nainstalované hry z platformy {{store}} ve vaší knihovně`,
+      error: {
+        generic: `Nepodařilo se nám dokončit hledání her z platformy {{store}}. Zkuste to znovu.`,
+        internal: `Při hledání her z platformy {{store}} došlo k chybě, takže nebylo nic přidáno.`,
+        permissionDenied: `Nemáme oprávnění číst záznamy {{store}}, takže nic nebylo přidáno.`,
+        recordsUnreadable: `Nepodařilo se nám přečíst záznamy {{store}}, a nic nebylo přidáno. Zkuste to znovu později.`
+      },
+      result: {
+        found_one: `Nalezena {{count}} hra.`,
+        found_other: `Počet nalezených her: {{count}}.`,
+        found_zero: `Nebyly nalezeny žádné hry.`
+      },
+      storesDisclaimer: `Epic only scans supported {{stores}} game folders. Changes update automatically, and launching a game also opens its {{storesOr}} launcher.`,
+      storesDisclaimerTitle: `{{stores}} game folders`,
+      title: `Zobrazit hry z platformy {{store}}`
+    },
+    unavailable: {
+      note: `Spravovat v {{store}}`,
+      tooltip: `{{store}} tuto hru nainstaloval a spravuje ji. Otevřete {{store}}, abyste ji mohli nainstalovat, aktualizovat nebo opravit.`
+    }
+  },
+  ee = e({
+    default: () => O
+  }),
+  O = {
+    addToProject: {
+      cancel: `Zrušit`,
+      createProject: {
+        create: `Vytvořit projekt`,
+        creating: `Vytváření…`,
+        title: `Vytvořit projekt`
+      },
+      deploy: `Přidat do projektu`,
+      deploying: `Probíhá přidávání…`,
+      engineInstall: `Instalace`,
+      engineRow: `Unreal Engine {{version}}`,
+      engineUnknown: `Engine neznámý`,
+      engineVersion: `UE {{version}}`,
+      filterAriaLabel: `Filtrovat projekty`,
+      filterPlaceholder: `Filtrovat projekty`,
+      incompatibleNote: `Verze enginu tohoto projektu nemusí být kompatibilní – načtení assetu by mohlo selhat.`,
+      loading: `Hledám kompatibilní cíle…`,
+      location: {
+        change: `Změnit`,
+        createIn: `Vytvořit nový projekt v`,
+        defaultUnknown: `Výchozí složka projektů Unreal`,
+        pickFailed: `Nepodařilo se otevřít výběr složky. Zkuste to znovu.`
+      },
+      noEngines: `Není nainstalován žádný kompatibilní Unreal Engine`,
+      noEnginesHint: `Nainstalujte kompatibilní verzi Unreal Engine a zkuste to znovu.`,
+      noMatches: `Žádné cíle neodpovídají „{{query}}“`,
+      noProjects: `Nebyly nalezeny žádné projekty Unreal Engine`,
+      noProjectsHint: `Otevřete projekt v Unreal Engine a poté to zkuste znovu.`,
+      noneCompatible: `Žádný z vašich cílů neodpovídá verzím enginu tohoto assetu. Můžete to stále přidat níže.`,
+      notListed: `Nenašli jste svůj projekt?`,
+      plugin: {
+        buildsUnknown: `Nelze určit, které verze Unreal Engine tento plugin podporuje. Znovu to otevřete ze záložky Fab a zkuste to znovu.`,
+        engineSecondary: `Instalace · {{compat}}`,
+        install: `Nainstalovat`,
+        noTargets: `Není kam tento plugin nainstalovat`,
+        noTargetsHint: `Tento plugin se instaluje do verze Unreal Engine nainstalované spouštěčem. Nainstalujte jednu ze záložky Unreal Engine a poté to zkuste znovu.`,
+        projectEngineUnknown: `Nelze určit verzi enginu tohoto projektu. Tento projekt neuvádí, jakou verzi Unreal Enginu používá, takže nelze zjistit, jakou sestavu tohoto pluginu stáhnout. Nainstalujte plugin namísto toho do enginu a poté jej ručně zkopírujte do svého projektu.`,
+        projectEngineUnsupported: `Tento plugin neobsahuje sestavení pro Unreal Engine {{version}}. Vyberte projekt s podporovanou verzí enginu, nebo nainstalujte plugin přímo do enginu.`,
+        resume: `Pokračovat`,
+        starting: `Začíná…`,
+        status: {
+          absent: `Nainstalovat`,
+          elsewhere: `Nainstalováno v\xA0{{engine}}`,
+          elsewhereUnknown: `Nainstalováno v jiném enginu`,
+          incomplete: `Pokračovat`,
+          installed: `Nainstalováno`
+        },
+        title: `Nainstalovat plugin`
+      },
+      sort: {
+        alphabetical: `Podle abecedy`,
+        ariaLabel: `Seřadit projekty`,
+        label: `Seřadit`,
+        modified: `Naposledy upraveno`,
+        version: `Verze`
+      },
+      status: {
+        compatible: `Kompatibilní`,
+        engineNotFound: `Engine nenalezen`,
+        incompatible: `Nekompatibilní`,
+        lenient: `Může fungovat`
+      },
+      title: `Přidat do projektu`,
+      toasts: {
+        added: `Přidáno do {{name}}`,
+        failed: `Nepodařilo se přidat do projektu`
+      }
+    },
+    downloadError: {
+      expired: `Platnost tohoto odkazu ke stažení z Fab vypršela. Znovu otevřete položku ze záložky Fab, abyste si ji stáhli znovu.`,
+      failed: `Stahování z Fab se nezdařilo. Zkuste to znovu z karty Fab.`
+    },
+    export: {
+      bulkNone: `Nepodařilo se exportovat do {{app}}`,
+      bulkSummary: `Exportováno {{ok}} z {{total}} do {{app}}`,
+      error: `Nepodařilo se exportovat do {{app}}`,
+      genericTarget: `vaše aplikace`,
+      success: `Exportováno do {{app}}`,
+      warning: `Exportováno do {{app}} s upozorněními`
+    },
+    reveal: {
+      onDisk: `Zobrazit na disku`
+    }
+  },
+  k = e({
+    default: () => A
+  }),
+  A = {
+    cancel: `Zrušit`,
+    consent: `The information you include is sent to Epic`,
+    description: {
+      charCount: `{{current}} / {{max}}`,
+      charCountAria: `{{current}} z {{max}} použitých znaků`,
+      label: `Sdělte nám, co si myslíte`,
+      placeholder: `Nahlásit chybu, požádat o funkci nebo se podělit o nápad. Čím více podrobností poskytnete, tím lépe.`
+    },
+    error: {
+      title: `Nepodařilo se odeslat vaši zpětnou vazbu`
+    },
+    history: {
+      copyFailed: `Nepodařilo se kopírovat. Váš kód je {{code}}.`,
+      emptyDescription: `Vaše zpětná vazba se zobrazí zde po jejím odeslání`,
+      emptyTitle: `Zatím žádná zpětná vazba`,
+      help: `Nedávné kódy jsou uloženy na tomto zařízení.`,
+      loadFailed: `Nepodařilo se načíst vaši historii zpětné vazby.`,
+      settingLabel: `Historie zpětné vazby`,
+      title: `Historie zpětné vazby`
+    },
+    modalTitle: `Odeslat zpětnou vazbu`,
+    personalDataNotice: `Prosíme, nezahrnujte osobní údaje, jako je vaše jméno, adresa nebo platební údaje, do své zpětné vazby nebo snímku obrazovky.`,
+    screenshot: {
+      attach: `Připojit snímek obrazovky`,
+      change: `Změnit snímek obrazovky`,
+      dragHint: `or drag one here`,
+      dropOverlay: `Drop screenshot to attach`,
+      pasteFailed: `Nepodařilo se načíst ten obrázek. Zkuste ho připojit místo toho.`,
+      pastedName: `Vložený snímek obrazovky`,
+      remove: `Odstranit snímek obrazovky`,
+      removeShort: `Odebrat`,
+      tooLarge: `Obrázek je příliš velký. Zkuste menší.`
+    },
+    submit: `Odeslat`,
+    submitting: `Odesílání…`,
+    submittingHelp: `Může to chvíli trvat.`,
+    success: {
+      body: `Jste v kontaktu s podporou Epic Games? Dejte jim tento kód. Pokud ne, je to vše.`,
+      copied: `Zkopírováno`,
+      copy: `Zkopírovat kód`,
+      done: `Hotovo`,
+      title: `Díky za zpětnou vazbu`
+    },
+    uploadLogs: {
+      label: `Nahrát logy`
+    }
+  },
+  j = e({
+    default: () => M
+  }),
+  M = {
+    removeV1: {
+      blocked: {
+        downloadInProgress: `Stahování nebo oprava ve staré verzi Epic Games Launcher se stále zastavuje. Počkejte chvíli a\xA0poté znovu vyberte {{label}}.`,
+        notMovedWarning: `Hry a enginy ze starého launcheru ještě nebyly přesunuty do nového launcheru. Pokud teď starý launcher odinstalujete jiným způsobem, odinstalují se i\xA0hry a enginy.`,
+        processRunning: `Právě běží {{title}} (proces {{process}}). Instalace proběhla pomocí starého Epic Games Launcheru. Zavřete spuštěný program a pak znovu vyberte možnost {{label}}.`,
+        v1NotClosed: `Starý Epic Games Launcher se nepodařilo zavřít. Zavřete ho ručně, pak znovu vyberte {{label}}.`
+      },
+      intro: `Pokud chcete používat nový Epic Games Launcher, musíte odinstalovat ten starý.`,
+      notice: {
+        couldNotStart: {
+          body: `Starý Epic Games Launcher je stále nainstalován. Můžete jej odinstalovat v nastavení Windows.`,
+          title: `Nepodařilo se zahájit odinstalaci`
+        },
+        dismiss: `Rozumím`,
+        elevationDeclined: {
+          body: `V\xA0dialogovém okně systému Windows nebylo uděleno oprávnění, takže starý Epic Games Launcher je stále nainstalován.`,
+          title: `Starý launcher nebyl odstraněn`
+        },
+        keptToProtectGames: {
+          message: `Některé nainstalované hry se nepodařilo přesunout do nového launcheru, takže starý Epic Games Launcher nebyl odebrán.`,
+          title: `Starý launcher byl zachován z důvodu ochrany vašich her`,
+          warning: `Jeho ruční odinstalace také odinstaluje všechny hry, které stále spravuje.`
+        },
+        notInstalled: {
+          body: `Starý Epic Games Launcher již není nainstalován na tomto PC.`,
+          title: `Starý launcher byl již odstraněn`
+        },
+        notNow: `Nyní ne`,
+        notRemoved: {
+          body: `Starý Epic Games Launcher je stále nainstalován.`,
+          title: `Starý launcher nebyl odstraněn`
+        },
+        outOfTries: {
+          body: `Nepodařilo se nám odstranit starý Epic Games Launcher a už se nebudeme znovu ptát.`,
+          title: `Starý launcher je stále nainstalován`
+        },
+        removed: {
+          body: `Starý Epic Games Launcher byl odstraněn. Vaše nainstalované hry jsou stále ve vašem zařízení a nyní jsou k dispozici v novém launcheru.`,
+          dismiss: `Pokračovat`,
+          title: `Migrace dokončena`
+        },
+        removedPendingRestart: {
+          body: `Starý Epic Games Launcher byl odinstalován, ale k dokončení odstranění jeho souborů je nutné restartovat systém Windows.`,
+          title: `Restartováním dokončíte odstranění starého launcheru`
+        },
+        showInFinder: `Zobrazit ve Finderu`,
+        trashNotRemoved: {
+          body: `Starý Epic Games Launcher je stále nainstalován.`,
+          detail: `Můžete jej také odstranit ručně pomocí Finderu.`,
+          quitFirst: `Pokud je spuštěný, ukončete ho a\xA0poté vyberte {{button}}.`,
+          title: `Nepodařilo se odstranit starý launcher`
+        },
+        trashOutOfTries: {
+          body: `Nepodařilo se nám odebrat starý Epic Games Launcher a znovu se již ptát nebudeme.`,
+          detail: `Můžete jej sami odebrat přesunutím ze\xA0složky Aplikace do Koše.`,
+          title: `Starý launcher je stále nainstalován`
+        },
+        trashPermissionDenied: {
+          body: `Vyberte Zobrazit ve Finderu a poté přesuňte starý Epic Games Launcher do koše. macOS vás může požádat o heslo.`,
+          title: `Dokončete odstranění starého launcheru`
+        },
+        tryAgain: `Zkusit znovu`,
+        v1NotClosed: {
+          body: `Starý Epic Games Launcher se nepodařilo zavřít. Zavřete jej ručně a poté zkuste odinstalaci znovu.`,
+          title: `Zavřete starý launcher`
+        },
+        windowsSettings: `Můžete jej odinstalovat v nastavení Windows.`
+      },
+      points: {
+        closeV1: `Pokud je starý Epic Games Launcher otevřený, bude zavřen.`,
+        games: `Vaše nainstalované hry zůstanou na vašem disku.`,
+        importGames: `Nainstalované hry se nejprve načtou do nového launcheru.`,
+        permission: `Windows vás může požádat o svolení.`,
+        relaunch: `Nový launcher se během odstraňování zavře a znovu otevře. Malé okno zobrazí průběh.`,
+        trash: `Starý Epic Games Launcher bude odinstalován.`
+      },
+      pointsLead: `Při odinstalaci:`,
+      progressTitle: `Odinstalace staré verze Epic Games Launcheru`,
+      remove: `Odinstalovat`,
+      step: {
+        closingV1: `Zavírá se starý Epic Games Launcher`,
+        handedOff: `Zavírání launcheru`,
+        importing: `Přidávání vašich nainstalovaných her`,
+        removing: `Spouštění odinstalace`,
+        removingTrash: `Přesouvání starého launcheru do koše`
+      },
+      stepHint: {
+        closingV1: `Může to chvilku trvat`,
+        handedOff: `Znovu se otevře po dokončení odinstalace`,
+        importing: `Může to trvat několik minut`,
+        removing: `Zabere to jen chvilku`
+      },
+      title: `Odinstalujte starý Epic Games Launcher`
+    },
+    welcome: {
+      body: `Rychlejší výkon, plynulejší navigace a přepracovaný zážitek z hraní a tvoření.`,
+      getStarted: `Začít`,
+      step: {
+        checking: `Probíhá kontrola vašeho předchozího launcheru`,
+        importing: `Přidávání vašich nainstalovaných her`,
+        migrating: `Přenesení vašeho nastavení a přihlášení`
+      },
+      stepHint: {
+        importing: `Může to trvat několik minut`,
+        migrating: `Může to chvilku trvat`
+      },
+      title: `Epic Games Launcher se vyvinul`
+    }
+  },
+  N = e({
+    default: () => P
+  }),
+  P = {
+    actions: {
+      addToCollection: `Přidat do kolekce`,
+      addToFavorites: `Přidat k\xA0oblíbeným`,
+      apply: `Použít`,
+      applyChanges: `Použít změny`,
+      browse: `Procházet`,
+      browseStore: `Procházet obchod`,
+      cancelDownload: `Zrušit stahování`,
+      cancelMove: `Zrušit přesun`,
+      cancelRepair: `Zrušit opravu`,
+      cancelVerify: `Zrušit ověření`,
+      create: `Vytvořit`,
+      createNewCollection: `Vytvořit novou kolekci`,
+      exploreAddons: `Prozkoumejte doplňky`,
+      gameAchievements: `Herní achievementy`,
+      goToStorePage: `Přejít na stránku obchodu`,
+      hideFromLibrary: `Skrýt z knihovny`,
+      install: `Nainstalovat`,
+      launch: `Spustit`,
+      manage: `Spravovat`,
+      manageAddons: `Spravovat doplňky`,
+      move: `Přesunout`,
+      moveToTopOfQueue: `Posunout na začátek fronty`,
+      openInstallLocation: `Otevřít umístění instalace`,
+      options: `Možnosti`,
+      pause: `Pozastavit`,
+      pauseWhileDriveNotRespondingAria: `Čeká se na instalační disk, pozastavit stahování`,
+      pauseWhileWaitingForDiskSpaceAria: `Čeká se na místo na disku, pozastavit stahování`,
+      pauseWhileWaitingForNetworkAria: `Čeká se na síť, pozastavit stahování`,
+      play: `Hrát`,
+      refreshBuildCatalogInfo: `Obnovit informace`,
+      removeFromFavorites: `Odebrat z\xA0oblíbených`,
+      repair: `Opravit`,
+      resume: `Pokračovat`,
+      seeAvailableAddons: `Zobrazit dostupné doplňky`,
+      showFortniteLogs: `Zobrazit protokoly Fortnite`,
+      unhide: `Zobrazit`,
+      uninstall: `Odinstalovat`,
+      update: `Aktualizace`,
+      verify: `Ověřit`,
+      view: `Zobrazit`
+    },
+    addons: {
+      availabilityAndPresence: `{{availability}} · {{presence}}`,
+      calculating: `Výpočet...`,
+      empty: `Pro tuto hru nejsou k dispozici žádné doplňky.`,
+      notOnThisPlatform: `Nedostupné na této platformě`,
+      onDisk: `Nainstalováno`,
+      sizeUnavailable: `Velikost není k dispozici`,
+      title: `Spravovat doplňky: {{title}}`,
+      toInstall: `{count, plural, one {# add-on to install} other {# add-ons to install}}`,
+      toUninstall: `{count, plural, one {# add-on to uninstall} other {# add-ons to uninstall}}`,
+      toggle: `Přepnout {{title}}`,
+      viewHint: `Nainstalujte tuto hru, abyste mohli přidávat nebo odebírat její doplňky.`,
+      viewTitle: `Dostupné doplňky: {{title}}`,
+      wantedNotOnDisk: `Vybráno, nenainstalováno`
+    },
+    cabinedLaunchGate: {
+      launchCta: `Spustit`,
+      messageOne: `Vzhledem k\xA0vašemu věku jsou některé funkce nedostupné, dokud vám rodič nebo opatrovník nedá svolení k\xA0jejich používání.`,
+      messageTwo: `Při spouštění tohoto obsahu může dojít k\xA0chybě.`,
+      requestPermissionCta: `Požádat o svolení`,
+      title: `Požádejte svého rodiče nebo zákonného zástupce o svolení`
+    },
+    card: {
+      addToFavoritesAria: `Přidat {{title}} k oblíbeným`,
+      downloadDriveNotRespondingAria: `Stahování {{title}} čeká na instalační disk`,
+      downloadProgressAria: `Průběh stahování: {{title}}`,
+      downloadWaitingForDiskSpaceAria: `Stahování {{title}} čeká na místo na disku`,
+      downloadWaitingForNetworkAria: `Stahování {{title}} čeká na připojení k síti`,
+      hiddenBadge: `Skryto`,
+      hiddenLabel: `{{title}} - skryt`,
+      optionsAria: `Možnosti: {{title}}`,
+      removeFromFavoritesAria: `Odebrat {{title}} z oblíbených`,
+      sandboxLabel: `{{title}} ({{sandbox}} verze)`
+    },
+    cloudSaves: {
+      conflict: {
+        cancel: `Zrušit spuštění`,
+        cloud: `V cloudu`,
+        cloudConsequence: `Nahradí uložené pozice na tomto zařízení. Vaše místní uložené pozice jsou nejprve zálohovány.`,
+        local: `Na tomto zařízení`,
+        localConsequence: `Nahradí vaše cloudové uložené pozice po hraní.`,
+        message: `Uložené pozice na tomto zařízení a uložené pozice v cloudu se neshodují. Vyberte, kterou kopii chcete hrát.`,
+        newer: `Novější`,
+        noSaves: `Žádné uložené pozice`,
+        older: `Starší`,
+        same: `Stejné`,
+        title: `Konflikt synchronizace s cloudem`,
+        unknownDate: `Poslední změna neznámá`,
+        useCloud: `Použijte uložené pozice v cloudu`,
+        useLocal: `Použijte místní uložení`
+      },
+      exitConflict: {
+        later: `Rozhodnout se později`,
+        localConsequence: `Nahradí vaše uložené pozice v cloudu.`,
+        message: `Jiné zařízení provedlo během této relace uložení do cloudu, proto se vaše uložení nenahrála. Vyberte, kterou kopii si ponecháte.`,
+        title: `Uložení v cloudu se změnila během hraní`,
+        useCloud: `Použijte uložené pozice v cloudu`,
+        useLocal: `Ponechat uložené pozice tohoto zařízení`
+      },
+      pullFailed: {
+        cancel: `Zrušit spuštění`,
+        message: `Vaše cloudová uložení se nepodařilo stáhnout. Zkuste to znovu, nebo použijte uložené pozice z tohoto zařízení.`,
+        playAnyway: `Přesto hrát`,
+        remember: `Remember my choice for this game`,
+        retry: `Zkusit znovu`,
+        title: `Nepodařilo se synchronizovat vaše uložené pozice`
+      },
+      status: {
+        error: `Synchronizace uložení se nezdařila`,
+        errorDetail: `Synchronizace ukládání se nezdařila. Budeme to zkoušet dál.`,
+        syncing: `Synchronizace ukládání`
+      },
+      syncConflict: {
+        cancel: `Zrušit`,
+        localConsequence: `Ponechá uložené pozice na tomto zařízení. Nic není staženo.`,
+        message: `Uložené pozice na tomto zařízení a uložené pozice v cloudu se neshodují. Vyberte, kterou kopii si ponecháte.`,
+        title: `Vaše uložení se neshodují`,
+        useLocal: `Ponechat uložené pozice tohoto zařízení`
+      }
+    },
+    contextMenu: {
+      copyVersion: `Zkopírovat verzi`,
+      gameActions: `Herní akce`,
+      version: `Verze`,
+      versionCopied: `Verze zkopírována`,
+      viewDebugInfo: `Zobrazit informace o ladění`
+    },
+    failure: {
+      componentListUnavailableAddon: `Nepodařilo se načíst možnosti instalace pro {{addon}}.  Zkontrolujte připojení a zkuste to znovu.`,
+      dataDriveFull: `The drive with the launcher's data is full. Free up space there, then resume.`,
+      diskFull: `Nedostatek místa na disku. Uvolněte místo a zkuste to znovu.`,
+      driveNotResponding: `Instalační disk přestal odpovídat. Zkontrolujte, zda je připojen a\xA0funguje, a\xA0poté to zkuste znovu.`,
+      filesInUse: `Některé soubory se používají. Zavřete programy, které používají {{title}}, a zkuste to znovu.`,
+      filesInUseEngine: `Zavřete Unreal Editor a cokoli dalšího, co tento engine používá, a poté to zkuste znovu.`,
+      generic: `Došlo k\xA0chybě. Zkuste to znovu, a pokud bude chyba přetrvávat, proveďte odinstalaci a opětovnou instalaci.`,
+      importedSelectionUnavailableAddon: `Instalační data předchozího launcheru pro {{addon}} chybí, takže toto stahování nemůže pokračovat.  Odinstalujte {{addon}} a nainstalujte jej znovu.`,
+      launcherDataAccessDenied: `The launcher can't write to its own data folder, so it couldn't record this install. Check that folder's permissions, then try again.`,
+      launcherDataWriteFailed: `The launcher couldn't save its install records to its own data folder.`,
+      location: `Launcher nemůže zapisovat do instalačního umístění. Znovu připojte disk nebo zkontrolujte oprávnění ke složce a poté to zkuste znovu.`,
+      title: `Nedokončeno`
+    },
+    folderPermission: {
+      adminDeleteOrChange: `Tuto složku musí smazat nebo upravit správce.`,
+      adminNeeded: `Pokud oprávnění složky nelze změnit, musí ji smazat správce.`,
+      bodyChange: `Launcher nemá oprávnění měnit soubory ve složce této hry, protože je pouze pro čtení nebo chráněná.`,
+      bodyDelete: `Launcher nemá oprávnění smazat složku této hry, protože je pouze pro čtení nebo chráněná.`,
+      details: `Detaily`,
+      failed: `Oprávnění složky se nepodařilo změnit.`,
+      fix: `Opravit oprávnění`,
+      fixedTryAgain: `Oprávnění ke složce byla opravena. Zkuste to znovu.`,
+      refused: {
+        driveRoot: `The launcher doesn't change permissions on a whole drive.`,
+        linkInPath: `This folder contains something the launcher can't safely change permissions on, such as a link, a file it can't inspect or a folder your account owns, so its permissions weren't changed.`,
+        networkFolder: `The launcher doesn't change permissions on a folder on another computer or a network drive.`,
+        noInstallRecord: `Toto není složka, do které launcher nainstaloval hru, takže její oprávnění nebyla změněna.`,
+        systemFolder: `The launcher doesn't change permissions on a Windows system folder.`
+      },
+      title: `Složka je pouze pro čtení nebo chráněná`,
+      windowsWillAsk: `Windows will ask you to allow "icacls", a Windows tool from Microsoft, to change this folder's permissions.`,
+      working: `Mění se oprávnění složky…`
+    },
+    fortniteEacWarning: {
+      continueAnyway: `Přesto pokračovat`,
+      intro: `Fortnite uses Easy Anti-Cheat, which requires that your computer be configured in a particular way. Please review the <guide>Easy Anti-Cheat setup guide for Linux</guide> and apply any changes described within.`,
+      outro: `If you continue anyway, Fortnite might not launch successfully.`,
+      pressAgain: `Okay. Press the button for {{title}} again to continue.`,
+      title: `Additional setup required`
+    },
+    fortniteLinuxUnavailable: {
+      body: `Na systému Linux momentálně nelze instalovat ani hrát Fortnite, jeho doplňky ani Unreal Editor pro Fortnite.`,
+      learnMore: `Zjistit více`,
+      onDisk: `Chcete-li uvolnit místo na disku, můžete hru odinstalovat.`,
+      title: `Fortnite ještě není k dispozici pro Linux`
+    },
+    installDialog: {
+      addonRequiresBase: `{{addon}} je součástí {{game}}, takže {{game}} se také nainstaluje. Níže uvedené umístění a součty pokrývají obojí.`,
+      addonsChooseHint: `Vyberte, které doplňky chcete nainstalovat s touto hrou`,
+      addonsLoading: `Načítání doplňků…`,
+      addonsSelectAll: `Vybrat vše`,
+      addonsTitle: `Doplňky`,
+      alreadyInstalledOrInstalling: `Tato verze je již nainstalována nebo se instaluje.`,
+      calculating: `Výpočet...`,
+      createShortcut: `Vytvořit zástupce na plochu`,
+      downloadInfoError: `Nepodařilo se načíst informace o stahování. Zkuste to znovu později.`,
+      downloadSize: `Velikost ke stažení:`,
+      installLocation: `Umístění instalace`,
+      locationNotWritable: `Nelze nainstalovat do této složky, protože je pouze pro čtení nebo chráněná. Zvolte jinou složku.`,
+      locationTooLong: `Tato složka je pro některé z těchto souborů příliš hluboká. Cesty o délce {{limit}} znaků a více mohou po instalaci způsobit selhání předpokladů a nástrojů. Zvolte složku s kratší cestou.`,
+      locationUnavailable: `Toto umístění není dostupné. Znovu připojte disk nebo zvolte jinou složku.`,
+      notEnoughSpace: `Nedostatek místa na disku. Vyžaduje {{required}}, k dispozici je {{available}}.`,
+      optionsTitle: `Možnosti instalace`,
+      requiredSpace: `Požadované místo`,
+      requiredTag: `Povinné`,
+      tightSpace: `Pouze {{available}} volného místa — instalace využije většinu dostupného místa.`,
+      title: `Nainstalovat {{title}}`,
+      titleWithAddon: `Nainstalovat {{addon}} a {{title}}`,
+      unavailable: `Nedostupné`
+    },
+    installDrivePrompt: {
+      continue: `Pokračovat`,
+      driveFree: `{{size}} volného místa`,
+      driveLabel: `{{name}} ({{drive}})`,
+      message: `Na disku {{drive}} potřebujete {{required}} volného místa pro instalaci hry {{title}}, ale k dispozici je jen {{free}}. Našli jsme ve vašem zařízení další disky, které mají dostatek místa. Zvolte jednu z\xA0možností a\xA0pokračujte.`,
+      noSpaceMessage: `Žádný z\xA0vašich disků nemá {{required}} volného místa potřebného k\xA0instalaci. Uvolněte místo a zkuste instalaci provést znovu.`,
+      notNow: `Teď ne`,
+      requiredSpace: `Potřebné volné místo: {{size}}`,
+      title: `Zvolte, kam chcete {{title}} nainstalovat`
+    },
+    launchAuthUnavailable: {
+      body: `The launcher couldn't connect to Epic to sign you in to {{title}}. Check your internet connection and try again, or play offline. Some games don't work offline.`,
+      cancel: `Zrušit spuštění`,
+      playOffline: `Play offline`,
+      remember: `Remember my choice for this game`,
+      signIn: `Přihlásit se`,
+      signedOutBody: `Vaše relace vypršela. Přihlaste se znovu ke svému účtu Epic Games a spusťte {{title}}.`,
+      signedOutTitle: `Přihlaste se znovu a hrajte`,
+      title: `Nelze se připojit k serverům Epic`,
+      tryAgain: `Zkusit znovu`
+    },
+    manageDialog: {
+      additionalCommandLineArguments: `Další argumenty příkazového řádku`,
+      additionalCommandLineArgumentsDescription: `Předat vlastní argumenty při spuštění této hry`,
+      autoUpdate: `Automatická aktualizace`,
+      autoUpdateDescription: `Automaticky stahovat aktualizace, pokud jsou k dispozici`,
+      changeComponentsDisabledRunning: `Zavřete hru před změnou jejích komponent`,
+      cloudSaves: `Uložené pozice v\xA0cloudu`,
+      cloudSavesDescription: `Synchronizujte uložené pozice této hry s vaším účtem Epic`,
+      commandLineArguments: `Argumenty příkazového řádku`,
+      createDesktopShortcut: `Vytvořit zástupce na plochu`,
+      createDesktopShortcutDescription: `Přidejte zástupce na plochu pro rychlý přístup`,
+      createDesktopShortcutResult: {
+        created: `Zástupce byl přidán na plochu.`,
+        failed: `Nepodařilo se vytvořit zástupce. Zkuste to znovu později.`,
+        owed: `Zástupce bude po dokončení instalace přidán na plochu.`
+      },
+      enableLaunchOptions: `Povolit možnosti spuštění`,
+      installSize: `Velikost instalace`,
+      installSizeUpdating: `(Probíhá aktualizace…)`,
+      installationDetails: `Podrobnosti instalace`,
+      installedComponents: `Nainstalované komponenty`,
+      installedComponentsChecking: `Probíhá kontrola volitelných komponent…`,
+      installedComponentsDescription: `Zvolte, které volitelné části jsou nainstalovány`,
+      installedComponentsNone: `Tato hra nemá žádné volitelné komponenty`,
+      installedComponentsRemovalWarning: `Vypnuté komponenty budou po potvrzení odstraněny z tohoto počítače.`,
+      installedComponentsUnavailable: `Nepodařilo se zkontrolovat volitelné komponenty`,
+      launchArgsPlaceholder: `např. -windowed -ResX=1920 -ResY=1080`,
+      launchArgsReservedError: `Argumenty začínající na -eglv2 jsou rezervovány launcherem a nelze je zde nastavit. Odstraňte jej pro uložení spouštěcích argumentů — ostatní nastavení na této obrazovce se přesto uloží.`,
+      launchOptions: `Možnosti spuštění`,
+      moveDisabledRunning: `Zavřete hru před jejím přesunutím`,
+      openInstallLocationResult: {
+        failed: `Nepodařilo se otevřít instalační složku. Zkuste to znovu později.`,
+        notFound: `Instalační složka zatím není v tomto počítači.`
+      },
+      openSaveFolderAction: `Otevřít složku`,
+      openSaveFolderResult: {
+        failed: `Nepodařilo se otevřít složku pro ukládání. Zkuste to znovu později.`,
+        noSaves: `Tato hra zatím nic neuložila na tomto počítači.`
+      },
+      priorityDownloads: `Prioritní stahování`,
+      priorityDownloadsDescription: `Upřednostněte stahování této hry před ostatními hrami`,
+      rememberedLaunchChoice: `Remembered offline choices`,
+      rememberedLaunchChoiceDescription: `Starts without asking when saves can't sync or Epic's servers can't be reached`,
+      rememberedLaunchChoiceReset: `Resetovat`,
+      syncSavesBusy: `Zavřete hru a počkejte, až se dokončí její stažení`,
+      syncSavesNowAction: `Synchronizovat nyní`,
+      syncSavesResult: {
+        failed: `Nepodařilo se stáhnout vaše uložené pozice. Zkuste to znovu později.`,
+        offline: `Jste offline. Zkuste to znovu, až budete opět online.`,
+        pulled: `Staženy vaše cloudové uložené pozice.`,
+        unavailable: `Ukládání do cloudu je pro tuto hru vypnuto.`,
+        upToDate: `Vaše uložené pozice jsou aktuální.`
+      },
+      uninstallDisabledRunning: `Zavřete hru před odinstalací`,
+      verifyDisabledRunning: `Zavřete hru před ověřením souborů`,
+      verifyFiles: `Ověřit soubory`,
+      verifyFilesDescription: `Zkontrolujte herní soubory kvůli poškození a v případě potřeby je znovu stáhněte`
+    },
+    moveDialog: {
+      checking: `Ověřování…`,
+      confirmCta: `Přesunout`,
+      currentLocation: `Aktuální umístění`,
+      includesAddons: `{count, plural, one {Includes # add-on, which moves with it} other {Includes # add-ons, which move with them}}`,
+      newLocation: `Nové umístění`,
+      newLocationPlaceholder: `Vybrat složku`,
+      problem: {
+        addOn: `Doplňky se přesouvají společně se svou hrou. Místo toho přesuňte hru.`,
+        anotherMove: `Přesouvá se jiná hra. Po dokončení to zkuste znovu.`,
+        busy: `Nejprve dokončete nebo zrušte stahování, aktualizaci či ověřování u {{title}}.`,
+        driveCannotRunPrograms: `Nastavení tohoto disku neumožňuje spouštět programy, takže by z něj {{title}} nešlo spustit. Vyberte jiný disk.`,
+        driveUnavailable: `Tento disk není připojen.`,
+        folderNotEmpty: `Tato složka již obsahuje složku {{folder}}, ve které jsou soubory.`,
+        insideAnotherGame: `Tato složka je součástí instalace jiné hry. Zvolte jinou.`,
+        insideCurrentFolder: `Tato složka se nachází uvnitř aktuální složky {{title}}.`,
+        invalidFolder: `Zvolte úplnou cestu ke složce.`,
+        notEnoughSpace: `Ve vybrané složce není dostatek místa`,
+        notInstalled: `Položka {{title}} není zcela nainstalovaná, takže ji nelze přesunout.`,
+        notMovable: `Tuto položku nelze přesunout.`,
+        notWritable: `Tato složka je chráněná nebo pouze pro čtení. Zvolte jinou.`,
+        restartNeeded: `Přesun nebyl dokončen. Pro dokončení restartujte launcher a zkuste to znovu.`,
+        running: `Chcete-li provést přesun, zavřete {{title}}.`,
+        sameFolder: `{{title}} se v této složce již nachází.`
+      },
+      sizeLine: `Velikost instalace: {{size}}`,
+      title: `Přesunout {{title}}`
+    },
+    note: {
+      preloadOpensOn: `Předběžné stažení začíná {{date}}`,
+      preloadOpensOnDate: `Předběžné stažení začíná {{date}}`,
+      releasesOn: `Vydání {{date}}`,
+      updateNeedsAttention: `Složka je pouze pro čtení nebo chráněná`,
+      updateNeedsAttentionAria: `Aktualizace. {{note}}`,
+      updatePreloaded: `Aktualizace předběžně stažena`
+    },
+    prereqFailure: {
+      launchAnyway: `Přesto spustit`,
+      tryAgain: `Zkusit znovu`
+    },
+    protonRuntimeGate: {
+      downloadCta: `Nainstalovat a hrát`,
+      downloading: `Stahování {{downloaded}} / {{total}}`,
+      installFailed: `Nepodařilo se dokončit nastavení. Zkontrolujte připojení a zkuste to znovu.`,
+      phase: {
+        downloading: `Stahování`,
+        extracting: `Rozbalování souborů`,
+        verifying: `Ověřování stahování`
+      },
+      progressLabel: `Průběh instalace požadovaných součástí`,
+      retryCta: `Zkusit znovu`,
+      setupMessage: `Pro hraní her pro Windows na Linuxu je třeba nainstalovat několik dalších komponent. Jedná se o jednorázové nastavení a každá hra pro Windows, kterou pak budete hrát, ho využije.`,
+      title: `Jednorázové nastavení`
+    },
+    selectiveInstall: {
+      baselineUnknown: `Tato instalace nezaznamenala, jaké komponenty obsahuje. Nelze zobrazit, co je na disku. Níže uvedené velikosti popisují výslednou instalaci, kterou tento výběr vytvoří. Vše, co zde není uvedeno, může být odstraněno.`,
+      componentAria: `{{title}}`,
+      componentsAria: `Nainstalovat komponenty`,
+      diskAdds: `Přidá {{size}} na disk`,
+      diskFrees: `Uvolní {{size}} diskového prostoru`,
+      diskNoChange: `Žádná změna využití disku`,
+      downloadSize: `Velikost ke stažení: {{size}}`,
+      groupExpandAria: `Zobrazit možnosti v {{title}}`,
+      groupRequiredError: `Vyberte alespoň jednu možnost v {{group}}.`,
+      modifyingAria: `Upravuje se {{title}}`,
+      required: `(Vyžadováno)`,
+      requiredAria: `{{title}} (povinné)`,
+      requiredStorage: `Vyžadované místo v\xA0úložišti: {{size}}`
+    },
+    state: {
+      availabilityUnknown: `Dostupnost neznámá`,
+      comingSoon: `Již brzy`,
+      driveNotResponding: `Čekání`,
+      driveNotRespondingAria: `Čeká se na instalační disk`,
+      fixingPermissions: `Oprava oprávnění`,
+      installed: `Nainstalováno`,
+      installing: `Probíhá instalace...`,
+      installingPrereqs: `Probíhá instalace požadovaných součástí`,
+      loading: `Načítání...`,
+      moving: `Přesun`,
+      paused: `Pozastaveno`,
+      preload: `Stáhněte si předběžně`,
+      preloaded: `Předběžně staženo`,
+      preloading: `Probíhá předběžné stažení`,
+      queued: `Ve frontě`,
+      repairing: `Opravování...`,
+      running: `Běží`,
+      signIn: `Přihlásit se`,
+      subscribed: `Aktivní`,
+      unavailable: `Není kompatibilní`,
+      updateAvailable: `Dostupná aktualizace`,
+      updating: `Probíhá aktualizace...`,
+      verifying: `Ověřování...`,
+      waitingForDiskSpace: `Čeká`,
+      waitingForDiskSpaceAria: `Čeká se na místo na disku`,
+      waitingForGameExit: `Čekání na ukončení {{game}}`,
+      waitingForNetwork: `Čeká`,
+      waitingForNetworkAria: `Čekání na síť`
+    },
+    toasts: {
+      addonsApplyFailed: `Nepodařilo se aplikovat vaše změny doplňku pro {{title}}. Vaše volby se nezměnily — zkuste to znovu.`,
+      addonsConfigNotPersisted: `Změny doplňků pro {{title}} byly zahájeny, ale samotný výběr se nepodařilo uložit, takže se příště nemusí zachovat – zkuste je znovu aplikovat.`,
+      addonsDispatchFailed: `Některé doplňky pro {{title}} se nepodařilo zařadit do fronty. Vaše volby byly uloženy – zkuste to znovu.`,
+      addonsDispatched: `Změny doplňků pro {{title}} byly aplikovány. Nové doplňky čekají ve frontě na stránce Stahování.`,
+      addonsPersistedOnly: `Vaše výběry doplňků pro {{title}} byly uloženy, ale nic se nepodařilo zařadit do fronty. Ujistěte se, že instalace {{title}} proběhla, a zkuste to znovu.`,
+      allFilesVerified: `Všechny soubory ověřeny`,
+      alreadyInstalling: `{{title}} se již instaluje nebo je nainstalováno. Zkontrolujte jeho stav na stránce Stahování.`,
+      downloadCancelled: `Stahování zrušeno pro {{title}}`,
+      downloadFailed: `Stažení {{title}} se nezdařilo. Zkontrolujte připojení a zkuste to znovu.`,
+      downloadFailedDataDriveFull: `Couldn't download {{title}}. {{drive}} is full. Free up space, then resume your downloads.`,
+      downloadFailedDataDriveFullAlone: `Couldn't download {{title}}. {{drive}} is full. Free up space, then resume it.`,
+      downloadFailedDiskFull: `Nepodařilo se stáhnout {{title}}. Uvolněte místo a zkuste to znovu.`,
+      downloadFailedLocationUnavailable: `Stažení {{title}} se nezdařilo. Instalační disk již není k dispozici – znovu jej připojte, nebo zvolte jiné umístění a zkuste to znovu.`,
+      downloadFailedWithCause: `{{title}} – stahování se nedokončilo. {{cause}}`,
+      downloadsFailedMany: `{{count}} stažení se nezdařilo. Zkontrolujte připojení a zkuste to znovu.`,
+      fortniteLogsFailed: `Nepodařilo se otevřít složku protokolů Fortnite: {{message}}`,
+      fortniteLogsMissing: `Na tomto počítači nebyla nalezena složka s protokoly Fortnite.`,
+      fortniteLogsWindowsOnly: `Protokoly Fortnite jsou dostupné pouze na Windows.`,
+      installFailed: `{{title}} se nepodařilo nainstalovat: {{message}}`,
+      installFinished: `Instalace {{title}} je dokončena.`,
+      installLocationNotWritable: `Nepodařilo se spustit instalaci {{title}}. Tato složka je pouze pro čtení nebo chráněná. Vyberte jiné umístění a zkuste to znovu.`,
+      installLocationOccupied: `{{title}} nelze nainstalovat na toto místo, protože v této složce je již jiná instalace. Vyberte jiné umístění.`,
+      installLocationUnavailable: `Nepodařilo se spustit instalaci {{title}}. Místo instalace není k dispozici – znovu připojte disk nebo vyberte jinou složku a zkuste to znovu.`,
+      launchAccessDenied: `{{title}} se nepodařilo spustit: přístup k příslušnému programu byl odepřen. Přístup možná blokuje váš antivirový program nebo oprávnění složky hry.`,
+      launchBlockedByAntivirus: `Váš antivir zablokoval spuštění {{title}}.`,
+      launchBlockedByAppControl: `Nástroj Řízení aplikací Windows zablokoval {{title}}. Chcete-li spuštění povolit, otevřete Zabezpečení Windows > Řízení aplikací a prohlížečů, nebo se obraťte na správce své organizace.`,
+      launchBlockedByPolicy: `Titul {{title}} je blokován zásadami nastavenými v tomto počítači. Požádejte správce počítače o\xA0povolení.`,
+      launchCorrupted: `{{title}} nelze spustit. Soubory hry mohou být poškozeny. Zkuste ověřit soubory hry.`,
+      launchCouldNotStart: `{{title}} se nepodařilo spustit.`,
+      launchCouldNotStartCode: `{{title}} se nepodařilo spustit (chyba {{code}}).`,
+      launchFailed: `Nepodařilo se spustit {{title}}: {{message}}`,
+      launchFolderRemoved: `Instalační složka hry {{title}} chybí. Nainstalujte hru znovu a\xA0můžete hrát.`,
+      launchNeedsElevation: `{{title}} vyžaduje ke spuštění oprávnění správce.`,
+      launchNeedsUpdate: `{{title}} se aktualizuje. Spustí se po dokončení aktualizace.`,
+      launchWhenReady: `{{title}} se spustí, jakmile bude vše připraveno`,
+      modifyFailed: `Nepodařilo se změnit komponenty {{title}}: {{message}}`,
+      moveFailed: `Nepodařilo se přesunout {{title}}. Stále se nachází v původní složce.`,
+      moveFailedAccessDenied: `Nepodařilo se přesunout {{title}}: launcher neměl oprávnění k zápisu do této složky. Na Macu zkontrolujte v nastavení systému Soukromí a zabezpečení. Stále se nachází v původní složce.`,
+      moveFailedDriveCannotRunPrograms: `Nepodařilo se přesunout {{title}}: z tohoto disku nelze spouštět soubory. Vyberte jiný disk. Stále se nachází v původní složce.`,
+      moveFailedFilesInUse: `Nepodařilo se přesunout {{title}}: některé soubory jsou otevřené v jiné aplikaci. Zavřete ji a zkuste to znovu.`,
+      moveFailedLinksUnsupported: `Nepodařilo se přesunout {{title}}: formát daného disku nepodporuje odkazy, které hra potřebuje. Zvolte disk naformátovaný jako APFS nebo Mac OS Extended. Stále se nachází v původní složce.`,
+      moveFailedNotEnoughSpace: `Nelze přesunout {{title}}: na disku není dostatek místa. Stále se nachází v původní složce.`,
+      moveFailedOperationStarted: `Nepodařilo se přesunout {{title}}: probíhá aktualizace nebo stahování. Stále se nachází v původní složce.`,
+      moveFailedRestartNeeded: `Nepodařilo se dokončit přesun {{title}}. Restartujte launcher, aby se přesun dokončil.`,
+      moved: `{{title}} přesunuto do složky {{path}}`,
+      movedOldCopyLeft: `Hra {{title}} byla přesunuta do složky {{path}}. Launcher neměl oprávnění smazat starou složku {{oldPath}}, proto ji musí smazat správce.`,
+      optionsBusy: `Nepodařilo se změnit možnosti u {{title}}, zatímco se stahuje nebo čeká ve frontě. Zkuste to znovu, jakmile to skončí.`,
+      prereqDeclined: `{{title}} vyžaduje {{name}} a\xA0požadavek na oprávnění správce byl odmítnut.`,
+      prereqDeclinedGeneric: `{{title}} vyžaduje chybějící součást, ale požadavek na oprávnění správce byl odmítnut.`,
+      prereqFailed: `{{title}}: nepodařilo se nainstalovat požadovanou součást ({{name}}).`,
+      prereqFailedCode: `{{title}}: Instalace součásti {{name}} nebyla dokončena (kód {{code}}).`,
+      prereqFailedGeneric: `{{title}}: nepodařilo se nainstalovat požadovanou součást.`,
+      refreshInfoBuildCheckFailed: `Nepodařilo se zkontrolovat aktualizaci sestavení pro {{title}}: {{message}} Informace o katalogu se přesto aktualizovaly.`,
+      refreshInfoCatalogFailedNoUpdate: `Nepodařilo se aktualizovat informace o katalogu pro {{title}}: {{message}} Kontrola sestavení přesto proběhla úspěšně — není k dispozici žádná aktualizace.`,
+      refreshInfoCatalogFailedUpdateAvailable: `Nepodařilo se obnovit informace o katalogu pro {{title}}: {{message}} Kontrola sestavení se přesto podařila — je k dispozici aktualizace.`,
+      refreshInfoCatalogFailedUpdateStarted: `Nepodařilo se obnovit informace o katalogu pro {{title}}: {{message}}. Kontrola sestavení přesto proběhla úspěšně – byla nalezena aktualizace a stahuje se.`,
+      refreshInfoFailed: `Nepodařilo se aktualizovat informace pro {{title}}: {{message}}`,
+      refreshInfoStarted: `Obnovuji informace pro {{title}}...`,
+      refreshInfoSuccess: `{{title}}: informace aktualizovány — žádná aktualizace.`,
+      refreshInfoUpdateAvailable: `{{title}}: informace obnoveny: je k dispozici aktualizace.`,
+      refreshInfoUpdateStarted: `{{title}}: informace aktualizovány — byla nalezena aktualizace a stahuje se.`,
+      uninstallFailed: `Nepodařilo se odinstalovat {{title}}: {{message}}`,
+      uninstallFilesInUse: `Nepodařilo se odinstalovat {{title}}. Některé soubory mohou být otevřené v jiné aplikaci – zavřete ji a zkuste to znovu.`,
+      uninstalled: `{{title}} byla odinstalována`,
+      unknownError: `Neznámá chyba`,
+      untitledGame: `Vaše hra`,
+      updateFailed: `Nepodařilo se aktualizovat {{title}}: {{message}}`,
+      updateHeldFolderNotWritable: `Hru {{title}} nelze aktualizovat, protože její složka je pouze pro čtení nebo chráněná.`,
+      updating: `Probíhá aktualizace {{title}}...`,
+      verifyRepairStarted: `{count, plural, one {{title}: found 1 corrupted file on disk, repairing it} other {{title}: found # corrupted files on disk, repairing them}}`
+    },
+    tooltip: {
+      availabilityAccountRestricted: `Nepodařilo se nám potvrdit, že je tato hra dostupná pro váš účet. Zkuste to znovu později.`,
+      availabilityUnknown: `Nepodařilo se zkontrolovat, zda je tato hra dostupná. Zkuste to znovu později.`,
+      clickToPause: `Klikněte pro pozastavení`,
+      clickToResumeDownload: `Kliknutím obnovíte stahování`,
+      clickToResumeInstall: `Tato instalace byla přerušena — kliknutím ji obnovíte`,
+      clickToResumePreload: `Klikněte pro obnovení předběžného stažení`,
+      clickToResumeRepair: `Klikněte pro obnovení opravy`,
+      downloadBeforeRelease: `Stáhnout před vydáním`,
+      downloadNotPermitted: `Tento titul nelze pomocí tohoto účtu momentálně stáhnout. Pro podrobnosti zkontrolujte jeho stránku v obchodě nebo svůj účet.`,
+      downloadedAwaitingRelease: `Staženo — čeká na vydání`,
+      driveNotResponding: `Instalační disk neodpovídá. Zkontrolujte, zda je připojen a\xA0funguje`,
+      driveNotRespondingClickToPause: `Instalační disk neodpovídá. Zkontrolujte, zda je připojen a\xA0funguje. Klepnutím pozastavíte`,
+      fixingPermissions: `Probíhá změna oprávnění složky hry. Jakmile se oprávnění změní, můžete hrát.`,
+      installTreeInProgress: `Nelze spustit, dokud se nedokončí instalace nebo aktualizace této hry a jejích doplňků`,
+      moving: `Přesouvání souborů. Hrát můžete po dokončení přesunu.`,
+      notAvailablePlatform: `Není kompatibilní s touto platformou`,
+      notReleased: `Tato hra ještě nebyla vydána.`,
+      preloadSoon: `Předběžné stažení bude brzy k dispozici`,
+      preloadingClickToPause: `Předběžné stahování před vydáním. Klikněte pro pozastavení`,
+      updateAvailable: `K\xA0dispozici je aktualizace`,
+      waitingDownloads: `Čeká se na dokončení dalších stahování`,
+      waitingForDiskSpace: `Čeká se na místo na disku`,
+      waitingForDiskSpaceClickToPause: `Čeká se na místo na disku. Klepnutím pozastavíte`,
+      waitingForDiskSpaceFull: `Disk {{drive}} je plný. Uvolněte místo a obnovte stahování`,
+      waitingForDiskSpaceFullAuto: `Disk {{drive}} je plný. Stahování bude pokračovat, jakmile bude k dispozici dostatek místa`,
+      waitingForDiskSpaceFullAutoClickToPause: `Disk {{drive}} je plný. Stahování bude pokračovat, jakmile bude k dispozici dostatek místa. Klepnutím pozastavíte`,
+      waitingForDiskSpaceFullClickToPause: `Disk {{drive}} je plný. Uvolněte místo a obnovte stahování. Klepnutím pozastavíte`,
+      waitingForDiskSpaceNeeds: `Vyžaduje {{need}}, k dispozici je {{free}}. Stahování bude pokračovat, jakmile bude k dispozici dostatek místa`,
+      waitingForDiskSpaceNeedsClickToPause: `Vyžaduje {{need}}, k dispozici je {{free}}. Stahování bude pokračovat, jakmile se uvolní místo. Klepnutím pozastavíte`,
+      waitingForNetwork: `Detekovali jsme problém se sítí. Stahování bude automaticky pokračovat, jakmile se připojení obnoví.`,
+      waitingForNetworkClickToPause: `Detekovali jsme problém se sítí. Stahování bude automaticky pokračovat, jakmile se připojení obnoví. Klikněte pro pozastavení.`
+    },
+    uninstallConfirm: {
+      confirmCta: `Odinstalovat`,
+      message: `Tímto trvale smažete nainstalované soubory z vašeho zařízení. Budete muset stáhnout a znovu nainstalovat {{title}}, abyste mohli znovu hrát.`,
+      messageWithSize: `Tato akce trvale odstraní {{size}} nainstalovaných souborů z vašeho zařízení. Budete muset stáhnout a znovu nainstalovat {{title}}, abyste mohli hrát znovu.`,
+      title: `Odinstalovat {{title}}?`
+    }
+  },
+  F = e({
+    default: () => I
+  }),
+  I = {
+    bottomBar: {
+      found_one: `Počet nalezených her: {{count}}`,
+      found_other: `Počet nalezených her: {{count}}`,
+      found_zero: `Zatím žádné hry`,
+      scanning: `Hledání her`,
+      scanningAria: `Vyhledávání nainstalovaných her, dosud nalezeno {{count}}. Otevřít nastavení.`
+    },
+    scanning: {
+      phase: {
+        checkingLibrary: `Probíhá kontrola vaší knihovny`,
+        importingFabContent: `Importování vaší knihovny Fab`,
+        readingPreviousLauncherData: `Probíhá kontrola vašeho předchozího launcheru`,
+        resolvingGameDetails: `Hledání detailů hry`
+      }
+    },
+    settings: {
+      action: `Skenovat`,
+      busy: `Skenování`,
+      busyAria: `Vyhledávám nainstalované hry`,
+      description: `Najděte je na tomto zařízení a přidejte si je do své knihovny`,
+      title: `Vyhledat nainstalované hry`
+    },
+    toast: {
+      didNotStart: `Vaše nainstalované hry se nepodařilo importovat. Zkusíme to znovu, až příště otevřete spouštěč.`,
+      fabFailed_one: `Položek Fab neimportováno: {{count}}`,
+      fabFailed_other: `Položek Fab neimportováno: {{count}}`,
+      fabImported_one: `{{count}} Fab položek importováno`,
+      fabImported_other: `{{count}} Fab položek importováno`,
+      fabSourceUnusable: `Část knihovny Fab z vašeho předchozího launcheru se nepodařilo přečíst, takže některé položky nebyly importovány.`,
+      failed_one: `Položek neimportováno: {{count}}`,
+      failed_other: `Položek neimportováno: {{count}}`,
+      imported_one: `Položek importováno: {{count}}`,
+      imported_other: `Položek importováno: {{count}}`,
+      imported_zero: `Nebyly importovány žádné položky`
+    }
+  },
+  L = e({
+    default: () => R
+  }),
+  R = {
+    error: {
+      cancelled: `Instalace zrušena`,
+      close: `Zavřít`,
+      elevation: `Vyžaduje se schválení správce`,
+      fullLog: `Úplný protokol: {{path}}`,
+      header: `Instalace: {{appName}}`,
+      incompletePayload: `Instalační program je neúplný nebo poškozený`,
+      installFailed: `Instalace se nezdařila`,
+      prerequisite: `Nepodařilo se nainstalovat požadovanou součást systému Windows`,
+      rebootRequired: `K dokončení instalace je nutný restart`,
+      rebootRequiredRepair: `Vyžaduje se restart k dokončení opravy`,
+      repairCancelled: `Oprava zrušena`,
+      repairFailed: `Nepodařilo se opravit vaši instalaci Epic Games Launcher`,
+      signatureFailed: `Ověření podpisu selhalo`,
+      uninstallFailed: `Odinstalace se nezdařila`
+    },
+    maintenance: {
+      alreadyInstalled: `Tato verze je již nainstalována`,
+      cancel: `Zrušit`,
+      uninstall: `Odinstalovat`
+    },
+    progress: {
+      checkingPrerequisites: `Probíhá kontrola požadovaných komponent…`,
+      closingLauncher: `Zavírá se launcher…`,
+      creatingShortcuts: `Vytváření zástupců…`,
+      downloadingVcRedistX64: `Stahování Microsoft Visual C++ Runtime (64bitové)…`,
+      downloadingVcRedistX86: `Stahování Microsoft Visual C++ Runtime (32bitové)…`,
+      downloadingWebView2: `Stahování Microsoft WebView2 Runtime…`,
+      extractingFiles: `Rozbalování souborů…`,
+      finalizing: `Dokončování…`,
+      installingRosetta: `Probíhá instalace Rosetta 2…`,
+      installingVcRedistX64: `Instaluje se Microsoft Visual C++ Runtime (64bitový)…`,
+      installingVcRedistX86: `Instaluje se Microsoft Visual C++ Runtime (32bitový)…`,
+      installingWebView2: `Probíhá instalace Microsoft WebView2 Runtime…`,
+      preparingRepair: `Probíhá příprava k opravě…`,
+      registeringProtocol: `Probíhá registrace odkazů…`,
+      removingFiles: `Odstraňování souborů…`,
+      removingItem: `Odebírání {{name}}…`,
+      removingRegistry: `Odstraňování nastavení…`,
+      removingShortcuts: `Odebírání zástupců…`,
+      writingRegistry: `Zapisování nastavení…`
+    },
+    state: {
+      cancelling: `Ruší se`,
+      complete: `Dokončeno`,
+      installing: `Instaluje se`,
+      uninstalling: `Probíhá odinstalace`
+    },
+    uninstallConfirm: {
+      calculatingSize: `Počítání velikosti…`,
+      emptyEngines: `Nejsou nainstalovány žádné verze ani nástroje Unreal Engine`,
+      emptyFab: `Žádná stažená data z knihovny Fab`,
+      emptyGames: `Nebyly nainstalovány žádné hry ani aplikace`,
+      enginesNote: `Každá verze Unreal Engine se odstraní i s celým obsahem své složky. Projekty uložené mimo tyto složky zůstanou nedotčené.`,
+      enginesOwnNote: `Vlastnoručně sestavené či přidané enginy nebudou nikdy odinstalovány.`,
+      fabCustomFolder: `Stažené položky z Fab uložené do {{path}} nebudou odstraněny.`,
+      fabNoDownloads: `V tomto počítači nejsou žádné stažené položky z knihovny Fab.`,
+      fabRecords: `Odstraní i záznamy spouštěče o vašich staženích z Fab a o obsahu z Fab ve vašich projektech.`,
+      fabRecordsOnly: `Zaškrtnutím tohoto políčka smažete pouze seznam stažených položek z Fab ve spouštěči a obsah z Fab přidaný do vašich projektů. Samotné soubory zůstanou tam, kde jsou.`,
+      fabWarning: `Aplikace, které používají soubory z vaší knihovny Fab, například scéna v Blenderu, která na ně odkazuje, je už nenajdou.`,
+      frees: `Uvolní {{size}}`,
+      freesAtLeast: `Uvolní alespoň {{size}}`,
+      gamesNote: `Odstraní se jen hry a aplikace nainstalované pomocí {{appName}}.`,
+      keptWarning: `Vaše hry a aplikace zůstanou v tomto počítači a {{appName}} je po opětovné instalaci znovu najde. Do té doby se některé z nich nemusí spustit nebo vám nemusí umožnit přihlášení.`,
+      loading: `Kontrola vašich nainstalovaných her a aplikací…`,
+      nothingElse: `Tímto se z\xA0tohoto počítače odebere launcher a\xA0jeho nastavení.`,
+      sectionEngines: `Smazat Unreal Engine a nástroje`,
+      sectionFab: `Smazat má stažená data z knihovny Fab`,
+      sectionGames: `Smazat hry a aplikace`,
+      sizeGb: `{{size}}\xA0GB`,
+      sizeMb: `{{size}}\xA0MB`,
+      title: `Odinstalovat {{appName}}?`
+    }
+  },
+  z = e({
+    default: () => B
+  }),
+  B = {
+    card: {
+      untitledSubscription: `Předplatné`
+    },
+    collectionDetail: {
+      backAria: `Zpět na kolekce`,
+      emptyCta: `Procházet knihovnu`,
+      emptyMessage: `Procházejte svou knihovnu a přidejte hry nebo aplikace do této kolekce`,
+      emptyTitle: `Zatím žádné položky`,
+      notFound: `Kolekce nenalezena.`
+    },
+    collections: {
+      atMaximum: `Dosaženo maxima {{max}} kolekcí`,
+      backToCollections: `Zpět na kolekce`,
+      cancelCta: `Zrušit`,
+      card: {
+        itemCount_one: `Počet položek: {{count}}`,
+        itemCount_other: `Položek: {{count}}`,
+        menuAria: `Možnosti: {{name}}`
+      },
+      createCta: `Vytvořit`,
+      createTitle: `Vytvořit kolekci`,
+      deleteConfirmation: {
+        title: `Odstranit sbírku`,
+        warning: `Odstranit „{{name}}“? Smazání této skupiny nelze vrátit zpět. Vaše hry zůstanou ve vlastnictví a nainstalované.`
+      },
+      deleteCta: `Smazat`,
+      emptyCta: `Vytvořit kolekci`,
+      emptyMessage: `Seskupte své hry a aplikace do kolekcí, aby vaše knihovna byla uspořádaná.`,
+      emptyTitle: `Zatím žádné kolekce`,
+      errors: {
+        addItemFailed: `Nepodařilo se přidat do {{name}}. Zkuste to prosím znovu.`,
+        createFailed: `Nepodařilo se vytvořit kolekci. Zkuste to prosím znovu.`,
+        deleteFailed: `Nepodařilo se smazat {{name}}. Zkuste to prosím znovu.`,
+        duplicateName: `Kolekce s\xA0tímto názvem už existuje`,
+        removeItemFailed: `Nepodařilo se odebrat z {{name}}. Zkuste to prosím znovu.`,
+        renameFailed: `Nepodařilo se přejmenovat {{name}}. Zkuste to prosím znovu.`,
+        reorderFailed: `Nepodařilo se uložit nové pořadí kolekce. Zkuste to prosím znovu.`
+      },
+      fieldLabel: `Název kolekce`,
+      fieldPlaceholder: `Hry pro více hráčů (multiplayer)`,
+      newCta: `Nová kolekce`,
+      railEmpty: `V této kolekci zatím nic.`,
+      railNoMatches: `Vašemu vyhledávání neodpovídají žádné hry.`,
+      removeFromCollection: `Odebrat z kolekce`,
+      renameCta: `Přejmenovat`,
+      renameTitle: `Přejmenovat kolekci`,
+      searchAria: `Vyhledat kolekce`,
+      searchInCollection: `Hledat {{name}}`,
+      searchItemsAria: `Vyhledat kolekci`,
+      searchItemsPlaceholder: `Vyhledat kolekci`,
+      searchPlaceholder: `Vyhledat kolekce`,
+      sort: {
+        dateCreated: `Datum vytvoření`
+      },
+      sortAria: `Seřadit kolekce`
+    },
+    count: {
+      filtered: `({{filtered}} z {{total}} her)`,
+      games_one: `({{count}} hra)`,
+      games_other: `(počet her: {{count}})`,
+      itemRange_one: `Položky: {{filtered}} / {{total}}`,
+      itemRange_other: `{{filtered}} / {{total}} položek`,
+      items_one: `Počet položek: {{count}}`,
+      items_other: `Položek: {{count}}`,
+      showing: `Zobrazuje se {{filtered}} z {{total}} her`
+    },
+    detail: {
+      achievementCount: `{{unlocked}} z {{total}}`,
+      achievementRarity: `{{rarity}}\xA0%`,
+      achievementXp: `{{xp}} XP`,
+      achievementsTitle: `Postup v odemykání achievementu`,
+      activityDownloaded: `Staženo`,
+      activityEmptyMessage: `Jakmile tuto hru nainstalujete a budete hrát, zobrazí se zde vaše doba hraní, aktualizace a instalace.`,
+      activityEmptyMessageApp: `Po instalaci a spuštění této aplikace se zde zobrazí vaše využití, aktualizace a instalace.`,
+      activityEmptyTitle: `Zatím žádná aktivita`,
+      activityInstalled: `Nainstalováno`,
+      activityLastPlayed: `Naposledy hráno`,
+      activityLastPlayedApp: `Naposledy spuštěno`,
+      activityNeverPlayed: `Nikdy nehráno`,
+      activityNeverPlayedApp: `Nikdy nespustěno`,
+      activityNoInstalls: `Instalace nezaznamenány`,
+      activityNoUpdates: `Zatím žádné aktualizace`,
+      activityPurchased: `Zakoupeno`,
+      activityTitle: `Aktivita`,
+      activityTotalPlayTime: `Celková doba hraní`,
+      activityTotalPlayTimeApp: `Celkový čas`,
+      activityUnavailableMessage: `Epic Games nevidí žádná data týkající se tohoto titulu. Herní aktivita je dostupná pouze pro hry pořízené v Epic Games Store.`,
+      activityUnavailableMessageApp: `Epic Games nevidí žádná data týkající se tohoto titulu. Aktivita je dostupná pouze pro aplikace pořízené v Epic Games Store.`,
+      activityUnavailableTitle: `Tuto hru spravuje {{source}}`,
+      activityUpdated: `Hra aktualizována`,
+      activityUpdatedApp: `Aplikace aktualizována`,
+      addFavorite: `Přidat {{title}} k oblíbeným`,
+      addToCollection: `Přidat do kolekce`,
+      additionalCommandLine: `Spouštěcí argumenty`,
+      addonLabel: `Doplněk`,
+      addonsTitle: `Doplňky`,
+      available: `Dostupné`,
+      backToList: `Zpět na seznam`,
+      baseGame: `Základní hra`,
+      commandLineCatalogSourceLink: `<pfa>Katalogová položka</pfa>`,
+      commandLineCatalogTip: `Argumenty nastavené pro toto sestavení v katalogu. Všichni, kdo to hrají, je získají. Klikněte pro otevření v PFA.`,
+      commandLineLaunchOptionsMeta_one: `{{count}} předvolba`,
+      commandLineLaunchOptionsMeta_other: `Předvolby: {{count}}`,
+      commandLineLaunchOptionsSource: `Předvolby nabídky Spustit`,
+      commandLineLaunchOptionsSourceNote: `Volitelné při každém spuštění`,
+      commandLineLaunchOptionsTip: `Další způsoby spuštění této hry z její nabídky Spustit. Každý z nich přidá své argumenty pouze tehdy, když jej vyberete.`,
+      commandLineManifestSource: `Sestavení hry`,
+      commandLineManifestTip: `Argumenty vestavěné do této verze hry.`,
+      commandLineNone: `Žádné`,
+      commandLineNotInstalled: `Není nainstalováno`,
+      commandLineOpenInPfa: `Otevřete tuto položku katalogu v PFA`,
+      commandLinePrecedenceNote: `Horní řádek sestavený z níže uvedených řádků představuje to, co hra získá. Pokud dva řádky nastavují totéž, platí vyšší řádek.`,
+      commandLineShowLauncherArgs: `Zobrazit standardní argumenty launcheru`,
+      commandLineShowLauncherArgsTip: `Co launcher přidává pokaždé, například vaše přihlášení a jazyk.`,
+      commandLineUserDisabled: `Vypnuto, takže se nepoužívá`,
+      commandLineUserSource: `Vaše vlastní možnosti`,
+      commandLineUserSourceNote: `Nastaveno v nabídce <manage>Spravovat</manage>`,
+      commandLineUserTip: `Argumenty, které jste sami přidali v nabídce Spravovat. Používají se pokaždé, když stisknete Hrát, dokud je tamní přepínač zapnutý.`,
+      deploymentBranch: `Větev`,
+      deploymentBuildNumber: `Číslo sestavení`,
+      deploymentBuildUnavailable: `Nepodařilo se načíst podrobnosti sestavení.`,
+      deploymentCalendarOffset: `Kalendářní posun`,
+      deploymentCalendarOffsetValue: `{{minutes}} ({{days}})`,
+      deploymentCalendarTime: `Kalendářní čas`,
+      deploymentCalendarTimeHint: `Aktuální čas plus posun kalendáře. Průběžně se aktualizuje.`,
+      deploymentChangelist: `Seznam změn`,
+      deploymentControlPanel: `Administrátorský ovládací panel`,
+      deploymentLoading: `Načítám informace o sestavení…`,
+      deploymentNoBuildInfo: `Toto nasazení nezveřejňuje podrobnosti sestavení.`,
+      deploymentNoRecord: `Pro tento build nebyl nalezen žádný záznam o nasazení.`,
+      deploymentProductVersion: `Verze produktu`,
+      deploymentTitle: `Nasazení backendu MCP`,
+      deploymentUnreachable: `Nepodařilo se momentálně načíst informace o sestavení.`,
+      detailsTitle: `Detaily`,
+      developer: `Vývojář`,
+      downloadPausedLabel: `Stahování pozastaveno`,
+      downloadSize: `Velikost ke stažení`,
+      downloading: `Stahování {{percent}}\xA0%`,
+      getInStore: `Získat v obchodě`,
+      getInStoreUnavailable: `Tato hra nemá stránku na Epic Games Store.`,
+      heroGoToImage: `Přejít na obrázek {{index}} z {{total}}`,
+      heroImages: `Produktové obrázky`,
+      heroMute: `Ztlumit`,
+      heroNextImage: `Další obrázek`,
+      heroPauseTrailer: `Pozastavit trailer`,
+      heroPlayTrailer: `Spustit trailer`,
+      heroPrevImage: `Předchozí obrázek`,
+      heroTrailerProgress: `Průběh traileru`,
+      heroUnmute: `Zrušit ztlumení`,
+      hiddenFactsCount: `+{{count}}`,
+      hiddenFacts_one: `{{count}} další podrobnost: {{list}}`,
+      hiddenFacts_other: `Další podrobnosti ({{count}}): {{list}}`,
+      install: `Nainstalovat {{title}}`,
+      installOptions: `Možnosti instalace pro {{title}}`,
+      installSize: `Velikost instalace`,
+      lastUpdated: `Aktualizováno`,
+      mediaCount_one: `Mediálních položek: {{count}}`,
+      mediaCount_other: `Mediálních položek: {{count}}`,
+      mediaFrameAlt: `{{title}}: snímek obrazovky {{index}} z {{count}}`,
+      mediaGalleryTitle: `Média: {{title}}`,
+      mediaNext: `Další`,
+      mediaPosition: `{{index}} z {{count}}`,
+      mediaPrevious: `Předchozí`,
+      moreGameActions: `Další akce pro {{title}}`,
+      moreOptions: `Možnosti: {{title}}`,
+      noOwnedAddons: `Zatím nevlastníte žádné doplňky pro tuto hru.`,
+      notAvailable: `Není k dispozici`,
+      notInstalled: `Není nainstalováno`,
+      owned: `Vlastníte`,
+      ownedEditionNote: `Vlastníte základní edici této hry.`,
+      platform: `Platforma`,
+      platformAndroid: `Android`,
+      platformIos: `iOS`,
+      platformLinux: `Linux`,
+      platformMac: `Mac`,
+      platformWindows: `Windows`,
+      play: `Hrát {{title}}`,
+      playNow: `Zahrajte si nyní`,
+      preparing: `Příprava stahování`,
+      readyToInstall: `Připraveno k\xA0instalaci`,
+      recentlyUnlocked: `Nedávno odemčené`,
+      refreshingInfo: `Načítám katalog a informace o sestavení…`,
+      releaseDate: `Datum vydání`,
+      removeFavorite: `Odebrat {{title}} z oblíbených`,
+      requiredSpace: `Požadované místo`,
+      shortcutBanner: `Zástupce z knihovny {{source}}`,
+      sizeOnDisk: `Velikost na disku`,
+      upToDate: `Hra je aktuální`,
+      update: `Aktualizovat {{title}}`,
+      updateAvailable: `Dostupná aktualizace`,
+      upgradesTitle: `Vylepšení`,
+      verifying: `Ověřování {{percent}}\xA0%`,
+      version: `Verze`,
+      versionLabel: `Verze {{version}}`,
+      versionNotAvailable: `Verze ne dispozici`,
+      viewAll: `Zobrazit vše`
+    },
+    empty: {
+      collectionsLibraryEmptyMessage: `Přidejte hry a aplikace do své knihovny před vytvořením kolekcí.`,
+      cta: `Procházet obchod`,
+      favoritesLibraryEmptyMessage: `Přidejte hry a aplikace do své knihovny před přidáním oblíbených.`,
+      libraryEmptyTitle: `Vaše knihovna je prázdná`,
+      message: `Začněte prohlížením her, aplikací a dalšího obsahu.`,
+      title: `Zatím tu nic není`
+    },
+    favorites: {
+      emptyCta: `Procházet vaši knihovnu`,
+      emptyMessage: `Vyberte srdíčko u položky a přidáte ji sem`,
+      emptyTitle: `Zatím žádné oblíbené`
+    },
+    filters: {
+      aria: `Filtry knihovny`,
+      clear: `Vymazat`,
+      clearAll: `Vymazat filtry`,
+      closeAria: `Zavřít filtry`,
+      features: `Funkce`,
+      genre: `Žánr`,
+      installed: `Nainstalováno`,
+      installedPill: `Jen nainstalované`,
+      installedScopePill: `Nainstalováno`,
+      keyword: `Klíčová slova`,
+      keywordAria: `Filtrovat hry podle klíčového slova`,
+      keywordPlaceholder: `Filtrovat podle názvu...`,
+      moreFiltersAria: `Další filtry`,
+      platform: `Platforma`,
+      reset: `Resetovat`,
+      scopeAria: `Filtry rozsahu`,
+      showInstalledOnly: `Zobrazit pouze nainstalované`,
+      showInstalledOnlyAria: `Zobrazit pouze nainstalované hry`,
+      sort: `Seřadit`,
+      status: `Stav`,
+      tagsError: `Nepodařilo se načíst tyto možnosti filtru.`,
+      tagsPartialError: `Některé možnosti se nepodařilo načíst.`,
+      tagsRetryAria: `Zkuste znovu načíst {{section}} možnosti filtru`,
+      title: `Filtry`,
+      titleAndSort: `Filtrovat a řadit`
+    },
+    focus: {
+      adding: `Přidává se do vaší knihovny…`,
+      addingTitle: `{{title}} se přidává do vaší knihovny…`,
+      stillAdding: `{{title}} se stále se přidává do vaší knihovny. Brzy se zde objeví.`,
+      stillAddingUntitled: `Hra se stále přidává do vaší knihovny. Brzy se zde objeví.`,
+      untitled: `Vaše nová hra`
+    },
+    hidden: {
+      errors: {
+        hideFailed: `Nepodařilo se skrýt {{title}}. Zkuste to prosím znovu.`,
+        unhideFailed: `Nepodařilo se zrušit skrytí {{title}}. Zkuste to prosím znovu.`
+      }
+    },
+    installRecords: {
+      copied: `Zkopírováno`,
+      copy: `Zkopírovat kód`,
+      gamesAreSafe: `Vaše hry samotné zůstaly nedotčeny, stále jsou na vašem disku. Pokud jedna chybí, nainstalujte ji znovu do stejné složky a my zkontrolujeme soubory, které již máte, namísto jejich opětovného stahování.`,
+      learnMore: `Zjistěte více o tomto problému`,
+      recovered: {
+        body: `Narazili jsme na problém při načítání vašeho seznamu nainstalovaných her, takže jsme ho obnovili do stavu, v jakém byl k {{when}}. Hry, které jste poté nainstalovali nebo odebrali, mohou chybět nebo být zastaralé.`,
+        bodyNoDate: `Narazili jsme na problém při čtení vašeho seznamu nainstalovaných her, a proto jsme obnovili co největší část, kterou se nám podařilo přečíst. Některé hry mohou chybět nebo být zastaralé.`,
+        title: `Vaše knihovna byla obnovena`
+      },
+      referenceCode: `Referenční kód: {{code}}`,
+      reset: {
+        body: `Narazili jsme na problém při čtení seznamu vašich nainstalovaných her a nepodařilo se nám jej obnovit, takže vaše knihovna začíná prázdná.`,
+        title: `Museli jsme resetovat vaši knihovnu`
+      }
+    },
+    lastPlayed: {
+      justNow: `Právě teď`
+    },
+    list: {
+      cardAria: `{{title}} – {{status}}`,
+      colAchievements: `Achievementy`,
+      colAddons: `Doplňky`,
+      colLastPlayed: `Naposledy hráno`,
+      colSize: `Velikost`,
+      colStatus: `Stav`,
+      colTimePlayed: `Odehráno`,
+      colTitle: `Název`,
+      downloadProgressAria: `Průběh stahování: {{title}}`,
+      installed: `Nainstalováno`,
+      railAria: `Knihovna her`,
+      running: `Běží`,
+      settingsAria: `Nastavení: {{title}}`,
+      titleHeader: `Název`
+    },
+    pageHeader: {
+      friendsAriaCount_one: `{{count}} přítel online`,
+      friendsAriaCount_other: `Přátelé online: {{count}}`,
+      title: `Můj obsah`,
+      titleCollections: `Kolekce`,
+      titleLibrary: `Knihovna`
+    },
+    results: {
+      count_one: `{{count}} výsledek`,
+      count_other: `Počet výsledků: {{count}}`
+    },
+    search: {
+      aria: `Hledat v knihovně podle názvu`,
+      clearAria: `Vymazat hledání`,
+      filterAria: `Filtrovat knihovnu podle názvu`,
+      filterPlaceholder: `Filtrovat podle názvu`,
+      headerPlaceholder: `Hledat v knihovně...`,
+      placeholder: `Prohledat knihovnu`
+    },
+    segments: {
+      allContent: `Veškerý obsah`,
+      apps: `Aplikace a editory`,
+      favorites: `Oblíbené`,
+      games: `Hry`
+    },
+    sort: {
+      "alphabeticalA-Z": `Podle abecedy A-Ž`,
+      "alphabeticalZ-A": `Podle abecedy Ž-A`,
+      aria: `Seřadit knihovnu`,
+      fallback: `Seřadit`,
+      recentlyPlayed: `Nedávno hrané`,
+      recentlyPurchased: `Nedávno zakoupené`,
+      timePlayed: `Odehráno`
+    },
+    states: {
+      emptyCategory: `V této kategorii nejsou žádné položky.`,
+      emptyUserCollection: `V této kolekci zatím nejsou žádné položky.`,
+      errorMessage: `Nepodařilo se načíst vaši knihovnu. Zkuste to prosím znovu.`,
+      errorTitle: `Došlo k\xA0chybě`,
+      noFavorites: `Zatím žádné oblíbené položky. Klikněte na srdíčko na kartě knihovny a přidejte ji do Oblíbených.`,
+      noResultsHiddenMessage_one: `{{count}} položka v tomto zobrazení je skrytá.`,
+      noResultsHiddenMessage_other: `Počet skrytých položek v tomto zobrazení: {{count}}.`,
+      noResultsHiddenOnlyMessage_one: `Jediná položka v tomto zobrazení je skrytá.`,
+      noResultsHiddenOnlyMessage_other: `V tomto zobrazení jsou skryté všechny položky (celkem {{count}}).`,
+      noResultsHiddenOnlyTitle: `Všechno zde je skryto`,
+      noResultsMessage: `Zkuste jiné hledané výrazy nebo vymažte filtry`,
+      noResultsTitle: `Žádné výsledky`,
+      offlineMessage: `Připojte se k internetu a načtěte si svou herní knihovnu.`,
+      offlineTitle: `Jste offline`,
+      resetFilters: `Vymazat filtry`,
+      showHiddenItems: `Zobrazit skryté položky`
+    },
+    tabs: {
+      all: `Vše`,
+      apps: `Aplikace a editory`,
+      appsAndEditors: `Aplikace a editory`,
+      aria: `Záložky knihovny`,
+      collections: `Kolekce`,
+      favorites: `Oblíbené`,
+      filteredCount: `{{filtered}} z {{total}} odpovídá vašim filtrům`,
+      games: `Hry`,
+      moreAria: `Více kolekcí`,
+      myContent: `Můj obsah`,
+      viewModeAria: `Režim zobrazení`
+    },
+    title: `Knihovna`,
+    toolbar: {
+      filterAndSort: `Filtrovat a řadit`,
+      filters: `Filtrovat`,
+      gridView: `Mřížka`,
+      installedTooltip: `Nainstalováno`,
+      listView: `Detaily`,
+      platformQuickFilter: `Zobrazit pouze hry z platformy {{platform}}`,
+      refresh: `Obnovit knihovnu`,
+      showInstalledOnly: `Zobrazit pouze nainstalované`,
+      toggleFilterAndSort: `Přepnout filtr a řazení`,
+      toggleFilters: `Přepnout filtry`,
+      viewModeMenuAria: `Vyberte režim zobrazení`
+    },
+    unified: {
+      category: {
+        all: `Vše`,
+        apps: `Aplikace a editory`,
+        favorites: `Oblíbené`,
+        games: `Hry`
+      },
+      categoryGroupAria: `Filtrovat podle kategorie`,
+      clearAll: `Vymazat vše`,
+      installedChip: `Jen nainstalované`
+    }
+  },
+  V = e({
+    default: () => H
+  }),
+  H = {
+    infoPlist: {
+      NSBluetoothAlwaysUsageDescription: `Epic Games Launcher vyžaduje přístup k rozhraní Bluetooth, aby mohl podporovat platební služby.`,
+      NSInputMonitoringUsageDescription: `Epic Games Launcher využívá sledování vstupů z klávesnice pouze v případě, že zapnete funkci push-to-talk. Nikdy se nepoužívá na pozadí.`,
+      NSMicrophoneUsageDescription: `Epic Games Launcher používá váš mikrofon pouze tehdy, když spustíte hlasový chat nebo diktování převodu řeči na text. Nikdy se nepoužívá na pozadí.`,
+      NSSpeechRecognitionUsageDescription: `Epic Games Launcher používá rozpoznávání řeči pouze v případě, že spustíte diktování s převodem řeči na text, aby převedl to, co říkáte, na text v chatu. Nikdy se nepoužívá na pozadí.`
+    }
+  },
+  U = e({
+    default: () => W
+  }),
+  W = {
+    actions: {
+      getClient: `Získejte {{client}}`,
+      linkAccount: `Propojte své účty`,
+      redeem: `Uplatnit`,
+      stopWaiting: `Zastavte čekání (instalace pokračuje za {{client}})`,
+      stopWaitingAria: `Ukončit čekání (instalace bude pokračovat v {{client}}): {{title}}`
+    },
+    activity: {
+      unavailableMessage: `Tuto hru spravuje {{client}}. Nezaznamenává se zde historie hraní ani instalací.`,
+      unavailableTitle: `Aktivita není k dispozici`
+    },
+    browserPage: {
+      errorBody: `Vaše účty nebyly propojeny. Přejděte zpět do Epic Games Launcheru a zkuste to znovu.`,
+      errorTitle: `Došlo k chybě`,
+      successBody: `Tuto záložku můžete bezpečně zavřít a vrátit se do Epic Games Launcheru.`,
+      successTitle: `Vaše účty jsou propojeny`
+    },
+    state: {
+      accountLinkRequired: `Vyžaduje přihlášení v {{client}}`,
+      awaitingInstall: `Čeká se na instalaci...`,
+      redemptionRequired: `Vyžaduje uplatnění v {{client}}`,
+      waitingForClient: `Čekání na {{client}}…`
+    },
+    toasts: {
+      accountLinkOpenFailed: `Nepodařilo se otevřít stránku pro propojení účtů Epic a {{client}}. Zkuste to za chvíli znovu.`,
+      accountLinkUndetermined: `Nepodařilo se zkontrolovat, zda je váš účet Epic propojen s {{client}}. Přesto se otevírá — můžete být požádáni, abyste se tam přihlásili.`,
+      accountLinkUnresolved: `Nepodařilo se nám zjistit, ke kterému účtu tuto hru propojit. Zkuste to za chvíli znovu.`,
+      accountNotLinked: `Váš účet Epic není propojen s {{client}}. Propojte jej a zkuste to znovu.`,
+      accountNotLinkedUnknownClient: `Váš účet Epic není propojen s partnerským účtem, který tato hra potřebuje. Propojte své účty a zkuste to znovu.`,
+      acquisitionFailed: `Nepodařilo se spustit instalátor pro {{client}}. Zkontrolujte připojení a zkuste to znovu.`,
+      acquisitionStarted: `Dokončete instalaci {{client}} v instalátoru. Poté se {{title}} začne automaticky instalovat.`,
+      acquisitionStartedForPlay: `Dokončete instalaci {{client}} v jeho instalátoru a poté se {{title}} automaticky spustí.`,
+      authFailed: `Nepodařilo se ověřit váš účet Epic pomocí {{client}}. Zkuste to znovu za chvíli.`,
+      codesHeldElsewhere: `Kódy {{client}} k této hře nejsou na vašem propojeném účtu {{client}}. Obraťte se na podporu pro hráče Epic Games a požádejte o pomoc.`,
+      elevationDeclined: `Instalační program pro {{client}} potřebuje vaše povolení ke spuštění. Zkuste to znovu a zvolte Ano, až se systém Windows zeptá.`,
+      elevationDeclinedUnknownClient: `Instalace aplikace, kterou tato hra potřebuje, vyžaduje váš souhlas. Zkuste to znovu a zvolte Ano, až se systém Windows zeptá.`,
+      handoffFailed: `Nepodařilo se předat {{title}} do {{client}}. Ujistěte se, že instalace proběhla, a zkuste to znovu.`,
+      installStarted: `Otevírá se {{client}} pro instalaci {{title}}.`,
+      inviteUnsupported: `{{title}} běží přes {{client}}. Pozvánky do hry zde nelze přijmout. Spusťte hru přes {{client}} a přijměte je odtamtud.`,
+      launchStarted: `Spouští se {{title}} přes {{client}}.`,
+      redeemFailedGeneric: `V {{client}} se nepodařilo uplatnit vaše kódy. Zkuste to znovu.`,
+      redeemPartial: `Nepodařilo se uplatnit v {{client}} kódy pro {{items}}. Zkuste znovu uplatnit.`,
+      redeemUnnamedItem: `nepojmenovanou položku`,
+      redeemed: `V {{client}} byly uplatněny vaše kódy. Nyní můžete hrát.`,
+      redemptionRequired: `Před instalací nebo spuštěním této hry je nutné v {{client}} uplatnit kódy. Uplatněte je, abyste mohli pokračovat.`,
+      signInRequired: `Přihlaste se ke svému účtu Epic a zahrajte si {{title}} přes {{client}}.`,
+      waitEnded: `Čekání na {{title}} bylo zastaveno. Jakákoli instalace přes {{client}} pokračuje.`
+    },
+    tooltip: {
+      accountLinkRequired: `Propojte svůj účet Epic s {{client}} k instalaci nebo hraní této hry.`,
+      awaitingInstall: `Čeká se na {{client}}, než dokončí instalaci této hry.`,
+      clientUnavailableHere: `{{client}} není k dispozici na této platformě.`,
+      installsThrough: `Instaluje se a běží přes {{client}}.`,
+      redemptionRequired: `V {{client}} uplatněte kódy této hry, abyste ji mohli nainstalovat nebo hrát.`,
+      runsThrough: `Běží přes {{client}}.`
+    }
+  },
+  G = e({
+    default: () => K
+  }),
+  K = {
+    about: {
+      attributions: {
+        description: `Software s otevřeným zdrojovým kódem zahrnutý v launcheru`,
+        label: `Oznámení třetích stran`,
+        openFailed: `Nepodařilo se otevřít soubor s upozorněními třetích stran.`
+      },
+      cachedData: {
+        action: `Vymazat a restartovat`,
+        description: `Vymaže dočasné soubory a poté se restartuje`,
+        error: `Nepodařilo se vymazat uložená data. Něco ji stále využívá. Zkuste to znovu.`,
+        measuring: `Výpočet…`,
+        title: `Data v mezipaměti`
+      },
+      checkFailed: `Kontrola se nezdařila`,
+      checkForUpdates: `Zkontrolovat aktualizace`,
+      checkNow: `Zkontrolovat nyní`,
+      checking: `Ověřování…`,
+      eosSdkVersion: `Verze EOS SDK`,
+      feedbackHistoryDescription: `Zobrazit odeslanou zpětnou vazbu`,
+      logs: `Protokoly`,
+      logsDescription: `Otevřete protokoly launcheru pro řešení problémů`,
+      newVersionAvailable: `Nová verze k dispozici ({{version}})`,
+      openLogsFolder: `Otevřít složku`,
+      releaseNotesDescription: `Přečtěte si o změnách v této verzi`,
+      removeLauncherData: {
+        action: `Odebrat`,
+        content: {
+          compatPrefix: `Údaje o kompatibilitě pro {{title}}`,
+          fabLibrary: `Stahování z knihovny Fab`,
+          orphanCompatPrefix: `Údaje o kompatibilitě pro hru, která již není nainstalována ({{folder}})`
+        },
+        description: `Odhlásí vás a resetuje launcher do stavu prvního spuštění`,
+        dialog: {
+          confirmExit: `Odebrat a ukončit`,
+          contentHeading: `Vaše nainstalované hry a další obsah`,
+          intro: `Tímto se odhlásíte a\xA0smažete z\xA0tohoto počítače vlastní data launcheru. Launcher zůstane nainstalovaný.`,
+          keptHeading: `Co zůstává`,
+          removedHeading: `Co se odstraní`,
+          title: `Odebrat data launcheru?`
+        },
+        kept: {
+          isolatedRun: `Ponecháno, protože tento Launcher byl spuštěn s izolovanými přihlašovacími údaji a izolované spuštění neovlivňuje nic mimo vlastní datovou složku.`,
+          outsideDataRoot: `Nachází se ve složce, kterou jste si vybrali, takže tam zůstane.`
+        },
+        keptNote: `Vaše hry, aplikace a\xA0další níže uvedený obsah zůstanou v\xA0tomto počítači a {{appName}} je při příštím spuštění opět najde.`,
+        loading: `Kontrola vašich nainstalovaných her a aplikací…`,
+        packageRemoval: {
+          appImage: `Chcete-li odstranit samotný launcher, smažte:`,
+          deb: `Chcete-li odstranit samotný launcher, spusťte:`
+        },
+        refusal: {
+          editorRunning: `Chcete-li pokračovat, zavřete editor pro {{title}}.`,
+          gameRunning: `Zavřete {{title}}, abyste mohli pokračovat.`,
+          isolatedOnDefaultRoot: `Launcher byl spuštěn s izolovanými přihlašovacími údaji, ale používá vaši běžnou datovou složku, takže odebráním jeho dat by se odebrala i data vašeho běžného profilu. Nejprve ho spusťte se samostatnou datovou složkou.`,
+          savesSyncing: `Počkejte, až {{title}} dokončí synchronizaci uložených pozic.`,
+          sweepRunning: `Předchozí odebírání se stále dokončuje. Zkuste to za chvíli znovu.`
+        },
+        removeContent: `Také smazat moje hry, aplikace a\xA0další níže uvedený obsah`,
+        removed: {
+          appPreferences: `Předvolby aplikace a uložený stav okna`,
+          artCaches: `Uložená grafika hry`,
+          autostartEntry: `Záznam pro spuštění při přihlášení`,
+          browserData: `Data prohlížeče, jako jsou soubory cookie a úložiště webu`,
+          dataRoot: `Nastavení, protokoly, mezipaměti a uložená data`,
+          fabLibrary: `Stahování z knihovny Fab`,
+          proofOfPossessionKey: `Bezpečnostní klíč pro přihlášení`,
+          sessionToken: `Uložené přihlášení`,
+          sessionTokenEnvironment: `Uložené přihlášení ({{environment}})`
+        },
+        title: `Odebrat data launcheru`
+      },
+      retry: `Opakovat`,
+      showNotifications: `Zobrazovat oznámení`,
+      silenceWhileGaming: `Umlčte oznámení při spuštěných hrách nebo aplikacích`,
+      upToDate: `Aktuální`,
+      updateAvailable: `Nová verze je k dispozici`,
+      updateStatus: {
+        buildUnavailable: `Sestavení nedostupné`,
+        downloadBlocked: `Nepodařilo se nainstalovat po několika pokusech – něco ve vašem počítači to může blokovat`,
+        downloadFailed: `Stažení se nezdařilo`,
+        downloaded: `Staženo, restartujte pro použití aktualizace`,
+        notWritable: `Instalace se nezdařila: nemáte oprávnění k aktualizaci složky launcheru`,
+        ready: `Připraveno`,
+        restartToUpdate: `Je k dispozici nová verze, restartujte Launcher a aktualizujte jej`
+      },
+      version: `Verze`
+    },
+    developer: JSON.parse(`{"autoUpdateInactiveTitles":{"description":"Ve výchozím nastavení se tituly, které jste v poslední době nehráli, neaktualizují automaticky. Aktualizují se při příštím spuštění. Zapnutím této funkce zajistíte, že všechny nainstalované tituly budou aktuální. Vaše ostatní nastavení automatických aktualizací stále platí.","label":"Automaticky aktualizovat tituly, které jste nehráli"},"buildDetails":{"buildType":"Typ sestavení","copied":"Zkopírováno","copy":"Zkopírovat podrobnosti","decision":"Rozhodnutí o aktualizaci","environment":"Prostředí","eosSdkVersion":"Verze EOS SDK","launcherPath":"Cesta k Launcheru","locale":"Jazyk a oblast","osVersion":"Verze operačního systému","overlay":"Překryvná vrstva EOS","platform":"Platforma","releaseChannel":"Kanál vydání","selfUpdate":"Samoaktualizace","tauriVersion":"Verze Tauri","version":"Verze","webviewVersion":"Verze WebView"},"buildPolling":{"description":"Jak často kontrolujeme nové buildy her","label":"Kontroly aktualizací","options":{"fast":"Rychle (každých {{minutes}} min)","normal":"Normální (každých {{min}}–{{max}} minut)","turbo":"Turbo (každých {{minutes}} min)"}},"cliOverride":"(Nastaveno pomocí argumentu příkazového řádku)","developerModeEnabled":"Zobrazit pokročilé nástroje","developerModeEnabledDescription":"Pokročilé nástroje pro zaměstnance Epic Games. Vypněte to a skryjete odznaky sestavení, překrytí a zbytek této sekce.","egsZeroTrust":{"description":"Přihlásí vás k Epic Zero Trust, což obchod potřebuje k zobrazení EGS v2","label":"Používat EGS Zero Trust","paste":{"apply":"Použít","description":"Přihlaste se na stránku Zero Trust ve vašem prohlížeči a poté sem vložte JSON stránky nebo token.","error":"Tento token se nepodařilo použít.","errors":{"empty":"Vložte JSON stránky Zero Trust nebo její token.","expired":"Platnost tohoto tokenu vypršela. Získejte nový ze stránky Zero Trust.","noExpiry":"Tento token nemá datum vypršení platnosti, proto jej nelze použít.","notAToken":"To není token Zero Trust. Vložte celou stránku Zero Trust nebo její token.","wrongIssuer":"Tento token nebyl vydán systémem přihlášení Epic Zero Trust."},"label":"Místo toho vložit token","openInBrowser":"Otevřít v prohlížeči","placeholder":"Vložte JSON nebo token"},"signIn":{"action":"Přihlásit se pomocí Zero Trust","cancelled":"Okno pro přihlášení bylo zavřeno před dokončením přihlášení.","description":"Otevře se okno pro přihlášení, které se samo zavře, jakmile se přihlásíte","error":"Nepodařilo se přihlásit. Zkontrolujte protokoly a zkuste to znovu.","label":"Přihlášení Zero Trust","timedOut":"Vypršel časový limit pro přihlášení. Zkuste to znovu."},"status":{"active":"Aktivní pro {{env}} do {{time}}","audMismatch":"Tento token je pro jiné prostředí. Přihlaste se znovu pro {{env}}.","expired":"Vypršel. Přihlaste se znovu.","none":"Není k dispozici token pro {{env}}"}},"environment":"Prostředí","environmentOptions":{"ci":"CI","gamedev":"Vývoj her","prod":"Produkce"},"externalRescan":{"description":"Jak často vyhledáváme nové hry z\xA0jiných obchodů","label":"Zkontrolovat jiné obchody","option":"Každých {{minutes}} min","options":{"fast":"Rychle (každých {{minutes}} min)","normal":"Normální (každých {{minutes}} min)","slow":"Pomalé (každých {{minutes}} min)","turbo":"Turbo (každých {{minutes}} min)"}},"fabStyleOverrides":"Přepsání stylů Fabu","fabStyleOverridesDescription":"Slaďte vzhled Fabu s launcherem. Vypnutím zobrazíte vlastní styl Fabu.","flagFromSource":"Z LaunchDarkly","flagFromSourceSameAsDefault":"Z LaunchDarkly, stejné jako výchozí","flagLdValueAbsent":"Nenastaveno v LaunchDarkly","flagLdValueLabel":"Hodnota LD: {{value}}","flagMatchesDefault":"Odpovídá výchozímu","flagNotInSource":"Není v LaunchDarkly","flagOverridden":"Přepsáno","flagSourceDefaults":"Pouze výchozí nastavení","flagSourceDefaultsDescription":"Nic nebylo načteno. Toto jsou hodnoty zkompilované do této sestavy a případná přepsání.","flagSourceDirect":"Direct","flagSourceDirectDescription":"Přečteno přímo z LaunchDarkly pomocí in-process SDK.","flagSourceLabel":"Zdroj","flagSourceRelay":"Relé","flagSourceRelayDescription":"Načítáno z námi provozovaného přepínacího relé, které udržuje jediné spojení s LaunchDarkly.","forceRtl":"Překlopit uživatelské rozhraní pro RTL","forceRtlDescription":"Zrcadlově otočte uživatelské rozhraní spouštěče zprava doleva, přičemž zachováte aktuální jazyk, abyste mohli otestovat RTL, aniž byste museli číst arabsky. Překlopí se pouze uživatelské rozhraní spouštěče. Vložená webová zobrazení, jako je obchod a Fab, si zachovají svůj směr, pokud není vybráno skutečné národní prostředí RTL. Znovu načte okno.","groups":{"build":"Sestavení launcheru","diagnostics":"Diagnostika","downloads":"Stahování","performance":"Výkon","social":"Sociální funkce","storeAndFab":"Obchod a Fab","tools":"Nástroje"},"hideSocialPanel":"Skrýt sociální panel","hideSocialPanelDescription":"Skrýt ukotvený panel přátel a chatu","installCheck":{"action":"Zkontrolovat","allClearBody":"Nic nebylo třeba opravovat, takže nic nebylo nahráno.","allClearTitle":"Instalační data jsou konzistentní","busy":"Ověřování…","busyAria":"Ověřování instalačních dat","close":"Zavřít","copied":"Zkopírováno","copy":"Kopírovat","description":"Kontroluje instalační záznamy launcheru, opravuje nekonzistence a nahraje důkazy, pokud něco najde. Herní soubory nejsou nikdy čteny ani měněny.","failedTitle":"Kontrola se nespustila","fix":{"addedToRepair":"přidáno do her k opravě","arpEntryAdded":"záznam přidán","arpEntryRemoved":"položka odstraněna","cacheRemoved":"odebráno","componentsUpdated":"komponenty aktualizovány","entryDropped":"záznam zrušen","fileRewritten":"soubor přepsán","keptNewest":"ponecháno {{detail}}","linkedToParent":"propojeno s {{detail}}","notChanged":"nezměněno","recordAndAddOnsDeleted":"záznam a záznamy doplňků smazány","recordDeleted":"záznam smazán","reportOnly":"pouze nahlášeno","versionSet":"verze nastavena na {{detail}}"},"modalTitle":"Kontrola instalačních dat","problem":{"addOnNotOnLatestBuild":"Instalace {{subject}} ({{artifactId}}) nemá nejnovější verzi","arpEntryWithoutRecord":"Položka {{subject}} v části Přidat nebo odebrat programy nemá záznam","componentSelectionMissing":"Instalace {{subject}} ({{artifactId}}) nemá výběr komponent","componentSelectionStale":"Výběr komponent instalace {{subject}} ({{artifactId}}) je neaktuální","componentsNoLongerExist":"Instalace {{subject}} ({{artifactId}}) má vybrané odebrané komponenty: {{detail}}","duplicateAppId":"Instalace {{subject}} ({{artifactId}}) duplikuje {{detail}}","fabPluginWithoutEngine":"Engine Fab pluginu {{subject}} ({{artifactId}}) není nainstalován","fileHeaderUnreadable":"{{subject}}: hlavička nečitelná při spouštění ({{detail}})","fileLeftover":"Zbývající soubor {{subject}}","fileUnparsableLines":"{{subject}}: počet řádků, které nelze analyzovat: {{detail}}","folderMissing":"Chybí složka instalace {{subject}} ({{artifactId}})","folderSpelledDifferently":"Složka je zapsána více způsoby: {{detail}}","manifestMissing":"Instalace {{subject}} ({{artifactId}}): chybí manifest","manifestUnreadable":"Manifest instalace {{subject}} ({{artifactId}}) je nečitelný","manifestVersionMismatch":"Verze instalace {{subject}} ({{artifactId}}) se liší od manifestu","missingField":"Instalace {{subject}} ({{artifactId}}) postrádá {{detail}}","missingParentLink":"Instalaci {{subject}} ({{artifactId}}) chybí nadřazený odkaz","noSdmetaForTags":"Instalace {{subject}} ({{artifactId}}) má štítky, ale její sestavení nemá seznam komponent","orphanAddOn":"Instalace {{subject}} ({{artifactId}}) je doplněk bez základní hry ve své složce","parentInOtherFolder":"Nadřazená instalace pro {{subject}} ({{artifactId}}) je v jiné složce","parentInvalid":"Instalace {{subject}} ({{artifactId}}) má neplatný nadřazený odkaz","parentMissing":"Nadřazená instalace pro {{subject}} ({{artifactId}}) neexistuje","pendingTagsDisagree":"Instalace {{subject}} ({{artifactId}}) – čekající komponenty se liší od aktuálního seznamu","recordWithoutArpEntry":"Instalace {{subject}} ({{artifactId}}) nemá položku v části Přidat nebo odebrat programy","requiredComponentsMissing":"Instalace {{subject}} ({{artifactId}}) postrádá požadované komponenty: {{detail}}","sdmetaFetchFailed":"Instalaci {{subject}} ({{artifactId}}) se nepodařilo získat nejnovější seznam komponent ({{detail}})","staleManifestSummary":"Souhrn manifestu {{subject}} nemá žádný záznam","stalePendingUninstall":"Čekající odinstalace {{subject}} již neexistuje","staleQueueEntry":"Položka fronty stahování pro {{subject}} nemá záznam","stuckIncomplete":"Instalace {{subject}} ({{artifactId}}) zůstala neúplná","twoBaseGamesInFolder":"Dvě základní hry v {{subject}}: {{detail}}","unexplainedTags":"Instalace {{subject}} ({{artifactId}}) má štítky, které neodpovídají žádné komponentě: {{detail}}","unownedManifest":"Manifest {{subject}} v {{detail}} nemá záznam"},"problemsTitle":"Problémy a opravy","refusedBody":"Probíhá stahování, aktualizace nebo odinstalace. Dokončete to nebo zrušte a pak to zkuste znovu.","refusedTitle":"Nyní nelze zkontrolovat","repairBody":"Proveďte opravu u každé z těchto her, aby se jejich soubory shodovaly s opravenými záznamy.","repairFolder":"Složka: {{dir}}","repairGame":"{{title}} ({{artifactId}})","repairTitle":"Hry k opravě","row":"{{problem}} → {{action}}","title":"Zkontrolujte instalační data","uploadBody":"Dejte tento kód podpoře. Spolu s ním byly nahrány protokoly, záznamy instalace před a po opravách a kontrolní zpráva.","uploadFailed":"Důkazy nebyly nahrány, ale opravy zůstaly zachovány. {{error}}","uploadTitle":"Kód nahrání"},"launchDarklyConfigs":"Konfigurace LaunchDarkly","loadingFlags":"Načítání příznaků...","noFlagsFound":"Nebyly nalezeny žádné příznaky.","patch":"Oprava","patchBrowse":"Procházet…","patchBuildinfoFilter":"Informace o sestavení launcheru","patchDownloading":"Stahování: {{percent}}","patchError":{"alreadyCurrent":"Již používáte tuto verzi.","bundleMissing":"Nepodařilo se najít {{fileName}} vedle informací o sestavení. Umístěte tento soubor do stejné složky.","failed":"Oprava se nezdařila. Zkontrolujte své připojení a protokoly pro podrobnosti.","input":"Zadejte vydanou verzi sestavení – produkční sestavení, jako je 0.40.0+gf18ca21, nebo vývojové sestavení, jako je 0.40.1-RC.393.","invalidBuildinfo":"Tento soubor neobsahuje informace o sestavení pro vydanou verzi launcheru. Vyberte soubor JSON s informacemi o sestavení dané platformy.","localFailed":"Nepodařilo se provést aktualizaci z tohoto souboru. Podrobnosti najdete v protokolech.","noPlatformEntry":"Tyto informace o sestavení neobsahují aktualizaci launcheru pro tuto platformu.","notFound":"Nepodařilo se načíst tuto verzi. Zkontrolujte řetězec verze a své připojení a zkuste to znovu.","signatureMismatch":"Podpis souboru aktualizace neodpovídá aktualizačnímu klíči tohoto launcheru.","unavailableThisSession":"Samoaktualizace není v této relaci k dispozici. Restartujte Launcher a zkuste to znovu.","versionMismatch":"Soubor aktualizace je podepsán pro jinou verzi, než která je uvedena v informacích o sestavení."},"patchLazy":"Instalovat jako odloženou aktualizaci","patchLazyStaged":"Staženo. Klikněte na {{label}} na dolní liště a nainstalujte ji, nebo se nainstaluje při příštím spuštění launcheru.","patchLocalPlaceholder":"Nebyl vybrán žádný soubor","patchLocalStaged":"Připraveno. Kliknutím na {{label}} na spodní liště provedete instalaci.","patchPlaceholder":"např. 0.40.0+gf18ca21 nebo 0.40.1-RC.393","patchSource":{"label":"Aktualizace z","localFile":"Místní informace o sestavení","version":"Cloudová verze"},"patchSwitchesToManual":"Přepne kanál vydání na ruční","patchToTag":"Přepněte na konkrétní sestavení","preferredCdn":{"default":"Automaticky","description":"Nové a obnovené stahování vyzkouší nejprve tuto síť CDN. U sestavení, která vyžadují podepsané odkazy ke stažení, služba stahování stále vybírá síť CDN.","label":"Preferovaná síť CDN"},"replayFirstRun":{"action":"Resetujte a restartujte","description":"Odhlaste se, vypněte všechny ostatní obchody a odstraňte hry, které z nich byly přidány, a restartujte, aby se první spuštění (FTUE) — migrace z předchozího launcheru a přihlášení — spustilo znovu od začátku.","error":"Nemohli jsme resetovat FTUE. Zkontrolujte protokoly a zkuste to znovu.","heading":"Začít znovu","label":"Resetovat a spustit FTUE"},"restart":{"action":"Restartovat","description":"Zavřete a znovu otevřete spouštěč","error":"Nepodařilo se restartovat. Zkontrolujte záznamy a zkuste to znovu.","label":"Restartujte spouštěč"},"retryCanceledUpdates":{"description":"Zkusit znovu, až bude k dispozici jiná verze","label":"Opakovat zrušené aktualizace"},"show":"Zobrazit","showBuildBadges":"Zobrazit odznaky sestavení","showBuildBadgesDescription":"Zobrazit sestavení, kanál a prostředí","showDownloadDebugInfo":"Povolit ladicí informace o stahování","showLogConsole":"Zobrazit konzoli záznamů","showLogConsoleDescription":"Otevřít samostatné okno, které zobrazuje protokol launcheru během jeho zápisu. Zavřením okna se launcher nezavře.","showPerformanceOverlay":"Zobrazit překryv výkonu","socialOverlay":{"build":"Sestavení překryvného panelu sociálních funkcí","description":"Načtěte překryvný panel z této adresy URL místo sestavení hostovaného pro vaše prostředí. Epic hostuje pouze (*.epicgames.dev, *.ol.epicgames.net) nebo localhost, a spouštěč musí běžet s parametrem -debugtools. Ponechte prázdné pro použití hostované verze. Spouštěč se restartuje, když použijete změnu.","error":"Tato URL byla odmítnuta. Použijte absolutní adresu URL https na hostiteli Epic (*.epicgames.dev nebo *.ol.epicgames.net) nebo localhost.","load":"Načíst"},"v1Migration":{"appliedSummary_one":"Počet přenesených nastavení: {{count}}.","appliedSummary_other":"Počet přenesených nastavení: {{count}}.","description":"Spusťte migraci z předchozího launcheru ručně, krok za krokem","failed":"Migrace se nepodařila spustit: {{error}}","heading":"Migrujte z předchozího launcheru","label":"Migrujte z předchozího launcheru","noConfigFound":"Na tomto počítači nebyl nalezen žádný předchozí launcher, takže nic nebylo změněno.","nothingToCarry":"Nastavení předchozího launcheru byla čitelná, ale neobsahovala nic, co bychom přenesli.","preview":"Náhled změn","previewSummary_one":"Počet nastavení, která by se přenesla: {{count}}.","previewSummary_other":"Počet nastavení, která by se přenesla: {{count}}.","run":"Spusťte migraci","saveFailed":"Nastavení předchozího launcheru byla načtena, ale nepodařilo se je uložit. Nic se nezměnilo.","severalAccounts":"Toto zařízení má více než jeden účet z předchozího launcheru a nic neurčuje, který se zde přihlašuje, a proto byla přeskočena nastavení specifická pro účet.","status":{"accountUnknown":"Neznámý účet","carried":"Převedeno","declined":"Zachováno výchozí","noEquivalent":"Zde není ekvivalent","notSet":"Nikdy nenastaveno","unreadable":"Nelze přečíst"},"steps":{"games":{"description":"Přesuňte nainstalované hry z předchozího launcheru bez opětovného stahování","disabledReason":"Zapněte nastavení obsahu předchozího launcheru pro import her.","failed":"Nepodařilo se spustit import: {{error}}","importedSummary_one":"{{count}} hra importována.","importedSummary_other":"Počet importovaných her: {{count}}.","label":"Nainstalované hry","noneImported":"Nebyly nalezeny žádné hry z předchozího launcheru k importu.","scanning":"Skenuji nainstalované hry…","start":"Importovat hry"},"settings":{"description":"Umístění instalace, jazyk, oznámení, limity stahování a automatická aktualizace","label":"Nastavení"}}},"view":"Zobrazit","whatsNewPopup":{"description":"Otevře vyskakovací okno, které se uživatelům zobrazí po aktualizaci, s nejnovějšími poznámkami k vydání. Nezmění to, co uvidí příště.","label":"Zobrazit vyskakovací okno „Co je nového“"}}`),
+    downloads: {
+      autoLaunchOnDownloadComplete: {
+        description: `Spouštějte hry a aplikace po dokončení instalace`,
+        title: `Spustit hry po instalaci`
+      },
+      automaticDownloads: {
+        description: `Tituly, které jste delší dobu nepoužili, se aktualizují při jejich spuštění`,
+        title: `Automaticky aktualizovat nedávno aktivní hry`
+      },
+      changeInstallDirectory: `Změnit`,
+      defaultInstallDirectory: `Umístění instalace pro hry`,
+      downloadSchedule: {
+        description: `Stahujte pouze v naplánovaných hodinách`,
+        endTime: `Konec`,
+        equalTimesError: `Časy zahájení a ukončení nemohou být stejné. Zvolte jiné časy.`,
+        startTime: `Začátek`,
+        title: `Naplánovaná stahování`
+      },
+      fab: {
+        heading: `Fab`,
+        leftovers: {
+          action: `Přezkoumání`,
+          calculating: `Počítání velikosti…`,
+          description: `Nedokončená stahování z Fab zabírají {{size}}`,
+          dialog: {
+            description: `Nedokončená stahování z\xA0Fab. Jejich odebráním uvolníte místo na disku bez změny svých projektů.`,
+            freed: `Uvolněno: {{size}}`,
+            nothingLeft: `Žádná nedokončená stahování z Fab.`,
+            remove: `Odebrat`,
+            removeAll: `Odebrat vše`,
+            removed_one: `Removed {{count}} download`,
+            removed_other: `Removed {{count}} downloads`,
+            title: `Nedokončená stahování z Fab`
+          },
+          removing: `Odebírání…`,
+          title: `Nedokončená stahování z Fab`,
+          toast: {
+            failed: `Nepodařilo se odebrat nedokončené stahování z Fab: {{error}}`,
+            removed_one: `Removed {{count}} unfinished Fab download`,
+            removed_other: `Removed {{count}} unfinished Fab downloads`,
+            removedFreed_one: `Removed {{count}} unfinished Fab download and freed {{size}}`,
+            removedFreed_other: `Removed {{count}} unfinished Fab downloads and freed {{size}}`
+          }
+        }
+      },
+      gameplayLimit: {
+        description: `Platí, dokud běží hry nebo aplikace`,
+        title: `Aktivní omezení rychlosti stahování`,
+        unlimited: `Neomezený`
+      },
+      inPlaceEngineUpdates: {
+        description: `Využívá méně místa na disku a mělo by dojít k rychlejší instalaci aktualizací, ale místní instalace mohou přestat fungovat, dokud se aktualizace nedokončí`,
+        title: `Aktualizovat Unreal Engine na místě`
+      },
+      memoryLimit: {
+        description: `Kolik paměti lze při stahování využít před zápisem na disk, od {{min}} do {{max}} MB v tomto počítači`,
+        descriptionUnknownMax: `Kolik paměti lze při stahování využít před zápisem na disk`,
+        info: `To může mít vliv na rychlost instalace a aktualizace: s menší pamětí se větší část stahovaných dat zapisuje na disk a znovu se z něj načítá`,
+        title: `Povolená paměť RAM při stahování`,
+        unit: `MB`
+      },
+      speedLimit: {
+        description: `Ponechte prázdné, pokud nechcete omezit rychlost`,
+        title: `Omezení rychlosti stahování`,
+        unlimited: `Neomezený`
+      },
+      speedUnit: {
+        bits: `Megabity za sekundu`,
+        bytes: `Megabajty za sekundu`,
+        description: `Zvolte, jak se zobrazují rychlosti stahování a disku`,
+        title: `Zobrazení rychlosti`
+      },
+      toolsInstallDirectory: `Umístění instalace pro vývojářské nástroje`,
+      updateGamesWhilePlaying: {
+        description: `Stahuje se s aktivním omezením rychlosti stahování a dokončí se, jakmile zavřete hru. Vyžaduje volné místo pro dočasnou kopii změněných souborů. Hru nemůžete znovu spustit, dokud se aktualizace nedokončí.`,
+        title: `Stahovat aktualizace během spuštěné hry`
+      },
+      verifyAllFilesOnUpdate: {
+        description: `Kontroluje také soubory, které aktualizace nemění (to může trvat déle)`,
+        title: `Ověřit všechny soubory během aktualizací`
+      },
+      verifyFilesOnDrive: {
+        description: `Čte každý zapsaný soubor zpět z disku, nikoli z paměti, aby se odhalilo selhávající úložiště. Na pevných discích je pomalejší.`,
+        title: `Ověřit soubory přímo na disku`
+      }
+    },
+    errors: {
+      saveFailed: `Nepodařilo se uložit toto nastavení. Zkontrolujte připojení a zkuste to znovu.`
+    },
+    general: {
+      cloudSaves: `Uložené pozice v\xA0cloudu`,
+      cloudSavesDescription: `Synchronizujte uložené pozice her s vaším Epic účtem, pro hry, které to podporují`,
+      launchOnStartup: `Spustit launcher při spuštění počítače`,
+      launchOnStartupDescription: `Spouštět launcher při spuštění počítače`,
+      minimizeToTray: `Nechat launcher běžet při zavření`,
+      minimizeToTrayDescription: `Ponechat launcher spuštěný v oznamovací oblasti`,
+      minimizeToTrayDescriptionMac: `Nechat launcher běžet v řádku nabídek`,
+      minimizeToTrayMac: `Nechat launcher běžet při zavření`,
+      startUpLocation: `Záložka při spuštění`,
+      startUpLocationDefault: `Naposledy použito`,
+      startUpLocationDescription: `Zvolte, která záložka se otevře při spuštění`,
+      verboseLogs: `Podrobné protokoly`,
+      verboseLogsDescription: `Zaznamenává další podrobnosti do souborů protokolu launcheru k diagnostice problémů.`
+    },
+    info: {
+      moreInfo: `Další informace:`
+    },
+    language: {
+      description: `Vyberte jazyk používaný v celém launcheru.`,
+      system: `Výchozí nastavení systému`,
+      title: `Jazyk`
+    },
+    library: {
+      manageHiddenItems_one: `Spravovat skryté položky ({{count}})`,
+      manageHiddenItems_other: `Spravovat skryté položky ({{count}})`,
+      manageHiddenItemsEmpty: `Spravovat skryté položky — žádné skryté`,
+      showHiddenItems: `Zobrazit skryté položky`,
+      showHiddenItemsFailed: `Nepodařilo se uložit toto nastavení. Zkuste to prosím znovu.`
+    },
+    nav: {
+      about: `Informace`,
+      debug: `Ladění`,
+      downloads: `Stahování`,
+      general: `Obecné`,
+      library: `Knihovna`,
+      navigation: `Procházení`,
+      notifications: `Oznámení`,
+      system: `Systém`
+    },
+    navigation: {
+      addTabs: {
+        description: `Vyberte nebo přetáhněte položky a přidáte je`,
+        title: `Přidat do svých záložek`
+      },
+      contextMenu: {
+        customize: `Přizpůsobit horní lištu…`,
+        moveLeft: `Posunout doleva`,
+        moveRight: `Posunout doprava`,
+        remove: `Odebrat z horní lišty`,
+        unpin: `Odepnout z horní lišty`
+      },
+      editCue: {
+        body: `Vyberte, co se zobrazí v horní liště, a změňte pořadí. Můžete také kliknout pravým tlačítkem na horní lištu a zobrazit další možnosti.`,
+        dismiss: `Zrušit`,
+        edit: `Upravit horní lištu`,
+        title: `Přizpůsobte si svou horní lištu`
+      },
+      gamePicker: {
+        empty: `Nebyly nalezeny žádné hry`,
+        searchPlaceholder: `Hledat ve vaší knihovně`,
+        title: `Připnout hru`
+      },
+      hideLabels: `Skrýt popisky`,
+      hideLabelsDescription: `Zobrazte v horní liště pouze ikony`,
+      items: {
+        divider: `Oddělovač`,
+        game: `Připnout hru`
+      },
+      limitGames: `Můžete připnout až {{max}} her. Chcete-li připnout další, odeberte připnutou hru.`,
+      limitItems: `Horní lišta je plná. Pojme až {{max}} položek. Odeberte jednu pro přidání další.`,
+      presets: {
+        both: `Hráč a Vývojář`,
+        bothDescription: `Výchozí rozložení`,
+        custom: `Vlastní`,
+        customDescription: `Vlastní rozložení`,
+        customOverflow: `+{{count}}`,
+        developer: `Vývojář`,
+        developerDescription: `Každá sekce Vývoj`,
+        player: `Hráč`,
+        playerDescription: `Obchod a Knihovna`
+      },
+      removeItem: `Odebrat {{item}}`,
+      resetConfirm: {
+        body: `Vaše horní lišta se vrátí na výchozí nastavení Epic a vaše vlastní rozložení bude odebráno.`,
+        cancel: `Zrušit`,
+        confirm: `Obnovit výchozí nastavení`,
+        title: `Obnovit výchozí horní lištu?`
+      },
+      resetToDefault: `Obnovit výchozí nastavení`,
+      setupDescription: `Můžete to doladit níže`,
+      setupTitle: `Přizpůsobte si svou horní lištu`,
+      showClips: `Zobrazit klipy`,
+      showClipsDescription: `Přidejte si do horní lišty sekci Klipy a sledujte i upravujte své klipy z her Fortnite a Rocket League`,
+      yourTabs: {
+        description: `Přetáhněte pro změnu pořadí`,
+        title: `Vaše záložky`
+      }
+    },
+    pageTitle: `Nastavení`,
+    performanceProfile: {
+      advanced: {
+        title: `Pokročilé volby`,
+        warning: `Níže uvedená nastavení mohou ovlivnit funkčnost obchodu nebo přihlášení`,
+        warningTitle: `Experimentální nastavení`
+      },
+      advancedOptions: {
+        button: `Otevřít`,
+        description: `Přepsat jednotlivá nastavení výkonu`,
+        label: `Pokročilé možnosti`,
+        modalTitle: `Pokročilé možnosti`
+      },
+      destroyBackgroundedTabs: {
+        description: `Zavřít záložku Obchod po jejím opuštění`,
+        label: `Zavřít záložky na pozadí`
+      },
+      destroyMode: {
+        description: `Ukončete webové zobrazení obchodu po jeho opuštění. Aplikuje se za provozu – není nutný restart.`,
+        fiveMinutes: `Po 5 minutách`,
+        heading: `Zavřít karty na pozadí`,
+        immediate: `Ihned`,
+        never: `Nikdy`,
+        thirtySeconds: `Po 30 sekundách`
+      },
+      flags: {
+        aggressiveCacheDiscard: {
+          description: `Snižuje využití RAM na úkor CPU a disku: stránky znovu načítají a dekódují prostředky po uvolnění paměti.`,
+          label: `Důsledně vyprázdněte mezipaměti`,
+          tooltip: `Uvolnit mezipaměti renderu při nedostatku paměti.`
+        },
+        aggressiveDomstorageFlushing: {
+          label: `Důsledně zapisovat místní úložiště na disk`,
+          tooltip: `Trvale ukládat úložiště DOM při každém zápisu. Mírně vyšší aktivita disku.`
+        },
+        capV8Heap128Mb: {
+          description: `Složitější stránky mohou vyčerpat paměť`,
+          label: `Omezte haldu V8 na 128 MB`,
+          tooltip: `Omezte V8 haldu každého renderovacího modulu.`
+        },
+        disableBackgroundNetworking: {
+          description: `Aktualizace na pozadí nebudou spuštěny`,
+          label: `Zakázat síťovou komunikaci na pozadí`,
+          tooltip: `Blokovat provoz HTTP na pozadí Chromia.`
+        },
+        disableComponentUpdate: {
+          label: `Zakázat aktualizace komponent Chromium`,
+          tooltip: `Přeskočit aktualizace komponent Chromium na pozadí.`
+        },
+        disableDomainReliability: {
+          label: `Deaktivovat monitorování spolehlivosti domény`,
+          tooltip: `Přeskočit hlášení chyb Chromia pro jednotlivé domény.`
+        },
+        disableGpu: {
+          label: `Zakázat akceleraci GPU`,
+          tooltip: `Vynutit vykreslování CPU. Snižuje využití VRAM za cenu vyšší zátěže CPU.`
+        },
+        inProcessGpu: {
+          label: `Spustit GPU v procesu`,
+          tooltip: `Sloučit proces GPU do renderovacího modulu. Méně procesů, nižší základní využití RAM.`
+        },
+        jitless: {
+          description: `Využívá méně paměti, ale může snížit výkon`,
+          label: `Spustit V8 bez JIT`,
+          tooltip: `Zakázat just-in-time kompilaci ve V8.`
+        },
+        killAudioServiceOop: {
+          label: `Zakázat zvuk mimo proces`,
+          tooltip: `Spustit zvuk v hlavním procesu. O jeden vykreslovač méně za cenu ztráty izolace zvukového procesu.`
+        },
+        killInterestCohort: {
+          label: `Zakázat zájmovou kohortu`,
+          tooltip: `Zakázat FLoC / Topics API.`
+        },
+        killMediaRouter: {
+          label: `Zakázat směrovač médií`,
+          tooltip: `Zakázat Cast / komponenty pro směrování médií.`
+        },
+        killOptimizationGuide: {
+          label: `Vypnout průvodce optimalizací`,
+          tooltip: `Zakázat službu optimalizační příručky prohlížeče Chromium.`
+        },
+        killOptimizationHints: {
+          label: `Vypnout optimalizační tipy`,
+          tooltip: `Zakázat přednačítání / nápovědy k načítání prohlížeče Chromium.`
+        },
+        killPrivacySandboxAds: {
+          label: `Zakázat API pro reklamy Privacy Sandbox`,
+          tooltip: `Deaktivovat reklamní komponenty Privacy Sandbox prohlížeče Chromium.`
+        },
+        killTranslate: {
+          label: `Vypnout překlad stránky`,
+          tooltip: `Zakázat vestavěnou překladovou komponentu prohlížeče Chromium.`
+        },
+        lowEndDeviceMode: {
+          label: `Režim pro slabší zařízení`,
+          tooltip: `Řekněte Chromiu, že se jedná o zařízení s nízkými zdroji. Redukuje interní mezipaměti a přednačítání.`
+        },
+        prewarmStore: {
+          label: `Přednačíst obchod`,
+          tooltip: `Načíst obchod na pozadí po přihlášení, aby se okamžitě otevřel. Vypnout pro úsporu paměti.`
+        },
+        tightenDiskCache: {
+          label: `Zmenšit diskovou mezipaměť HTTP`,
+          tooltip: `Zmenšit diskovou mezipaměť HTTP Chromia.`
+        },
+        tightenMediaCache: {
+          label: `Zmenšit mezipaměť médií`,
+          tooltip: `Zmenšit diskovou mediální mezipaměť Chromia.`
+        }
+      },
+      hybridGpu: {
+        description: `Pomocí Windows vyberte GPU launcheru`,
+        label: `Nastavení grafiky Windows`,
+        openSettings: `Otevřít nastavení`,
+        title: `Notebooky s hybridní grafikou`
+      },
+      indicator: {
+        tooltipCustom: `Vlastní profil výkonu je aktivní. Kliknutím otevřete nastavení výkonu.`,
+        tooltipLowResources: `Aktivní je profil Nízká spotřeba prostředků. Kliknutím otevřete nastavení výkonu.`
+      },
+      pending: {
+        restartLabel: `Restartujte pro uplatnění`,
+        restartingLabel: `Restartování…`,
+        tooltip: `Restartujte pro uplatnění nastavení výkonu.`
+      },
+      preloadStore: {
+        label: `Přednačíst obchod`
+      },
+      preset: {
+        custom: {
+          description: `Použijte individuální nastavení výkonu`,
+          label: `Vlastní`
+        },
+        default: {
+          description: `Udržuje záložky na pozadí načtené`,
+          label: `Výchozí nastavení`
+        },
+        editHint: `Vyberte Vlastní pro úpravu možností níže`,
+        groupLabel: `Profil výkonu`,
+        heading: `Profil výkonu`,
+        lockedTooltip: `Nastavte profil výkonu na Vlastní k úpravě této možnosti`,
+        lowResources: {
+          description: `Snižuje využití paměti opětovným načítáním záložek na pozadí a omezením funkcí na pozadí`,
+          label: `Nízká spotřeba prostředků`
+        }
+      },
+      readonlyHint: `Přepněte na Vlastní pro úpravu jednotlivých příznaků.`,
+      unloadAfter: {
+        label: `Uvolnit obchod a Fab po uplynutí`,
+        options: {
+          fiveMinutes: `5 minut`,
+          immediate: `Ihned`,
+          never: `Nikdy`,
+          thirtySeconds: `30 sekund`
+        }
+      }
+    },
+    releaseChannel: {
+      channelLines: {
+        canary: `Canary: Nejnovější funkce, může být nestabilní`,
+        manual: `Ručně: Zůstaňte u aktuální verze, dokud nezměníte kanály nebo neprovedete ruční opravu`,
+        stable: `Stabilní: produkční vydání`,
+        stage: `Předprodukční: předběžná sestavení`
+      },
+      heading: `Kanál vydání`,
+      helperIntro: `Vyberte, který kanál vydání sledujete.`,
+      options: {
+        canary: `Canary`,
+        manual: `Ruční`,
+        stable: `Stabilní`,
+        stage: `Předprodukční`
+      },
+      updating: `Probíhá aktualizace...`
+    },
+    search: {
+      label: `Prohledat nastavení`,
+      noResults: `Žádné výsledky`,
+      placeholder: `Hledat`
+    },
+    sections: {
+      about: `Informace`,
+      developerBuild: `Podrobnosti o sestavení`,
+      developerBuildDetails: `Podrobnosti o sestavení`,
+      developerDebug: `Ladění a diagnostika`,
+      developerEnvironment: `Prostředí a samoaktualizace`,
+      developerExperimental: `Experimentální funkce`,
+      developerGameUpdates: `Aktualizace hry`,
+      downloads: `Stahování`,
+      languageAndStartup: `Jazyk a spuštění`,
+      library: `Knihovna`,
+      navigation: `Procházení`,
+      notificationsAndWindow: `Oznámení a okno`,
+      performance: `Výkon`
+    },
+    system: {
+      cpuRendering: `Použít vykreslování CPU`,
+      cpuRenderingDescription: `Vykresluje launcher pomocí procesoru místo grafické karty. Zkuste to tehdy, kdy se stránky v\xA0launcheru zobrazují prázdné, černé nebo nečitelné. Projeví se po restartu.`,
+      cpuRenderingDescriptionOverridden: `Vykresluje launcher pomocí procesoru místo grafické karty. Toto nastavení není aktivní: způsob vykreslování launcheru určuje spouštěcí parametr nebo nastavení grafiky vašeho systému.`,
+      rendering: `Vykreslování`,
+      restartNow: `Restartovat nyní`,
+      restarting: `Restartování…`
+    },
+    title: `Nastavení`
+  },
+  q = e({
+    default: () => J
+  }),
+  J = {
+    gameInvites: {
+      accept: `Přijmout`,
+      decline: `Odmítnout`,
+      toastMessage: `Pozvánka do hry od uživatele {{name}}`
+    },
+    micPermissionPreAlert: {
+      body: `Chcete-li mluvit v hlasovém chatu skupiny, Epic Games Launcher potřebuje přístup k vašemu mikrofonu. Vyberte možnost {{ok}} a\xA0poté povolte přístup, až se vás systém zeptá.`,
+      title: `Povolit přístup k mikrofonu`
+    },
+    panel: {
+      keyboardEntry: `Sociální panel`,
+      keyboardEntryEnd: `Konec sociálního panelu`,
+      loadError: {
+        message: `Zkontrolujte připojení a zkuste to znovu.`,
+        retry: `Zkusit znovu`,
+        title: `Nepodařilo se načíst sociální panel`
+      },
+      loading: `Načítání sociálního panelu`
+    }
+  },
+  Y = e({
+    default: () => X
+  }),
+  X = {
+    app: {
+      menu: {
+        go: `Pokračovat`,
+        settings: `Nastavení…`
+      }
+    },
+    product: {
+      name: `Epic Games Launcher`
+    },
+    social: {
+      chatWindowTitle: `Okno chatu`,
+      friendsWindowTitle: `Přátelé`,
+      voiceParty: {
+        overlay: {
+          deafened: `Ztlumený zvuk`,
+          inParty: `V hlasovém chatu`,
+          muted: `Mikrofon ztlumený`,
+          speaking: `Mluví v hlasovém chatu`
+        }
+      }
+    },
+    store: {
+      egsZeroTrustSignInTitle: `Přihlášení s Epic Zero Trust – {{host}}`
+    },
+    tray: {
+      dock: {
+        busy: `…`,
+        percent: `{{percent}}\xA0%`
+      },
+      eta: {
+        hrsAndMins: `Zbývá {{hours}}\xA0h {{mins}}\xA0min`,
+        hrsOne: `Zbývá 1\xA0hod`,
+        hrsOther: `Zbývá {{count}}\xA0hod`,
+        lessThanMin: `zbývá méně než 1 minuta`,
+        minsOne: `Zbývá 1\xA0min`,
+        minsOther: `{{count}}\xA0min zbývá`
+      },
+      menu: {
+        downloads: `Stahování`,
+        exit: `Odejít`,
+        fab: `Fab`,
+        library: `Knihovna`,
+        openProduct: `Otevřít {{product}}`,
+        preferences: `Preference`,
+        signOut: `Odhlásit se`,
+        store: `Obchod`,
+        unrealEngine: `Vývoj`
+      },
+      tooltip: {
+        driveFull: `Epic Games: {{drive}} je plný. Čekající stahování: {{count}}`,
+        fallbackTitle: `Hra`,
+        finalizing: `Epic Games: dokončuje {{title}}`,
+        installing: `Epic Games: instaluje se {{title}}, {{percent}}\xA0%`,
+        installingStarting: `Epic Games: instaluje se {{title}}`,
+        paused: `Epic Games: pozastavena instalace {{title}}, {{percent}}\xA0%`,
+        queued: `Epic Games: přidáno do fronty pro instalaci {{title}}`,
+        repairing: `Epic Games: opravuje se {{title}}, {{percent}}\xA0%`,
+        secondLine: `{{speed}}, {{eta}}`,
+        uninstalling: `Epic Games: uvolňování místa na disku ({{title}})`,
+        verifying: `Epic Games: ověřování {{title}}, {{percent}}\xA0%`,
+        verifyingStarting: `Epic Games: ověřování {{title}}`,
+        waitingForExit: `Epic Games: {{title}} se aktualizuje po zavření`,
+        waitingForNetwork: `Epic Games: čeká se na připojení k síti pro pokračování ve stahování {{title}}, {{percent}}\xA0%`
+      }
+    },
+    update: {
+      swappingTitle: `Instalace aktualizace`
+    },
+    v1Removal: {
+      close: `Zavřít`,
+      slowPermission: `Hledejte výzvu k povolení systému Windows na hlavním panelu.`,
+      slowRemoving: `Může to trvat několik minut. Můžete dále používat svůj PC.`,
+      stepClosing: `Zavírá se Epic Games Launcher`,
+      stepOf: `Krok {{current}} z\xA0{{total}}`,
+      stepPermission: `Čeká se na vaše svolení`,
+      stepRemoving: `Odstraňování starého spouštěče`,
+      stepReopening: `Znovuotevření Epic Games Launcher`,
+      stuck: `Odstraňování starého launcheru trvá déle, než se očekávalo`,
+      stuckDetail: `Počkejte několik minut a poté znovu otevřete Epic Games Launcher.`,
+      title: `Odstranění starého Epic Games Launcheru`
+    },
+    webview: {
+      attachFailedMessage: `Nepodařilo se spustit spouštěč Epic Games, protože Microsoft Edge WebView2 nereagoval.
+
+Ujistěte se prosím, že se žádné další instance spouštěče ještě nezavírají, a zkuste to znovu. Pokud se tato situace opakuje, zkuste opravit WebView2 Runtime v Nastavení Windows nebo ho přeinstalovat z https://developer.microsoft.com/microsoft-edge/webview2/.`,
+      attachFailedTitle: `Epic Games Launcher`,
+      browserGoneMessage: `Epic Games Launcher přestal zobrazovat své okno. Restartujte ho pro pokračování.`,
+      browserGoneQuit: `Ukončit`,
+      browserGoneRestart: `Restartovat`,
+      runtimeMissingMessage: `Epic Games Launcher potřebuje prostředí Microsoft Edge WebView2 Runtime a systém Windows jej momentálně nemůže najít.
+
+Pokud jej systém Windows právě instaluje nebo aktualizuje, chvíli počkejte a vyberte možnost Opakovat. V opačném případě jej nainstalujte z webu https://developer.microsoft.com/microsoft-edge/webview2/ a vyberte možnost Opakovat.`
+    }
+  },
+  Z = e({
+    default: () => Q
+  }),
+  Q = {
+    article: {
+      desc: {
+        fullReleaseNotes: `Tady je pár novinek: {{release}}. Prohlédněte si poznámky k vydání pro kompletní seznam.`,
+        realityscan22: `RealityScan 2.2 je nyní k dispozici ke stažení a přináší tvůrcům napříč různými odvětvími jednu z nejžádanějších funkcí – podporu grafických karet AMD.`
+      },
+      title: {
+        fullReleaseNotes: `Poznámky k vydání`,
+        whatsNew: `Co je nového: {{release}}`
+      }
+    },
+    back: `Zpět k nástrojům`,
+    details: {
+      developer: `Vývojář`,
+      downloadSize: `Velikost po stažení:`,
+      installSize: `Velikost instalace`,
+      modulesInstalled: `Moduly nainstalovány`,
+      modulesInstalledValue: `{{installed}} z {{total}}`,
+      modulesManageAria: `Spravovat moduly, nainstalováno {{value}}`,
+      moreInfo: `Další info`,
+      platform: `Platforma`,
+      pluginsInstalled: `Nainstalované pluginy`,
+      pluginsInstalledValue: `{{installed}} z {{total}}`,
+      pluginsManageAria: `Spravovat pluginy, nainstalováno: {{value}}`,
+      productWebsite: `Webové stránky produktu`,
+      releaseDate: `Datum vydání`,
+      requiredSpace: `Vyžadované místo`,
+      version: `Verze`
+    },
+    heading: {
+      details: `Detaily`,
+      documentation: `Dokumentace`,
+      media: `Média`,
+      overview: `Přehled`,
+      resources: `Zdroje`,
+      social: `Sledovat`,
+      systemRequirements: `Systémové požadavky`,
+      whatsNew: `Co je nového`
+    },
+    link: {
+      announcement: `Oznámení`,
+      community: `Komunita`,
+      docBasics: `Pochopení základů`,
+      docContent: `Práce s obsahem`,
+      docCpp: `Programování s C++`,
+      docNewUsers: `Unreal Engine pro nové uživatele`,
+      docPipeline: `Nastavení produkčního procesu`,
+      documentation: `Dokumentace`,
+      fullReleaseNotes: `Poznámky k vydání`,
+      seeAllDocumentation: `Zobrazit veškerou dokumentaci`
+    },
+    module: {
+      summary: {
+        availableCount: `{{total}}`,
+        availableLabel: `Moduly k dispozici`,
+        blurb: `Moduly přidávají cílové platformy, ukázkový obsah a zdrojový kód enginu k této verzi.`,
+        configure: `Konfigurovat moduly`,
+        installedCount: `{{installed}} z {{total}}`,
+        installedLabel: `Moduly nainstalovány`,
+        installedUnknown: `Nezaznamenáno`,
+        manage: `Spravovat moduly`,
+        onDiskLabel: `Velikost na disku`,
+        requiredLabel: `Vyžadované místo`,
+        unavailable: `Podrobnosti modulu nejsou pro tuto instalaci k dispozici, takže je zde nelze změnit.`
+      }
+    },
+    overview: {
+      metahuman: `MetaHuman je kompletní rámec, který umožňuje každému tvůrci vytvářet, animovat a používat plně rigované, fotorealistické digitální lidi v různých projektech využívajících Unreal Engine 5.`,
+      realityscan21: `Nová verze RealityScan 2.1 vám přináší zlepšení automatizace a zajímavé aktualizace týkající se importu LiDAR a pracovního postupu.`,
+      realityscan211: `Nová verze RealityScan 2.1.1 vám přináší aktualizace importu a exportu COLMAP, aktualizace exportérů XMP a seznamu obrázků, společně s několika opravami chyb.`,
+      realityscan22: `RealityScan 2.2 přináší dlouho očekávanou podporu grafických procesorů AMD.`,
+      realityscanMobile: `Její doprovodná aplikace <storeLink>RealityScan Mobile</storeLink> umožní mít výkon RealityScan vždy po ruce.`,
+      twinmotionDocs: `Twinmotion je nástroj pro vizualizaci v reálném čase založený na Unreal Engine, který může kdokoli – od architektů, urbanistů a krajinářských specialistů po designéry pracující na spotřebním zboží, dopravě, nebo dokonce módě, a další – použít k rychlé a snadné tvorbě vysoce kvalitních obrázků, panoramat, standardních nebo 360° VR videí a interaktivních prezentací z návrhových dat.`,
+      ue427: `Unreal Engine 4.27 přináší funkce a aktualizace pro všechny tvůrce, nabízí sadu funkcí připravených pro produkci ve virtuální produkci a nově přidanou funkčnost pro uživatele z oblasti AEC a výroby, čímž se Unreal Engine nadále drží v čele technologií. Unreal Engine 4.27 poskytuje správné nástroje a pracovní postupy pro efektivní dokončení práce.`,
+      ue427Features: `GPU Lightmass poskytuje vysokorychlostní baking pro změny osvětlení a rozvržení v rámci jednoho dne a podpora Multi-GPU umožňuje širší záběry kamerou a scénáře současného snímání dvěma kamerami pro In Camera VFX. Pixel-streaming připravený pro produkci poskytuje našim uživatelům větší tvůrčí svobodu a více možností, jak nasadit Unreal Engine. Společnost RAD Game Tools se připojila k Epic Games a balík Oodle Compression Suite a Bink Video jsou nyní k dispozici všem vývojářům Unreal Engine.`,
+      ue50: `Unreal Engine 5.0 umožňuje herním vývojářům a tvůrcům napříč odvětvími realizovat 3D obsah a zážitky nové generace v reálném čase s větší svobodou, věrností a flexibilitou než kdykoli předtím.`,
+      ue51: `Unreal Engine 5.0 byl průlomovým vydáním, které uživatelům přineslo celou řadu nových nástrojů. Verze 5.1 staví na základech verze 5.0 a přináší aktualizace a vylepšení, která dále usnadňují tvorbu 3D obsahu a zážitků nové generace v reálném čase. Zaměřili jsme se na to, aby naše sada funkcí byla robustní, všestranná a usnadňovala pracovní postupy, s ohledem na potřeby různých odvětví.`,
+      ue52: `Unreal Engine 5.2 dále staví na základech a funkcích verzí 5.0 a 5.1 a přináší uživatelům ještě více nových nástrojů. Verze 5.2 přináší další aktualizace a vylepšení, která usnadňují tvorbu 3D obsahu a zážitků nové generace v reálném čase. Nadále se zaměřujeme na to, aby naše sada funkcí byla robustní, všestranná a usnadňovala pracovní postupy, a zároveň myslíme na potřeby různých odvětví.`,
+      ue53: `Unreal Engine 5.3 přináší další vylepšení základní sady nástrojů UE5. Tato verze přináší vylepšení v široké škále oblastí, včetně renderování, tvorby světa, generování procedurálního obsahu (PCG), nástrojů pro animaci a modelování, virtuální produkce, simulace a dalších.`,
+      ue54: `Unreal Engine 5.4 přináší další vylepšení základní sady nástrojů UE5. Tato verze přináší vylepšení v široké škále oblastí, včetně renderování, tvorby světa, generování procedurálního obsahu (PCG), nástrojů pro animaci a modelování, virtuální produkce, simulace a dalších.`,
+      ue55: `Vydání Unreal Engine 5.5 nadále vylepšuje sadu nástrojů UE5. Toto vydání přináší vylepšení v široké škále oblastí, včetně animace, renderování, virtuální produkce, Motion Designu a dalších.`,
+      ue56: `Vydání Unreal Engine 5.6 nadále vylepšuje sadu nástrojů UE5. Tato verze přináší vylepšení v široké škále oblastí, včetně renderování, tvorby světa, animace, MetaHuman, PCG a dalších.`,
+      ue57: `Vydání Unreal Engine 5.7 přináší další vylepšení sady nástrojů UE5. Toto vydání přináší vylepšení v široké škále oblastí, včetně renderování, postav a animace, tvorby světa, PCG a dalších.`,
+      ue58: `Vydání Unreal Engine 5.8 přináší další vylepšení sady nástrojů UE5. Toto vydání přináší vylepšení v široké škále oblastí, včetně renderování, postav a animace, tvorby světa, PCG a dalších.`
+    },
+    plugin: {
+      remove: {
+        body: `Tímto se odstraní {{plugin}} z této verze enginu. Můžete ho později opět nainstalovat. Dojde tak k jeho opětovnému stáhnutí.`,
+        bodyMarketplace: `Tímto se odstraní {{plugin}} z této verze enginu. Chcete-li to obnovit, nainstalujte to znovu z Fab.`,
+        cancel: `Zrušit`,
+        confirm: `Odebrat`,
+        title: `Odebrat {{plugin}}`
+      },
+      toast: {
+        installFailed: `Nepodařilo se nainstalovat {{plugin}}. Zkuste to znovu.`,
+        removeBlockedEditorRunning: `Před odebráním {{plugin}} zavřete {{engine}}.`,
+        removeFailed: `Nepodařilo se odebrat {{plugin}}. Zkuste to znovu.`
+      }
+    },
+    resource: {
+      desc: {
+        community: `Ptejte se a sdílejte s ostatními vývojáři, na čem právě pracujete.`,
+        datasets: `Ukázkové projekty a datové sady k prozkoumání a učení.`,
+        documentation: `Kompletní materiály pro výuku Unreal Engine.`,
+        onlineLearning: `Vedené kurzy a výukové programy pro začátečníky.`,
+        plugins: `Stáhněte si pluginy, které tento nástroj propojí s vašimi ostatními nástroji.`,
+        roadmap: `Náhled na nadcházející funkce a aktualizace pro Unreal Engine.`,
+        samples: `Prozkoumejte Unreal Engine prostřednictvím ukázkových materiálů.`,
+        snippets: `Části kódu nebo skriptu, které můžete použít ve svém projektu.`,
+        tutorials: `Nejnovější tutoriály a kurzy od našich expertů.`
+      },
+      title: {
+        documentation: `Dokumentace`,
+        forums: `Fóra`,
+        onlineLearning: `Online výuka`,
+        plugins: `Pluginy`,
+        roadmap: `Roadmap`,
+        samples: `Ukázkové projekty`,
+        snippets: `Úryvky`,
+        tutorials: `Výukové programy`
+      }
+    },
+    social: {
+      followAria: `Sledujte {{subject}} na {{network}}`
+    },
+    state: {
+      installing: `Probíhá instalace…`,
+      notCompatible: `Není kompatibilní s touto platformou`,
+      updateAvailable: `Dostupná aktualizace`,
+      updateInProgress: `Probíhá aktualizace`
+    },
+    sysReq: {
+      label: {
+        compiler: `Kompilátor`,
+        cudaCapability: `Výpočetní výkon CUDA`,
+        graphics: `Grafika`,
+        graphicsDriver: `Ovladač grafické karty`,
+        memory: `Paměť`,
+        os: `OS`,
+        processor: `Procesor`,
+        storage: `Úložiště`,
+        vram: `Grafická paměť`
+      },
+      note: {
+        realityscanLinuxCli: `RealityScan běží především na systému Windows. Verze pro Linux se doporučuje pouze pro pracovní postupy využívající příkazový řádek.`,
+        realityscanNoGpu: `I bez kompatibilní grafické karty NVIDIA program RealityScan funguje a dokáže snímky zaznamenávat, ale nedokáže vytvářet modely ani textury.`,
+        realityscanOutOfCore: `Většina výpočetních operací probíhá mimo hlavní jádro, takže paměť není omezujícím faktorem. 16 GB zvládne tisíce snímků ve vysokém rozlišení.`,
+        realityscanSse42: `Procesor musí podporovat SSE4.2 nebo novější.`,
+        realityscanWindowsN: `Edice Windows N vyžadují Media Feature Pack. Edice Windows Server vyžadují zapnutou funkci Media Foundation.`,
+        twinmotionDirectXRuntime: `DirectX End-User Runtimes (červen 2010) je vyžadováno.`,
+        twinmotionIntelArc: `Grafické karty Intel Arc nejsou oficiálně podporovány.`,
+        twinmotionLegacyWindows: `Systémy Windows 7 a 8.1 (64bitové) dokážou spustit Twinmotion, ale nejsou oficiálně podporovány, protože jim společnost Microsoft ukončila podporu.`,
+        twinmotionMacLegacyOs: `Verze macOS starší než 14.6.1 mohou spustit Twinmotion, ale nejsou oficiálně podporovány.`,
+        twinmotionMacLumen: `Na macOS Lumen podporuje pouze softwarový ray tracing, což může ovlivnit vzhled scény.`,
+        twinmotionMacNoPathTracer: `Path tracer není podporován na macOS.`,
+        twinmotionMacNoVr: `Režim VR není v systému macOS podporován kvůli omezením hardwaru a ovladačů na Macích.`,
+        twinmotionMacXcode: `Od Twinmotion 2026.1 dále vyžaduje Apple instalaci Xcode.`,
+        twinmotionPathTracingVram: `Pro použití pathtraceru se doporučuje minimálně 8 GB VRAM.`,
+        twinmotionProjectSize: `Nejnižší úroveň je vhodná pro projekty s objemem geometrie a dat do 1 GB. Větší projekty, například velké budovy, města nebo krajiny, vyžadují nejvyšší úroveň.`,
+        twinmotionSsd: `SSD i pevný disk fungují, a to i pro velmi rozsáhlé projekty, ale projekty uložené na SSD se načítají a ukládají rychleji.`,
+        twinmotionStudioDriver: `Na NVIDIA RTX 5090 použijte ovladač Studio Driver namísto ovladače Game Ready Driver.`,
+        ueAppleSilicon: `Podpora Apple Silicon je ve verzi 5.0 v předběžné fázi a v editoru ve verzi 5.1 je experimentální. Některé sady SDK zatím neobsahují části ARM64.`,
+        ueGlibc: `Vyžaduje glibc 2.28 nebo novější. Pokud se editor nebo nainstalovaná hra spouští pomalu, zkontrolujte, zda máte glibc ve verzi 2.35 nebo novější. Starší verze mají pomalou implementaci funkce dlopen.`,
+        ueLumenHardwareMac: `Lumen s hardwarovým ray tracingem momentálně není podporován na macOS.`,
+        ueLumenHardwarePc: `Lumen s hardwarovým ray tracingem vyžaduje povolený Shader Model 6 a grafickou kartu řady NVIDIA RTX 20, AMD RX 6000 nebo Intel Arc A případně novější.`,
+        ueLumenSoftwareMac: `Aplikace Lumen se softwarovým ray tracingem vyžaduje Mac s GPU Intel nebo AMD, případně čip Apple M1 či novější.`,
+        ueLumenSoftwarePc: `Lumen se softwarovým ray tracingem vyžaduje grafickou kartu, která podporuje DirectX 11 se Shader Modelem 5.`,
+        ueMegaLightsMac: `MegaLights není aktuálně podporováno na macOS.`,
+        ueMegaLightsPc: `MegaLights má stejné požadavky jako Lumen s hardwarovým ray tracingem: Shader Model 6 a grafickou kartu NVIDIA RTX řady 20, AMD RX řady 6000 nebo Intel Arc řady A případně novější.`,
+        ueNaniteMac: `Nanite vyžaduje Apple M2 nebo novější a na macOS je v beta verzi.`,
+        ueNanitePc: `Nanite vyžaduje DirectX 12 se Shader Model 6.6 atomics nebo Vulkan s VK_KHR_shader_atomic_int64 a nejnovější grafické ovladače.`,
+        ueVirtualShadowMapsMac: `Virtual Shadow Maps vyžadují Apple M2 nebo novější a na macOS jsou v beta verzi.`,
+        ueVirtualShadowMapsPc: `Virtual Shadow Maps mají stejné požadavky jako Nanite: DirectX 12 se Shader Model 6.6 atomics, nebo Vulkan s VK_KHR_shader_atomic_int64.`,
+        ueVsNintendo: `Visual Studio 2022 je vyžadováno pro vývoj pro Nintendo a pro AGDE pod verzí v26.1.102.`,
+        ueXcode264: `Xcode 26.4 není s touto verzí kompatibilní.`
+      },
+      tier: {
+        highEnd: `Špičkový`,
+        minimum: `Minimum`,
+        recommended: `Doporučeno`
+      }
+    },
+    versionPicker: {
+      aria: `Vyberte verzi {{name}}`,
+      groupOther: `Ostatní verze`,
+      groupUe4: `Unreal Engine 4`,
+      groupUe5: `Unreal Engine 5`,
+      internal: `Interní`,
+      label: `Vyberte verzi`,
+      latest: `Nejnovější stabilní verze`,
+      preview: `Náhled`,
+      unstable: `Nestabilní`
+    },
+    whatsNew: {
+      playAria: `Přehrát video: {{release}}`,
+      tag: {
+        news: `Novinky`,
+        release: `Vydání`
+      }
+    }
+  },
+  $ = e({
+    default: () => te
+  }),
+  te = {
+    autoUpdate: {
+      description: `Automaticky stahovat aktualizace pro tuto verzi, jakmile budou k dispozici`,
+      saveFailed: `Nepodařilo se uložit nastavení automatických aktualizací. Zkuste to znovu.`,
+      title: `Automatické aktualizace`
+    },
+    card: {
+      allVersions: `Všechny verze`,
+      cancel: `Zrušit`,
+      changelist: `CL-{{changelist}}`,
+      configureInstallAria: `Konfigurujte instalaci pro {{name}}`,
+      folderMissing: `Složka nebyla nalezena`,
+      folderMissingHint: `Přesuňte složku zpět, nebo tuto verzi odeberte ze seznamu`,
+      forgetLocal: `Odebrat ze seznamu`,
+      forgetLocalDone: `{{name}} byl odebrán ze seznamu`,
+      forgetLocalFailed: `Nepodařilo se odebrat tento engine ze seznamu. Zkuste to znovu.`,
+      forgetLocalHint: `Vaše soubory zůstanou tam, kde jsou`,
+      get: `Získat`,
+      getApp: `Získat aplikaci`,
+      getWithFortnite: `Získat s Fortnite`,
+      goToProductPage: `Přejít na stránku produktu`,
+      install: `Nainstalovat`,
+      installOtherVersions: `Instalovat další verze`,
+      installed: `Nainstalováno · {{type}}`,
+      installedSeparately: `Nainstalováno samostatně`,
+      installedSeparatelyHint: `Launcher nenainstaloval tuto sestavu, takže ji nemůže aktualizovat, opravit ani odinstalovat`,
+      installedSize: `Nainstalováno · {{size}}`,
+      internalBuildName: `Unreal Engine {{version}} {{name}}`,
+      interrupted: `Přerušeno`,
+      launch: `Spustit`,
+      launching: `Spouštění…`,
+      localEngineName: `Unreal Engine {{version}}`,
+      manage: `Spravovat moduly`,
+      manageModulesAndPlugins: `Spravovat moduly a pluginy`,
+      missingFiles: `Chybějící soubory`,
+      moreInfo: `Další info`,
+      nameWithUpdate: `{{name}} – {{update}}`,
+      notBuilt: `Editor nebyl sestaven`,
+      notBuiltHint: `Zkompilujte editor pro spuštění této verze`,
+      notInstalled: `Není nainstalováno · {{type}}`,
+      notInstalledPlain: `Není nainstalováno`,
+      open: `Otevřít`,
+      openInBrowser: `Otevřít v prohlížeči`,
+      openInstallLocation: `Otevřít umístění instalace`,
+      openInstallLocationFailed: `Nepodařilo se otevřít instalační složku. Zkuste to znovu později.`,
+      openInstallLocationNotFound: `Nepodařilo se najít instalační složku. Možná byla přesunuta nebo smazána.`,
+      optionsAria: `Další možnosti pro {{name}}`,
+      parentUpdateAvailable: `Aktualizace {{name}} je k dispozici`,
+      pause: `Pozastavit`,
+      percentComplete: `{{percent}}% dokončeno`,
+      repair: `Opravit`,
+      resume: `Pokračovat`,
+      retry: `Opakovat`,
+      running: `Běží`,
+      setCurrent: `Nastavit jako aktuální verzi`,
+      showLocalDetails: `Zobrazit podrobnosti`,
+      showSourceOnGitHub: `Zobrazit zdroj na GitHubu`,
+      turnOffAutoUpdate: `Vypnout automatické aktualizace`,
+      turnOnAutoUpdate: `Zapnout automatické aktualizace`,
+      uninstall: `Odinstalovat`,
+      upToDate: `Aktuální · {{size}}`,
+      update: `Aktualizovat`,
+      updateAvailable: `Dostupná aktualizace · +{{size}}`,
+      updateAvailablePlain: `Dostupná aktualizace`,
+      updateParent: `Aktualizovat {{name}}`,
+      verify: `Ověřit a opravit`
+    },
+    chrome: {
+      documentation: `Dokumentace`,
+      forums: `Fóra`,
+      roadmap: `Plán vývoje`,
+      tutorials: `Výukové programy`
+    },
+    components: {
+      core: `Hlavní součásti`,
+      "debug-symbols": `Symboly editoru pro ladění`,
+      "engine-source": `Zdrojové soubory enginu`,
+      metahuman: `Základní data nástroje MetaHuman Creator`,
+      "starter-content": `Úvodní obsah`,
+      templates: `Šablony a\xA0balíčky funkcí`
+    },
+    description: {
+      easyAntiCheat: `Špičková služba anti-cheat pro hry pro více hráčů`,
+      eos: `Otevřená a modulární sada online služeb pro vývoj her`,
+      epicDeveloperPortalManage: `Vše, co potřebujete ke správě organizace a produktů`,
+      kws: `Nástroje, které pomáhají vývojářům spravovat mladé publikum ve velkém měřítku`,
+      lore: `Systém správy verzí nové generace založený na open source`,
+      metahuman: `Ucelený framework pro tvorbu digitálních lidských postav s vysokou věrností detailu`,
+      publishEgs: `Nástroje pro samoobslužné vydávání určené k distribuci počítačových her`,
+      realityscanMobileOnTheGo: `Vaše kapesní aplikace pro fotogrammetrii na cestách`,
+      unrealEngine: `Světově nejotevřenější a nejpokročilejší nástroj pro tvorbu v reálném čase`
+    },
+    develop: {
+      navAria: `Sekce Vývoj`,
+      tabs: {
+        engines: `Nástroje`,
+        fab: `Fab`,
+        learn: `Zjistit`,
+        news: `Novinky`,
+        projects: `Projekty`
+      }
+    },
+    engines: {
+      addLocal: `Přidat složku enginu…`,
+      addLocalDone: `{{name}} přidáno`,
+      addLocalDuplicate: `Tento engine už ve vašem seznamu je.`,
+      addLocalFailed: `Nepodařilo se přidat tento engine. Zkuste to znovu.`,
+      addLocalNotEngine: `Tato složka není sestavením Unreal Engine. Vyberte složku, která obsahuje Engine.`,
+      categories: {
+        addedFromDisk: `Nainstalováno samostatně`,
+        all: `Všechny nástroje`,
+        contentCreation: `Tvorba obsahu`,
+        dropdownAria: `Kategorie`,
+        gameDevelopment: `Vývoj her`,
+        onlineServices: `Online služby`,
+        publishing: `Vydávání`
+      },
+      controlValueAria: `{{control}}: {{value}}`,
+      empty: `Vašim filtrům neodpovídají žádné nástroje.`,
+      eula: {
+        accept: `Přijmout a nainstalovat`,
+        accepting: `Příprava na instalaci…`,
+        intro: `Chcete-li nainstalovat {{title}}, projděte si a přijměte licenční smlouvu s koncovým uživatelem.`,
+        placeholder: `Pokračováním přijímáte licenční smlouvu s koncovým uživatelem pro tento produkt.`,
+        refuse: `Odmítnout`,
+        title: `Licenční ujednání s\xA0koncovým uživatelem (EULA)`
+      },
+      filterAndSort: `Filtrovat a řadit`,
+      filters: {
+        clear: `Vymazat`,
+        closeAria: `Zavřít`,
+        groupStatus: `Stav`,
+        groupVersion: `Verze`,
+        label: `Filtry`,
+        panelAria: `Filtry enginu`,
+        toggleAria: `Přepnout filtry`
+      },
+      footprint: `{{size}}`,
+      getStarted: {
+        getUefn: `Získat Unreal Editor pro Fortnite`,
+        installUe: `Instalovat Unreal Engine`,
+        installUefn: `Nainstalovat Unreal Editor pro Fortnite`,
+        learnUe: `Zjistit více o UE`,
+        learnUefn: `Zjistit více o UEFN`,
+        ueDescription: `Od vizualizací designu a filmových zážitků po vysoce kvalitní hry napříč PC, konzolemi, mobilními zařízeními, VR a AR – Unreal Engine vám poskytuje vše, co potřebujete, abyste mohli začít, vydávat své projekty, růst a vyniknout mezi ostatními.`,
+        uefnDescription: `Každý den přicházejí miliony hráčů do Fortnite, aby měli přístup k\xA0neustále se rozšiřující knihovně her od nezávislých tvůrců a\xA0profesionálních studií, která zahrnuje akční hry, hry o přežití, sociální hraní rolí, horory a\xA0mnoho dalšího. Začněte tvořit vlastní hry ještě dnes!`
+      },
+      linux: {
+        cta: `Získat pro Linux`,
+        ctaAria: `Získat {{name}} pro Linux`,
+        intro: `Launcher neinstaluje Unreal Engine na Linuxu, ale dokáže otevřít engine, který jste si sami nastavili, a vaše projekty v něm.`,
+        linkAccount: `Propojit svůj účet s GitHubem`,
+        localBody: `Launcher najde engine, jakmile se spustí jeho editor. Můžete také vyhledat enginy nyní nebo sami přidat složku enginu.`,
+        localHeading: `Už ho máte?`,
+        openQuickstart: `Rychlý start pro Linux`,
+        openSource: `Unreal Engine na GitHubu`,
+        quickstartBody: `Rychlý start pro Linux od společnosti Epic vysvětluje, jak stáhnout Unreal Engine pro Linux a zprovoznit jej.`,
+        quickstartHeading: `Stáhnout verzi pro Linux`,
+        sourceBody: `Zdrojový kód je na GitHubu. Repozitář uvidíte, jakmile bude váš účet Epic Games propojen s GitHubem.`,
+        sourceHeading: `Sestavit ze zdrojového kódu`,
+        title: `Unreal Engine na Linuxu`
+      },
+      moreActionsAria: `Další akce nástrojů`,
+      rescanFailed: `Nepodařilo se najít enginy. Zkuste to znovu.`,
+      rescanFound_one: `Nalezeno {{count}} nových motorů`,
+      rescanFound_other: `Nalezeno {{count}} nových motorů`,
+      rescanLocal: `Najít enginy na tomto zařízení`,
+      rescanNone: `Nebyly nalezeny žádné nové enginy`,
+      search: `Vyhledávací nástroje`,
+      searchClearAria: `Vymazat hledání`,
+      sectionInstalled: `Nainstalované nástroje`,
+      sectionServices: `Služby`,
+      sectionTools: `Více nástrojů`,
+      sectionToolsAndServices: `Více nástrojů a služeb`,
+      sort: {
+        changelistNewest: `Seznam změn (nejnovější)`,
+        changelistOldest: `Seznam změn (nejstarší)`,
+        nameAsc: `Název A-Z`,
+        nameDesc: `Název Z-A`,
+        recent: `Nedávno spuštěné`,
+        size: `Velikost instalace`,
+        sizeSmallest: `Velikost instalace (nejmenší)`,
+        usageLeast: `Nejméně používané v projektech`,
+        usageMost: `Nejčastěji používané v projektech`,
+        versionNewest: `Verze (nejnovější)`,
+        versionOldest: `Verze (nejstarší)`
+      },
+      table: {
+        actionsAria: `Akce`,
+        category: `Kategorie`,
+        changelist: `Seznam změn`,
+        columnsMenuAria: `Vybrat sloupce`,
+        description: `Popis`,
+        name: `Název`,
+        size: `Velikost`,
+        status: `Stav`,
+        usedInProjects: `Použito v projektech`
+      },
+      title: `Nástroje`,
+      toggleFilterAndSortAria: `Přepnout filtr a řazení`,
+      uninstallGuard: {
+        body_one: `{{count}} místní projekt závisí na Unreal Engine {{version}}. Odinstalace znamená, že projekt nelze otevřít, dokud znovu nenainstalujete engine.`,
+        body_other: `{{count}} – počet místních projektů závislých na Unreal Engine {{version}}. Odinstalování znamená, že je nelze otevřít, dokud znovu nenainstalujete engine.`,
+        bodyPlain: `Toto odebere Unreal Engine {{version}} z vašeho počítače. Můžete ho kdykoli přeinstalovat.`,
+        cancel: `Zrušit`,
+        confirm: `Odinstalovat`,
+        title: `Odinstalovat Unreal Engine {{version}}?`
+      }
+    },
+    install: {
+      autoLaunchLabel: `Po dokončení instalace spustit`,
+      autoUpdateLabel: `Automaticky stahovat dostupné aktualizace`,
+      goToStorePage: `Přejít na stránku obchodu`,
+      manageTabsAria: `Moduly a pluginy pro {{title}}`,
+      manageTitle: `Moduly a pluginy {{title}}`,
+      modulesHint: `Vyberte, jaké moduly chcete nainstalovat s touto verzí. Moduly můžete nainstalovat nebo odebrat později.`,
+      modulesNoMatch: `Žádné moduly neodpovídají „{{query}}“.`,
+      modulesSearchLabel: `Hledat moduly`,
+      modulesSelected: `Vybráno {{selected}} z\xA0{{total}}`,
+      moreInfo: `Více informací o této verzi`,
+      prepareFailed: `Nepodařilo se připravit tuto instalaci. Zkuste to prosím znovu.`,
+      productNotAvailable: `Tento produkt není pro váš účet k dispozici.`,
+      summaryHeading: `Součástí této verze`,
+      summaryNoPlugins: `Žádné nejsou součástí`,
+      summarySelectModules: `Vybrat moduly`,
+      summarySelectPlugins: `Vybrat pluginy`,
+      summarySelectedWithSize: `Vybráno {{selected}} z\xA0{{total}} · {{size}}`,
+      summaryViewPlugins: `Zobrazit pluginy`,
+      tabModules: `Moduly`,
+      tabPlugins: `Pluginy`,
+      tabSettings: `Nastavení`,
+      tabsAria: `Možnosti instalace pro {{title}}`,
+      versionLabel: `Verze`,
+      whatsNewLink: `Podívejte se na novinky a poznámky k vydání`
+    },
+    learn: {
+      externalAria: `{{name}} (otevře se ve vašem prohlížeči)`,
+      samples: {
+        action: `Najít ukázkové projekty na Fab`,
+        description: `Prozkoumejte ukázkové hry, prezentace a zdroje pro pedagogy od Epic Games. Učte se z nich, použijte je jako referenci nebo k rychlému zahájení vlastního projektu.`,
+        eyebrow: `Perfektní výchozí bod pro každého vývojáře`,
+        heading: `Najděte ukázkové projekty od Epic Games`
+      },
+      title: `Vzdělávání`
+    },
+    localDetails: {
+      added: `Přidáno`,
+      addedByYou: `Vámi`,
+      addedFound: `Nalezeno automaticky`,
+      branch: `Větev`,
+      buildType: `Typ sestavení`,
+      buildTypeBinary: `Binární sestavení`,
+      buildTypeSource: `Sestavení ze zdrojového kódu`,
+      buildVersion: `Verze sestavení`,
+      path: `Cesta`,
+      size: `Velikost`
+    },
+    module: {
+      categoryComponent: `Součást`,
+      categoryTargetPlatform: `Cílové platformy`,
+      descriptionMissing: `Zatím není k dispozici žádný popis pro tento modul.`,
+      filterAll: `Vše`,
+      filterAria: `Filtrovat moduly podle stavu instalace`,
+      filterInstalled: `Nainstalováno`,
+      filterNotInstalled: `Není nainstalováno`,
+      removeWarning: `Může narušit funkčnost projektů`,
+      requires: `Vyžaduje {{modules}}`
+    },
+    moduleDescriptions: {
+      __ue_core: `K\xA0instalaci jsou vyžadovány potřebné součásti.`,
+      editor_symbols: `Obsahuje symboly umožňující ladění projektů C++ v\xA0editoru.`,
+      engine_source: `Instalace zdrojových souborů Enginu formátu .cpp pro snazší procházení/odstraňování kódu. Nelze upravovat a\xA0znovu vytvářet.`,
+      metahuman_content: `Základní data vyžadovaná modulem plugin MetaHuman Creator.`,
+      platform_Android: `Obsahuje binární soubory pro Android.`,
+      platform_IOS: `Obsahuje binární soubory pro iOS.`,
+      platform_TVOS: `Obsahuje binární soubory pro TVOS. Vyžaduje modul cílové platformy iOS.`,
+      platform_VOS: `Obsahuje binární soubory pro visionOS. Vyžaduje modul cílové platformy iOS.`,
+      platform_WinARM64: `Obsahuje binární soubory pro Windows ARM64.`,
+      starter_content: `Obsahuje vysoce kvalitní prvky, které lze přidat do nových projektů.`,
+      templates: `Nainstalujte si šablony a\xA0balíčky funkcí, které lze použít jako výchozí bod pro nové projekty.`
+    },
+    news: {
+      categories: {
+        all: `Vše`,
+        community: `Komunita`,
+        events: `Události`,
+        interviews: `Rozhovory`,
+        learning: `Vzdělávání`,
+        news: `Novinky`,
+        spotlights: `Představení`,
+        techBlogs: `Technické blogy`
+      },
+      categorySelect: {
+        label: `Kategorie`
+      },
+      empty: `Vašim filtrům neodpovídají žádné články.`,
+      featuredLabel: `Výběr`,
+      pagination: {
+        nextAria: `Další stránka`,
+        pageAria: `Stránka {{page}}`,
+        prevAria: `Předchozí stránka`
+      },
+      readMore: `Číst víc`,
+      tagSelect: {
+        empty: `Nenalezeny žádné značky`,
+        label: `Filtrovat podle značky`,
+        searchPlaceholder: `Hledat značky`
+      },
+      tags: {
+        community: `Komunita`,
+        event: `Událost`,
+        interview: `Rozhovor`,
+        learning: `Vzdělávání`,
+        news: `Novinky`,
+        spotlight: `Představení`,
+        techBlog: `Technický blog`
+      },
+      title: `Novinky`,
+      useTags: {
+        animation: `Animace`,
+        architecture: `Architektura`,
+        automotiveTransportation: `Automobilový průmysl a doprava`,
+        broadcastLiveEvents: `Vysílání a\xA0živé události`,
+        filmTelevision: `Film a televize`,
+        games: `Hry`,
+        moreUses: `Další použití`,
+        simulation: `Simulace`
+      }
+    },
+    pdp: {
+      breakWarning: `Odebrání tohoto může poškodit stávající projekty`,
+      channel: {
+        archived: `Archivováno`,
+        stable: `Stabilní`
+      },
+      mediaAria: `Galerie médií: {{name}}`,
+      mediaThumbAria: `Zobrazit média {{index}}`,
+      modifyComponents: `Upravit součásti`,
+      modifyComponentsApply: `Upravit`
+    },
+    platforms: {
+      Android: `Android`,
+      Linux: `Linux`,
+      LinuxArm64: `Linux Arm64`,
+      Win32: `Win32`,
+      WinArm64: `Windows Arm64`,
+      Windows: `Windows`,
+      iOS: `iOS`,
+      macOS: `macOS`,
+      tvOS: `tvOS`,
+      visionOS: `visionOS`
+    },
+    plugin: {
+      categoryFab: `Z Fabu`,
+      categoryIncluded: `Zahrnutý plugin`,
+      descriptionFab: `Najděte asety, které fungují ve vašem projektu, a přetáhněte je přímo do scény.`,
+      descriptionQuixelBridge: `Přeneste asety Megascans do svého projektu, aniž byste opustili editor.`,
+      emptyInstall: `S touto verzí enginu nejsou dodávány žádné pluginy.`,
+      emptyManage: `V této verzi enginu nejsou nainstalovány žádné pluginy.`,
+      getMore: `Získat další pluginy`,
+      hintInstall: `Vyberte, jaké pluginy chcete nainstalovat s touto verzí. Pluginy můžete nainstalovat nebo odebrat později.`,
+      hintManage: `Instalace nebo odebrání pluginu se spustí okamžitě, nezávisle na změnách vašich modulů.`,
+      installedCount: `{{installed}} z {{total}} nainstalováno`,
+      noMatch: `Žádné pluginy neodpovídají „{{query}}“.`,
+      remove: `Odebrat`,
+      removeAria: `Odebrat {{plugin}}`,
+      searchLabel: `Vyhledávání pluginů`,
+      stateIncomplete: `Částečně nainstalováno`,
+      stateInstalled: `Nainstalováno`,
+      stateInstalling: `Instaluje se`,
+      stateNotInstalled: `Není nainstalováno`,
+      stateUpdating: `Probíhá aktualizace`,
+      updateAria: `Aktualizovat {{plugin}}`,
+      updateTooltip: `Je k dispozici aktualizace. Kliknutím aktualizujte.`
+    },
+    projects: {
+      add: {
+        added_one: `Přidáno projektů: {{count}}`,
+        added_other: `Přidáno projektů: {{count}}`,
+        alreadyAdded: `Tato složka už ve vašem seznamu je.`,
+        button: `Přidat projekt`,
+        failed: `Nepodařilo se přidat tuto složku. Zkuste to znovu.`,
+        hint: `Vyberte složku projektu nebo složku, která obsahuje vaše projekty.`,
+        menuItem: `Přidat složku projektu…`,
+        noProjects: `V této složce nebyly nalezeny žádné projekty Unreal Engine ani UEFN`
+      },
+      allTitle: `Všechny projekty`,
+      card: {
+        clone: `Klonovat`,
+        open: `Otevřít`,
+        openIn: `Otevřít v {{tool}}`,
+        optionsAria: `Další možnosti pro {{name}}`,
+        pin: `Připnout nahoru`,
+        removeFromList: `Odebrat ze seznamu`,
+        rename: `Přejmenovat`,
+        showDetails: `Zobrazit podrobnosti`,
+        showInFolder: `Zobrazit ve složce`,
+        unpin: `Odepnout shora`
+      },
+      count_one: `{{count}} projekt`,
+      count_other: `Počet projektů: {{count}}`,
+      creatorPortal: `Spravovat projekty na portálu Fortnite Creator Portal`,
+      details: {
+        fortniteVersion: `Verze Fortnite`,
+        installLocation: `Cesta`,
+        kind: `Vytvořeno s`,
+        lastOpened: `Naposledy otevřeno`,
+        latestState: `Poslední stav`,
+        version: `Verze enginu`,
+        visibility: `Viditelnost`
+      },
+      emptyState: {
+        addTitle: `Přidat existující projekt`,
+        createAction: `Vytvořit projekt`,
+        createDescription: `Vytvořte nový projekt v\xA0{{engine}}.`,
+        createInstallDescription: `Nainstalujte Unreal Engine a\xA0vytvořte svůj první projekt.`,
+        createPendingDescription: `Vytvořte nový projekt v Unreal Engine.`,
+        createTitle: `Vytvořit projekt`,
+        goToTools: `Přejít na Nástroje`,
+        islandDescription: `Vytvořte si vlastní hru ve Fortnite pomocí nástroje Unreal Editor pro Fortnite.`,
+        islandInstallDescription: `Nainstalujte Unreal Editor pro Fortnite, abyste mohli vytvořit svůj první ostrov.`,
+        islandOpen: `Otevřít UEFN`,
+        islandTitle: `Vytvořit ostrov`,
+        message: `Začněte něco nového, nebo ukažte launcheru, kde se nacházejí vaše projekty.`,
+        title: `Zatím žádné projekty`,
+        toolsDescription: `Získejte Unreal Engine pro vytvoření svého prvního projektu nebo Unreal Editor pro Fortnite pro stavbu ostrovů ve Fortnite.`,
+        toolsTitle: `Nainstalujte si nástroj a začněte tvořit`
+      },
+      engineNeedsRepair: `V Unreal Enginu {{version}} chybí soubory. Chcete-li tento projekt otevřít, proveďte opravu v části Engine.`,
+      engineNotInstalled: `Tento projekt vyžaduje Unreal Engine {{version}}, který není nainstalován.`,
+      engineUnknown: `Verze Unreal Engine tohoto projektu je neznámá. Pro výběr nainstalovaného enginu použijte možnost Otevřít v programu…`,
+      filters: {
+        groupEnginesAndTools: `Vytvořeno s`,
+        groupLatestState: `Poslední stav`,
+        groupVersion: `Verze enginu`,
+        groupVisibility: `Viditelnost`
+      },
+      folders: {
+        add: `Přidat složku`,
+        close: `Zavřít`,
+        description: `Kromě obvyklých umístění launcher hledá projekty také v těchto složkách.`,
+        empty: `Zatím nebyly přidány žádné složky.`,
+        loading: `Načítání složek…`,
+        manage: `Spravovat složky projektů`,
+        moreActionsAria: `Další akce projektu`,
+        remove: `Odebrat`,
+        removeAria: `Odebrat {{path}}`,
+        removeFailed: `Nepodařilo se odebrat danou složku. Zkuste to znovu.`,
+        title: `Složky projektů`
+      },
+      footprint_one: `{{count}} projekt · {{size}}`,
+      footprint_other: `Počet projektů: {{count}} – {{size}}`,
+      installEngine: `Nainstalovat UE {{version}}`,
+      installEngineAria: `Nainstalovat Unreal Engine {{version}} pro {{name}}`,
+      installingEngine: `Probíhá instalace…`,
+      kind: {
+        ue: `Unreal Engine`,
+        uefn: `Unreal Editor pro Fortnite`
+      },
+      lastOpened: `Naposledy otevřeno: {{date}}`,
+      launchFailed: `Nepodařilo se otevřít tento projekt.`,
+      loading: `Načítání projektů…`,
+      notInstalled: `Není nainstalováno`,
+      openAria: `Otevřít {{name}}`,
+      openWith: {
+        aria: `Otevřít {{name}} v nainstalovaném enginu`,
+        body: `Verze Unreal Engine tohoto projektu je neznámá. Zvolte nainstalovaný engine, kterým jej chcete tentokrát otevřít.`,
+        button: `Otevřít v programu…`,
+        cancel: `Zrušit`,
+        custom: `Zdrojová nebo vlastní verze`,
+        empty: `Na tomto počítači není nainstalován žádný Unreal Engine.`,
+        engine: `Unreal Engine {{version}}`,
+        goToTools: `Přejít na Nástroje`,
+        installHint: `Jakoukoli jinou verzi Unreal Engine můžete nainstalovat ze záložky Nástroje.`,
+        listLabel: `Nainstalované enginy`,
+        loadFailed: `Nepodařilo se vypsat enginy nainstalované v tomto počítači.`,
+        open: `Otevřít`,
+        title: `Otevřít {{name}} v programu…`
+      },
+      opened: `Otevřeno {{relative}}`,
+      opening: `Otevírání…`,
+      pagination: {
+        nextAria: `Další stránka`,
+        pageAria: `Stránka {{page}}`,
+        prevAria: `Předchozí stránka`
+      },
+      pinnedTitle: `Připnuto`,
+      rename: {
+        cancel: `Zrušit`,
+        confirm: `Přejmenovat`,
+        fieldLabel: `Název projektu`,
+        hint: `Toto změní název zobrazený ve launcheru. Soubory na disku nejsou přejmenovány.`,
+        title: `Přejmenovat projekt`
+      },
+      revealFailed: `Nepodařilo se otevřít tuto složku.`,
+      search: `Vyhledat projekty`,
+      searchClearAria: `Vymazat hledání`,
+      sort: {
+        nameAsc: `Název A-Z`,
+        nameDesc: `Název Z-A`,
+        oldest: `Naposledy otevřeno (nejstarší)`,
+        recent: `Naposledy otevřeno (nejnovější)`,
+        sizeLargest: `Velikost (největší)`,
+        sizeSmallest: `Velikost (nejmenší)`,
+        statusAsc: `Stav (nejprve koncepty)`,
+        statusDesc: `Stav (nejprve aktuální)`,
+        versionNewest: `Verze (nejnovější)`,
+        versionOldest: `Verze (nejstarší)`,
+        visibilityAsc: `Viditelnost (uvedeno jako první)`,
+        visibilityDesc: `Viditelnost (nejprve nepublikované)`
+      },
+      table: {
+        ariaLabel: `Projekty`,
+        columnsMenuAria: `Vybrat sloupce`,
+        createdWith: `Vytvořeno s`,
+        createdWithUe: `Unreal Engine {{version}}`,
+        description: `Popis`,
+        lastOpened: `Naposledy otevřeno`,
+        moreAria: `Další možnosti`,
+        name: `Název projektu`,
+        openAria: `Otevřít projekt`,
+        pinnedAria: `Připnuto`,
+        size: `Velikost`,
+        status: `Stav`,
+        statusLabels: {
+          approved: `Schváleno`,
+          draft: `Koncept`,
+          failed: `Nezdařilo se`,
+          inReview: `Probíhá přezkoumání`,
+          upToDate: `Aktuální`
+        },
+        thumbnailAria: `Miniatura`,
+        visibility: `Viditelnost`
+      },
+      title: `Projekty`,
+      uefn: {
+        alreadyRunning: `Unreal Editor pro Fortnite je již spuštěn. Otevřete tento ostrov v prohlížeči projektů, nebo zavřete editor a zkuste to znovu.`,
+        busy: `Unreal Editor pro Fortnite nemůže otevírat ostrovy, pokud právě probíhá instalace, aktualizace nebo oprava tohoto editoru či hry Fortnite. Po dokončení to zkuste znovu.`,
+        incomplete: `Dokončete instalaci Unreal Editoru pro Fortnite, abyste mohli otevřít tento ostrov.`,
+        latestState: {
+          approved: `Schváleno (čeká na nasazení)`,
+          draft: `Koncept`,
+          failed: `Nezdařilo se`,
+          inReview: `Probíhá přezkoumání`,
+          upToDate: `Aktuální`
+        },
+        notInstalled: `Nainstalujte Unreal Editor pro Fortnite, abyste mohli otevřít tento ostrov.`,
+        updateRequired: `Aktualizujte Unreal Editor pro Fortnite, abyste mohli otevřít tento ostrov.`,
+        visibility: {
+          listed: `Uvedeno`,
+          unlisted: `Neveřejný`,
+          unpublished: `Nezveřejněno`
+        }
+      },
+      version: `UE {{version}}`,
+      versionUnknown: `Neznámá verze`
+    },
+    status: {
+      failed: `Nedokončeno`,
+      installed: `Nainstalováno`,
+      installing: `Instaluje se`,
+      needsRepair: `Vyžaduje opravu`,
+      notInstalled: `Není nainstalováno`,
+      resume: `Přerušeno`,
+      update: `Dostupná aktualizace`
+    },
+    stores: {
+      appleCredit: `Apple, logo Apple a App Store jsou ochranné známky společnosti Apple Inc., registrované v USA a dalších zemích.`,
+      download: `Stáhněte {{name}} na {{store}}`,
+      subtitle: `Vyberte obchod a stáhněte si aplikaci {{name}}.`,
+      title: `Získejte {{name}}`
+    },
+    table: {
+      notEnoughRoom: `Nedostatek místa`
+    },
+    tools: {
+      fallbackTitle: `Nástroj Epic`,
+      tagline: {
+        realityscan: `Špičkové řešení pro pokročilou fotogrammetrii`,
+        twinmotion: `Rychlá a snadná 3D vizualizace v reálném čase`,
+        uefnBuild: `Vše, co potřebujete k vytvoření své další hry ve Fortnite`
+      }
+    },
+    type: {
+      engine: `Engine`,
+      service: `Služba`,
+      tool: `Nástroj pro tvůrce`,
+      uefn: `UEFN`
+    }
+  },
+  ne = e({
+    default: () => re
+  }),
+  re = {
+    category: {
+      fix: `Oprava chyby`,
+      update: `Aktualizace`
+    },
+    close: `Zavřít`,
+    doNotShowAgain: `Nezobrazovat znovu`,
+    empty: `Zatím nejsou k dispozici žádné poznámky k vydání.`,
+    feedback: {
+      link: `Nahlásit chybu, požádat o funkci nebo sdílet nápad`
+    },
+    releaseHeading: `<version>Verze {{version}}</version><date>{{date}}</date>`,
+    releaseNotes: `Poznámky k\xA0vydání`,
+    showOnStartup: `Zobrazit novinky po aktualizacích`,
+    versionRail: `Verze`
+  };
+export {
+  t as S, w as _, q as a, v as b, V as c, F as d, N as f, E as g, ee as h, Y as i, z as l, k as m, $ as n, G as o, j as p, Z as r, U as s, ne as t, L as u, S as v, g as x, b as y
+};
+//# sourceMappingURL=locale-cs-B6UsEPyu.js.map

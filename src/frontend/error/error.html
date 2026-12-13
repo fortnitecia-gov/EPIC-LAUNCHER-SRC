@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en" class="theme-dark"><head>
+    <meta charset="UTF-8">
+    <!-- No favicon ships: without this the WebView requests /favicon.ico on
+         every load and the SPA fallback answers with all of index.html. -->
+    <link rel="icon" href="data:,">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epic Games Launcher</title>
+    <!--
+      Inline the dark background + base text color directly on <html>
+      and <body> so there's no white flash between HTML parse and
+      external CSS load. Mirrors the pattern in /index.html.
+    -->
+    <style nonce="__TAURI_STYLE_NONCE__">
+      html, body { margin: 0; background-color: #101014; color: #ffffff; }
+      html, body, #root { min-height: 100vh; }
+    </style>
+    <script type="module" crossorigin="" src="/assets/error-Cx_sPI-t.js"></script>
+    <link rel="modulepreload" crossorigin="" href="/assets/rolldown-runtime-BYF811LO.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/modulepreload-polyfill-DEoKHHmA.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/global-BRXaju-M.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/icons-BQuJOlBV.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/EdsViewModeSelect-CrkQ4O99.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/useOverlayRegion-B5-Wkhww.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/eds-CFmMilHl.js">
+    <link rel="modulepreload" crossorigin="" href="/assets/ErrorState-jfRwA_xe.js">
+    <link rel="stylesheet" crossorigin="" href="/assets/global-CXmgciy6.css">
+    <link rel="stylesheet" crossorigin="" href="/assets/EdsViewModeSelect-BhZUSlCu.css">
+    <link rel="stylesheet" crossorigin="" href="/assets/eds-oB-uhd_D.css">
+    <link rel="stylesheet" crossorigin="" href="/assets/ErrorState-CDGQ1AV5.css">
+    <link rel="stylesheet" crossorigin="" href="/assets/error-CQfFjuLy.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  
+
+</body></html>

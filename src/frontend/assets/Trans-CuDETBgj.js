@@ -1,0 +1,633 @@
+(function() {
+  try {
+    var e = typeof window < `u` ? window : typeof global < `u` ? global : typeof globalThis < `u` ? globalThis : typeof self < `u` ? self : {};
+    e.SENTRY_RELEASE = {
+      id: `epic-games-launcher@0.134.0+gbf12404`
+    };
+    var t = new e.Error().stack;
+    t && (e._sentryDebugIds = e._sentryDebugIds || {}, e._sentryDebugIds[t] = `3159d0bd-d783-47a3-8262-27b9479bf090`, e._sentryDebugIdIdentifier = `sentry-dbid-3159d0bd-d783-47a3-8262-27b9479bf090`)
+  } catch {}
+})();
+import {
+  r as e
+} from "./rolldown-runtime-BYF811LO.js";
+import {
+  S as t,
+  s as n
+} from "./global-BRXaju-M.js";
+import {
+  G as r,
+  H as i,
+  J as a,
+  K as o,
+  U as s,
+  V as c,
+  W as l,
+  X as u,
+  Y as d,
+  q as f,
+  z as p
+} from "./EdsViewModeSelect-CrkQ4O99.js";
+var m = e(t()),
+  h = {
+    area: !0,
+    base: !0,
+    br: !0,
+    col: !0,
+    embed: !0,
+    hr: !0,
+    img: !0,
+    input: !0,
+    link: !0,
+    meta: !0,
+    param: !0,
+    source: !0,
+    track: !0,
+    wbr: !0,
+    "!doctype": !0,
+    "!DOCTYPE": !0
+  },
+  g = /\s([^'"/\s><]+?)[\s/>]|([^\s=]+)=\s?("[^"]*"|'[^']*')/g;
+
+function _(e) {
+  let t = {
+      type: `tag`,
+      name: ``,
+      voidElement: !1,
+      attrs: {},
+      children: []
+    },
+    n = e.match(/<\/?([^\s]+?)[/\s>]/);
+  if (n && (t.name = n[1], (h[n[1]] || e.charAt(e.length - 2) === `/`) && (t.voidElement = !0), t.name.startsWith(`!--`))) {
+    let t = e.indexOf(`-->`);
+    return {
+      type: `comment`,
+      comment: t === -1 ? `` : e.slice(4, t)
+    }
+  }
+  let r = new RegExp(g),
+    i = null;
+  for (; i = r.exec(e), i !== null;)
+    if (i[0].trim()) {
+      if (i[1]) {
+        let e = i[1].trim(),
+          n = [e, null],
+          a = e.indexOf(`=`);
+        a > -1 && (n = [e.slice(0, a), e.slice(a + 1)]), t.attrs[n[0]] = n[1], r.lastIndex--
+      } else i[2] && (t.attrs[i[2]] = i[3].trim().substring(1, i[3].length - 1))
+    } return t
+}
+var v = /<!--[\s\S]*?-->|<[a-zA-Z0-9\-!/](?:"[^"]*"|'[^']*'|[^'">])*>/g,
+  y = /<\/?([^\s]+?)[/\s>]/,
+  b = /^\s*$/,
+  x = /^(script|style)$/i,
+  S = `\0`,
+  C = Object.create(null);
+
+function w(e) {
+  e.forEach(function(e) {
+    if (e.type === `text`) e.content = e.content.split(S).join(`<`);
+    else if (e.type === `comment`) e.comment = e.comment.split(S).join(`<`);
+    else {
+      for (let t in e.attrs) {
+        let n = e.attrs[t];
+        typeof n == `string` && n.indexOf(S) > -1 && (e.attrs[t] = n.split(S).join(`<`))
+      }
+      e.children.length && w(e.children)
+    }
+  })
+}
+
+function T(e, t) {
+  let n = t && t.components || C,
+    r = t && t.allowedTags,
+    i = !1;
+  if (r) {
+    let t = typeof r == `function` ? r : function(e) {
+        return r.indexOf(e) > -1
+      },
+      n = ``,
+      a = 0;
+    v.lastIndex = 0;
+    let o;
+    for (; o = v.exec(e);) {
+      let r = o[0];
+      n += e.slice(a, o.index);
+      let s = r.match(y);
+      r.startsWith(`<!--`) || s && t(s[1]) ? (n += r, a = o.index + r.length) : (i = !0, n += S, a = o.index + 1, v.lastIndex = a)
+    }
+    e = n + e.slice(a)
+  }
+  let a = [],
+    o = [],
+    s, c = -1,
+    l = !1,
+    u = 0,
+    d;
+  if (e.indexOf(`<`) !== 0) {
+    let t = e.indexOf(`<`);
+    a.push({
+      type: `text`,
+      content: t === -1 ? e : e.substring(0, t)
+    })
+  }
+  let f = [],
+    p;
+  for (; p = v.exec(e);) f.push(p);
+  return f.forEach(function(e, t) {
+    let n = e[0];
+    if (!n || n.startsWith(`<!--`)) return;
+    let r = 0,
+      i = 0,
+      a = -1,
+      o = null;
+    for (let e = 0; e < n.length; e++) {
+      let t = n.charAt(e);
+      o ? t === o && (o = null) : t === `"` || t === `'` ? o = t : t === `<` ? (r++, r === 2 && (a = e)) : t === `>` && i++
+    }
+    let s = a > -1 && /[a-zA-Z0-9\-!/]/.test(n.charAt(a + 1));
+    if (r > i && s) {
+      let e = n.substring(0, a),
+        r = n.substring(e.length);
+      f[t][0] = r, f[t].index += e.length
+    }
+  }), f.forEach(function(t, r) {
+    let i = t[0];
+    if (!i) return;
+    let p = t.index;
+    if (p < u) return;
+    if (l) {
+      if (i !== `</` + s.name + `>`) return;
+      l = !1
+    }
+    let m = i.charAt(1) !== `/`,
+      h = i.startsWith(`<!--`),
+      g = p + i.length,
+      v = e.charAt(g),
+      y = f[r + 1],
+      S;
+    if (v === `<` && y) {
+      let t = e.substring(g, y.index);
+      S = t.split(`<`).length > t.split(`>`).length
+    }
+    let C;
+    if (h) {
+      let t = _(i);
+      if (c < 0) return a.push(t), a;
+      C = o[c], C.children.push(t);
+      let n = e.slice(g, y ? y.index : void 0);
+      return n.length > 0 && C.children.push({
+        type: `text`,
+        content: n
+      }), a
+    }
+    if (m) {
+      c++, s = _(i), s.type === `tag` && n[s.name] && (s.type = `component`, l = !0);
+      let t = !1;
+      if (!l && !s.voidElement && x.test(s.name)) {
+        t = !0, d ||= e.toLowerCase();
+        let n = d.indexOf(`</` + s.name.toLowerCase() + `>`, g),
+          r = n === -1 ? e.length : n,
+          i = e.slice(g, r);
+        i && s.children.push({
+          type: `text`,
+          content: i
+        }), u = r
+      }!s.voidElement && !l && !t && v && v !== `<` && s.children.push({
+        type: `text`,
+        content: e.slice(g, y ? y.index : void 0)
+      }), c === 0 && a.push(s), C = o[c - 1], C && C.children.push(s), o[c] = s
+    }
+    if ((!m || s.voidElement) && (c > -1 && (s.voidElement || s.name === i.slice(2, -1)) && (c--, s = c === -1 ? a : o[c]), !l && (v !== `<` || S) && v)) {
+      C = c === -1 ? a : o[c].children;
+      let t = y ? y.index : -1,
+        n = e.slice(g, t === -1 ? void 0 : t);
+      b.test(n) && (n = ` `), (t > -1 && c + C.length >= 0 || n !== ` `) && C.push({
+        type: `text`,
+        content: n
+      })
+    }
+  }), i && w(a), a
+}
+
+function E(e) {
+  let t = [];
+  for (let n in e) e[n] === null ? t.push(n) : t.push(n + `="` + String(e[n]).replace(/"/g, `&quot;`) + `"`);
+  return t.length ? ` ` + t.join(` `) : ``
+}
+
+function D(e, t) {
+  switch (t.type) {
+    case `text`:
+      return e + t.content;
+    case `tag`: {
+      let n = t.voidElement && t.name.toLowerCase() !== `!doctype` ? `/>` : `>`;
+      return e += `<` + t.name + (t.attrs ? E(t.attrs) : ``) + n, t.voidElement ? e : e + t.children.reduce(D, ``) + `</` + t.name + `>`
+    }
+    case `comment`:
+      return e += `<!--` + t.comment + `-->`, e
+  }
+}
+
+function O(e) {
+  return e.reduce(function(e, t) {
+    return e + D(``, t)
+  }, ``)
+}
+var k = {
+    parse: T,
+    stringify: O
+  },
+  A = (e, t) => {
+    if (!e) return !1;
+    let n = e.props?.children ?? e.children;
+    return t ? n.length > 0 : !!n
+  },
+  j = e => {
+    if (!e) return [];
+    let t = e.props?.children ?? e.children;
+    return e.props?.i18nIsDynamicList ? N(t) : t
+  },
+  M = e => N(e).every(m.isValidElement),
+  N = e => Array.isArray(e) ? e : [e],
+  P = (e, t) => {
+    let n = {
+      ...t
+    };
+    return n.props = {
+      ...t.props,
+      ...e.props
+    }, n
+  },
+  ee = e => {
+    let t = {};
+    if (!e) return t;
+    let n = e => {
+      N(e).forEach(e => {
+        a(e) || (A(e) ? n(j(e)) : f(e) && !(0, m.isValidElement)(e) && Object.assign(t, e))
+      })
+    };
+    return n(e), t
+  },
+  F = (e, t, n, r) => {
+    if (!e) return ``;
+    let i = ``,
+      o = N(e),
+      s = t?.transSupportBasicHtmlNodes ? t.transKeepBasicHtmlNodesFor ?? [] : [];
+    return o.forEach((e, o) => {
+      if (a(e)) i += `${e}`;
+      else if ((0, m.isValidElement)(e)) {
+        let {
+          props: c,
+          type: l
+        } = e, u = Object.keys(c).length, d = s.indexOf(l) > -1, f = c.children;
+        if (!f && d && !u) {
+          i += `<${l}/>`;
+          return
+        }
+        if (!f && (!d || u) || c.i18nIsDynamicList) {
+          i += `<${o}></${o}>`;
+          return
+        }
+        if (d && u <= 1) {
+          let e = a(f) ? f : F(f, t, n, r);
+          i += `<${l}>${e}</${l}>`;
+          return
+        }
+        let p = F(f, t, n, r);
+        i += `<${o}>${p}</${o}>`
+      } else if (e === null) d(n, `TRANS_NULL_VALUE`, `Passed in a null value as child`, {
+        i18nKey: r
+      });
+      else if (f(e)) {
+        let {
+          format: t,
+          ...a
+        } = e, o = Object.keys(a);
+        if (o.length === 1) {
+          let e = t ? `${o[0]}, ${t}` : o[0];
+          i += `{{${e}}}`;
+          return
+        }
+        if (!o.length && Object.keys(e).length === 1 && `format` in e) {
+          i += `{{format}}`;
+          return
+        }
+        d(n, `TRANS_INVALID_OBJ`, `Invalid child - Object should only have keys {{ value, format }} (format is optional).`, {
+          i18nKey: r,
+          child: e
+        })
+      } else d(n, `TRANS_INVALID_VAR`, `Passed in a variable like {number} - pass variables for interpolation as full objects like {{number}}.`, {
+        i18nKey: r,
+        child: e
+      })
+    }), i
+  },
+  I = (e, t, n, r, i, o) => {
+    if (n === ``) return [];
+    let c = i.transKeepBasicHtmlNodesFor || [],
+      l = n && new RegExp(c.map(e => `<${e}`).join(`|`)).test(n),
+      u = typeof i.unescape == `function` ? i.unescape : s().unescape;
+    if (!e && !t && !l) return [a(n) ? u(n) : n];
+    let d = t ?? {},
+      p = e => {
+        N(e).forEach(e => {
+          a(e) || (A(e) ? p(j(e)) : f(e) && !(0, m.isValidElement)(e) && Object.assign(d, e))
+        })
+      };
+    p(e);
+    let h = Object.keys(d),
+      g = k.parse(`<0>${n}</0>`, {
+        allowedTags: e => /^\d+$/.test(e) || c.indexOf(e) > -1 || h.indexOf(e) > -1
+      }),
+      _ = {
+        ...d,
+        ...o
+      },
+      v = (e, t, n) => {
+        let r = j(e),
+          i = b(r, t.children, n);
+        return M(r) && i.length === 0 || e.props?.i18nIsDynamicList ? r : i
+      },
+      y = (e, t, n, r, i) => {
+        e.dummy ? (e.children = t, n.push((0, m.cloneElement)(e, {
+          key: r
+        }, i ? void 0 : t))) : n.push(...m.Children.map([e], e => {
+          if (e.type === m.Fragment || e.props?.i18nIsDynamicList !== void 0) {
+            let n = {
+              key: r
+            };
+            return e && e.props && Object.keys(e.props).forEach(t => {
+              t !== `children` && t !== `i18nIsDynamicList` && (n[t] = e.props[t])
+            }), (0, m.createElement)(e.type, n, i ? null : t)
+          }
+          let n = {
+            key: r
+          };
+          return e && e.props && Object.keys(e.props).forEach(t => {
+            t !== `ref` && t !== `children` && (n[t] = e.props[t])
+          }), (0, m.cloneElement)(e, n, i ? null : t)
+        }))
+      },
+      b = (e, n, o) => {
+        let s = N(e),
+          d = N(n),
+          p = {};
+        return d.reduce((e, n, d) => {
+          let h = n.children?.[0]?.content && r.services.interpolator.interpolate(n.children[0].content, _, r.language),
+            g = h && u(h);
+          if (n.type === `tag`) {
+            let h = s[parseInt(n.name, 10)];
+            !h && t && (h = t[n.name]), o.length === 1 && !h && f(o[0]) && (h = o[0][n.name]), h ||= {};
+            let x = {
+              ...n.attrs
+            };
+            Object.keys(x).forEach(e => {
+              let t = x[e];
+              a(t) && (x[e] = u(t))
+            });
+            let S = Object.keys(x).length === 0 ? h : P({
+                props: x
+              }, h),
+              C = (0, m.isValidElement)(S),
+              w = C && A(n, !0) && !n.voidElement,
+              T = l && f(S) && S.dummy && !C,
+              E = f(t) && Object.hasOwnProperty.call(t, n.name);
+            if (a(S)) {
+              let t = r.services.interpolator.interpolate(S, _, r.language);
+              e.push(t)
+            } else if (A(S) || w) {
+              let t = v(S, n, o);
+              y(S, t, e, d)
+            } else if (T) {
+              let t = b(s, n.children, o);
+              y(S, t, e, d)
+            } else if (Number.isNaN(parseFloat(n.name))) {
+              if (E) {
+                let t = v(S, n, o);
+                y(S, t, e, d, n.voidElement)
+              } else if (i.transSupportBasicHtmlNodes && c.indexOf(n.name) > -1) {
+                if (n.voidElement) e.push((0, m.createElement)(n.name, {
+                  key: `${n.name}-${d}`
+                }));
+                else {
+                  let t = p[n.name] || 0;
+                  p[n.name] = t + 1;
+                  let r, i = 0;
+                  for (let e = 0; e < s.length; e += 1) {
+                    let a = s[e];
+                    if ((0, m.isValidElement)(a) && a.type === n.name) {
+                      if (i === t) {
+                        r = a;
+                        break
+                      }
+                      i += 1
+                    }
+                  }
+                  let a = r ? N(j(r)) : s,
+                    c = b(a, n.children, o);
+                  e.push((0, m.createElement)(n.name, {
+                    key: `${n.name}-${d}`
+                  }, c))
+                }
+              } else if (n.voidElement) e.push(`<${n.name} />`);
+              else {
+                let t = b(s, n.children, o);
+                e.push(`<${n.name}>${t}</${n.name}>`)
+              }
+            } else if (f(S) && !C) {
+              let t = n.children[0] ? g : null;
+              t && e.push(t)
+            } else y(S, g, e, d, n.children.length !== 1 || !g)
+          } else if (n.type === `text`) {
+            let t = i.transWrapTextNodes,
+              a = u(r.services.interpolator.interpolate(n.content, _, r.language));
+            t ? e.push((0, m.createElement)(t, {
+              key: `${n.name}-${d}`
+            }, a)) : e.push(a)
+          }
+          return e
+        }, [])
+      };
+    return j(b([{
+      dummy: !0,
+      children: e || []
+    }], g, N(e || []))[0])
+  };
+
+function L({
+  i18nComponent: e
+}) {
+  return e
+}
+var R = (e, t, n) => {
+    let r = e.key || t,
+      i = (0, m.cloneElement)(e, {
+        key: r
+      });
+    return !i.props || !i.props.children || n.indexOf(`${t}/>`) < 0 && n.indexOf(`${t} />`) < 0 ? i : (0, m.createElement)(L, {
+      key: r,
+      i18nComponent: i
+    })
+  },
+  z = (e, t) => e.map((e, n) => R(e, n, t)),
+  B = (e, t) => {
+    let n = {};
+    return Object.keys(e).forEach(r => {
+      Object.assign(n, {
+        [r]: R(e[r], r, t)
+      })
+    }), n
+  },
+  te = (e, t, n, r) => e ? Array.isArray(e) ? z(e, t) : f(e) ? B(e, t) : (u(n, `TRANS_INVALID_COMPONENTS`, `<Trans /> "components" prop expects an object or array`, {
+    i18nKey: r
+  }), null) : null,
+  ne = e => !f(e) || Array.isArray(e) ? !1 : Object.keys(e).reduce((e, t) => e && Number.isNaN(Number.parseFloat(t)), !0);
+
+function V({
+  children: e,
+  count: t,
+  parent: c,
+  i18nKey: d,
+  context: f,
+  tOptions: p = {},
+  values: h,
+  defaults: g,
+  components: _,
+  ns: v,
+  i18n: y,
+  t: b,
+  shouldUnescape: x,
+  ...S
+}) {
+  let C = y || i();
+  if (!C) return u(C, `NO_I18NEXT_INSTANCE`, `Trans: You need to pass in an i18next instance using initReactI18next or by passing it via props or context. In monorepo setups, make sure there is only one instance of react-i18next.`, {
+    i18nKey: d
+  }), e;
+  let w = b || C.t.bind(C) || (e => e),
+    T = {
+      ...s(),
+      ...C.options?.react
+    },
+    E = v || (w.ns ? void 0 : C.options?.defaultNS || `translation`);
+  a(E) && (E = [E]);
+  let {
+    transDefaultProps: D
+  } = T, O = D?.tOptions ? {
+    ...D.tOptions,
+    ...p
+  } : p;
+  (x !== void 0 || D?.shouldUnescape !== void 0) && o() && u(C, `DEPRECATED_OPTION`, `Trans: shouldUnescape is ignored, Trans always decodes HTML entities now. Remove it from your Trans props and transDefaultProps.`, {
+    i18nKey: d
+  });
+  let k = D?.values ? {
+      ...D.values,
+      ...h
+    } : h,
+    A = D?.components ? {
+      ...D.components,
+      ..._
+    } : _,
+    j = F(e, T, C, d),
+    M = Array.isArray(d) ? d[d.length - 1] : d,
+    N = g || O?.defaultValue || j || T.transEmptyNodeValue || (typeof M == `function` ? n(M) : M),
+    {
+      hashTransKey: P
+    } = T,
+    L = d || (P ? P(j || N) : j || N);
+  h = C.options?.interpolation?.defaultVariables ? {
+    ...C.options.interpolation.defaultVariables,
+    ...k
+  } : k;
+  let R = ee(e);
+  R && typeof R.count == `number` && t === void 0 && (t = R.count), t === void 0 && (t = O?.count);
+  let z = h || t !== void 0 && !C.options?.interpolation?.alwaysFormat || !e,
+    B = r(C),
+    V = z && (B ? !B.options?.escapeVariables : (O.interpolation?.escapeValue ?? C.options?.interpolation?.escapeValue) === !1),
+    H = z ? O.interpolation : {
+      interpolation: {
+        ...O.interpolation,
+        prefix: `#$?`,
+        suffix: `?$#`
+      }
+    };
+  V && !B && (H = {
+    interpolation: {
+      ...O.interpolation,
+      escapeValue: !0
+    }
+  });
+  let U = {
+      ...C.options?.interpolation,
+      ...O.interpolation
+    },
+    W = U.escape || C.services?.interpolator?.escape,
+    G = Object.keys(R).map(e => `${U.prefix??`{{`}${e}${U.suffix??`}}`}`),
+    re = z && !B && G.length > 0 && U.skipOnVariables !== !1 && !O.missingInterpolationHandler && !C.options?.missingInterpolationHandler && typeof W == `function` && G.every(e => W(e) === e),
+    K = V && B ? l : e => e,
+    q = {
+      ...K(O),
+      context: f || O.context,
+      count: t,
+      ...K(h),
+      ...re && {
+        missingInterpolationHandler: (e, t, n) => n && Object.prototype.hasOwnProperty.call(n, t[1].trim()) ? `` : t[0]
+      },
+      ...H,
+      defaultValue: N,
+      ns: E
+    },
+    J = L ? w(L, q) : N;
+  J === L && N && (J = N);
+  let Y = te(A, J, C, d),
+    X = Y || e,
+    Z = null;
+  ne(Y) ? (Z = Y, X = e) : Y && !Array.isArray(Y) && (Z = Y, X = void 0);
+  let Q = I(X, Z, J, C, T, q),
+    $ = c ?? T.defaultTransParent;
+  return $ ? (0, m.createElement)($, S, Q) : Q
+}
+
+function H({
+  children: e,
+  count: t,
+  parent: n,
+  i18nKey: r,
+  context: a,
+  tOptions: o = {},
+  values: s,
+  defaults: l,
+  components: u,
+  ns: d,
+  i18n: f,
+  t: h,
+  shouldUnescape: g,
+  ..._
+}) {
+  let {
+    i18n: v,
+    defaultNS: y
+  } = (0, m.useContext)(c) || {}, b = f || v || i();
+  p(b);
+  let x = h || b?.t.bind(b);
+  return V({
+    children: e,
+    count: t,
+    parent: n,
+    i18nKey: r,
+    context: a,
+    tOptions: o,
+    values: s,
+    defaults: l,
+    components: u,
+    ns: d || (x?.ns ? void 0 : y || b?.options?.defaultNS),
+    i18n: b,
+    t: h,
+    shouldUnescape: g,
+    ..._
+  })
+}
+export {
+  H as t
+};
+//# sourceMappingURL=Trans-CuDETBgj.js.map
